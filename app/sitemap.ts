@@ -52,6 +52,11 @@ const STATIC_PAGES: {
     priority: 0.7,
     changeFrequency: "monthly",
   },
+  {
+    path: "/compare",
+    priority: 0.8,
+    changeFrequency: "monthly",
+  },
   { path: "/states/texas", priority: 0.7, changeFrequency: "monthly" },
   { path: "/states/florida", priority: 0.7, changeFrequency: "monthly" },
   { path: "/states/ohio", priority: 0.7, changeFrequency: "monthly" },

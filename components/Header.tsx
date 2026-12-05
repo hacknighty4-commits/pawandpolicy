@@ -5,6 +5,7 @@ const NAV_LINKS = [
   { href: "/auto", label: "Auto Insurance" },
   { href: "/pet", label: "Pet Insurance" },
   { href: "/tools", label: "Tools" },
+  { href: "/compare", label: "Compare Insurers" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

@@ -34,10 +34,10 @@ export default function AdPlaceholder({
       data-ad-slot={slot}
       className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-slate-300 bg-slate-50 px-4 py-6 text-center ${SLOT_SIZES[slot]} ${className}`}
     >
-      <span className="text-[11px] font-semibold uppercase tracking-widest text-slate-400">
+      <span className="text-[11px] font-semibold uppercase tracking-widest text-slate-600">
         Advertisement
       </span>
-      <span className="mt-1 text-xs text-slate-400">
+      <span className="mt-1 text-xs text-slate-600">
         {SLOT_LABELS[slot]} ad slot — reserved for Google AdSense
       </span>
     </div>

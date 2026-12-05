@@ -36,6 +36,18 @@ function formatUsd(value: number): string {
   return `$${value.toLocaleString("en-US")}`;
 }
 
+// A bar counts as "light" when white text on it would fail WCAG AA (4.5:1).
+// Covers the MDX palette: #94A3B8 (2.56:1), #F59E0B (2.15:1), #CBD5E1 (1.48:1), #FBBF24.
+function isLightColor(hex: string): boolean {
+  const c = hex.replace("#", "");
+  const f = (i: number) => {
+    const v = parseInt(c.substr(i, 2), 16) / 255;
+    return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+  };
+  const lum = 0.2126 * f(0) + 0.7152 * f(2) + 0.0722 * f(4);
+  return 1.05 / (lum + 0.05) < 4.5;
+}
+
 export default function CostChart({
   data,
   bars: barsProp,
@@ -114,7 +126,7 @@ export default function CostChart({
                 y={rowTop + 24 + 18}
                 fontSize={16}
                 fontWeight={700}
-                fill={fitsOutside ? "#0f172a" : "#ffffff"}
+                fill={fitsOutside || isLightColor(color) ? "#0f172a" : "#ffffff"}
                 textAnchor={fitsOutside ? "start" : "end"}
               >
                 {valueText}

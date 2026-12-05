@@ -55,6 +55,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/compare" className="hover:text-teal-700">
+                  Compare Insurers
+                </Link>
+              </li>
+              <li>
                 <Link href="/start-here" className="hover:text-teal-700">
                   Start Here
                 </Link>
