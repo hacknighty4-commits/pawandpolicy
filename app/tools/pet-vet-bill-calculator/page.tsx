@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Pet Vet Bill Calculator",
   description:
     "Estimate your pet insurance premium by pet type, breed, and plan — and see what vet bills insurance does not cover. An educational estimate, not a quote.",
+  alternates: { canonical: "/tools/pet-vet-bill-calculator" },
 };
 
 export default function PetVetBillCalculatorPage() {

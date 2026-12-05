@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Car & Pet Insurance Guides for US Beginners",
   description:
     "Plain-English guides to how much car insurance and pet insurance cost in the US, and which option is most worth it for your budget. No jargon, no sales pitch.",
+  alternates: { canonical: "/" },
 };
 
 const HOME_FAQS = [

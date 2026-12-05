@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Disclaimer",
   description:
     "Paw & Policy is an educational guide, not an insurance company, agent, or broker. Prices are estimates, not quotes.",
+  alternates: { canonical: "/disclaimer" },
 };
 
 export default function DisclaimerPage() {

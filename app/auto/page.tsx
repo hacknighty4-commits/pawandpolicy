@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Auto Insurance Guides for New Drivers",
   description:
     "Beginner-friendly guides to car insurance costs in the US: full coverage vs liability, state minimums, and what new drivers actually pay by state.",
+  alternates: { canonical: "/auto" },
 };
 
 export default function AutoHubPage() {

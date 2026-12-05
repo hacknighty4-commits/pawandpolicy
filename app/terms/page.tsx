@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Terms of Service",
   description:
     "The terms for using Paw & Policy, a free educational guide to car and pet insurance costs in the US.",
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {

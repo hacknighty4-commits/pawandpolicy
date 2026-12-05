@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Car Insurance Cost Estimator",
   description:
     "Estimate your monthly car insurance cost by age, state, and coverage — full coverage or liability only. An educational estimate from reference data, not a quote.",
+  alternates: { canonical: "/tools/car-insurance-cost-estimator" },
 };
 
 export default function CarInsuranceCostEstimatorPage() {

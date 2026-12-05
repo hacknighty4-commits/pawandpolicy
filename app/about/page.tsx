@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Paw & Policy is a beginner-friendly guide to car and pet insurance costs in the US. Learn who we write for, how we research prices, and what we are not.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Free Insurance Cost Tools",
   description:
     "Free tools to estimate your car insurance premium, your vet bills, and how much coverage you actually need — before you compare quotes.",
+  alternates: { canonical: "/tools" },
 };
 
 // Tool pages are built by the calculator task. This hub lists the three

@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Contact Us",
   description:
     "Contact Paw & Policy with a question about car or pet insurance, or report a correction to one of our guides.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {

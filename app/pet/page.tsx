@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Pet Insurance Guides for New Owners",
   description:
     "Beginner-friendly guides to pet insurance costs in the US: monthly prices by breed, accident-only vs full coverage, and whether insurance is worth it for a puppy.",
+  alternates: { canonical: "/pet" },
 };
 
 export default function PetHubPage() {
