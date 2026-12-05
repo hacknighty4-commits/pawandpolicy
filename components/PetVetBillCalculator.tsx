@@ -11,6 +11,13 @@ import {
 
 type PetType = "dog" | "cat";
 type Plan = "accident-only" | "accident-illness";
+type Age = "under-1" | "1-6" | "7-plus";
+
+const AGE_LABELS: Record<Age, string> = {
+  "under-1": "Under 1 year",
+  "1-6": "1–6 years",
+  "7-plus": "7+ years",
+};
 
 const DOG_BREEDS = [
   "Not sure / mixed breed",
@@ -57,6 +64,7 @@ export default function PetVetBillCalculator() {
   const [rates, setRates] = useState<PetRate[]>([]);
   const [petType, setPetType] = useState<PetType>("dog");
   const [breed, setBreed] = useState(DOG_BREEDS[0]);
+  const [age, setAge] = useState<Age>("1-6");
   const [plan, setPlan] = useState<Plan>("accident-illness");
   const [result, setResult] = useState<{
     rate: PetRate;
@@ -146,6 +154,33 @@ export default function PetVetBillCalculator() {
           </p>
         </div>
 
+        <div>
+          <label
+            htmlFor="age"
+            className="block text-sm font-bold text-slate-900"
+          >
+            Age
+          </label>
+          <select
+            id="age"
+            name="age"
+            value={age}
+            onChange={(event) => setAge(event.target.value as Age)}
+            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
+          >
+            {(Object.keys(AGE_LABELS) as Age[]).map((value) => (
+              <option key={value} value={value}>
+                {AGE_LABELS[value]}
+              </option>
+            ))}
+          </select>
+          <p className="mt-1 text-xs leading-relaxed text-slate-500">
+            Age does not change the premium below — it is the adult
+            baseline. It does change what vet care to expect; see the notes
+            under your result.
+          </p>
+        </div>
+
         <fieldset>
           <legend className="text-sm font-bold text-slate-900">Plan</legend>
           <div className="mt-2 space-y-2">
@@ -204,6 +239,12 @@ export default function PetVetBillCalculator() {
             per year for {PLAN_LABELS[plan].toLowerCase()} coverage
             {result.breedMatched ? ` for a ${breed}` : ""}.
           </p>
+          <p className="mt-2 text-sm leading-relaxed text-slate-600">
+            This premium is the adult baseline from reference data.
+            Premiums usually rise with age — puppies, kittens, and seniors
+            often cost more — but the exact amount varies by insurer, so
+            this estimate does not adjust the premium for age.
+          </p>
 
           <div className="mt-5 border-t border-teal-200 pt-4">
             <p className="text-sm font-bold text-slate-900">
@@ -216,6 +257,23 @@ export default function PetVetBillCalculator() {
                 routine care runs {formatRange(routine.low, routine.high)}{" "}
                 a year for a {petType}.
               </li>
+              {age === "under-1" && (
+                <li>
+                  First-year note: {petType === "dog" ? "puppies" : "kittens"}{" "}
+                  need a vaccine series and several vet visits in their
+                  first months (AVMA), so expect more routine-care visits
+                  in year one than the adult range above.
+                </li>
+              )}
+              {age === "7-plus" && (
+                <li>
+                  Senior note: {petType === "dog" ? "dogs" : "cats"} aged 7
+                  and older usually need checkups twice a year and are more
+                  likely to need blood work or treatment for age-related
+                  conditions, so routine and diagnostic costs often run
+                  higher than the adult range above.
+                </li>
+              )}
               {plan === "accident-only" && (
                 <li>
                   Illness is not covered by an accident-only plan. On

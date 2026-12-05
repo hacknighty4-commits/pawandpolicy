@@ -29,7 +29,7 @@ const HOME_FAQS = [
 ];
 
 export default function HomePage() {
-  const latest = getAllArticles().slice(0, 6);
+  const latest = getAllArticles().slice(0, 10);
 
   return (
     <div>
@@ -127,6 +127,20 @@ export default function HomePage() {
                 much coverage you actually need — before you talk to any
                 insurer.
               </p>
+              <div className="mt-3 space-y-1 text-sm">
+                <Link
+                  href="/tools/car-insurance-cost-estimator"
+                  className="block font-bold text-teal-700 hover:underline"
+                >
+                  Car Insurance Cost Estimator →
+                </Link>
+                <Link
+                  href="/tools/pet-vet-bill-calculator"
+                  className="block font-bold text-teal-700 hover:underline"
+                >
+                  Pet Vet Bill Calculator →
+                </Link>
+              </div>
               <Link
                 href="/tools"
                 className="mt-3 inline-block text-sm font-bold text-teal-700 hover:underline"

@@ -13,7 +13,7 @@ export default function PrivacyPolicyPage() {
         Privacy Policy
       </h1>
       <p className="mt-4 text-sm text-slate-500">
-        Last updated: December 5, 2026
+        Last Updated: December 5, 2026
       </p>
       <div className="prose prose-slate mt-6 max-w-none prose-headings:font-bold prose-headings:text-slate-900">
         <h2>Information we collect</h2>
@@ -58,8 +58,11 @@ export default function PrivacyPolicyPage() {
         </p>
         <h2>Contact</h2>
         <p>
-          Questions about this policy? Reach us through the{" "}
-          <a href="/contact">contact page</a>.
+          Questions about this policy? Email us at{" "}
+          <a href="mailto:hello@pawandpolicy.com">
+            hello@pawandpolicy.com
+          </a>{" "}
+          or reach us through the <a href="/contact">contact page</a>.
         </p>
       </div>
     </div>

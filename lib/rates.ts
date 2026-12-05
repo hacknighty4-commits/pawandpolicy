@@ -129,6 +129,24 @@ export const STATIC_AUTO_RATES: AutoRate[] = [
     monthly_high: 267,
     source: "NAIC/III via MoneyGeek, 2026",
   },
+  {
+    state_code: "CA",
+    state_name: "California",
+    age: 19,
+    coverage: "full",
+    monthly_low: 433,
+    monthly_high: 524,
+    source: "NAIC / Quadrant 2026 rate filings",
+  },
+  {
+    state_code: "NY",
+    state_name: "New York",
+    age: 19,
+    coverage: "full",
+    monthly_low: 350,
+    monthly_high: 406,
+    source: "MoneyGeek / NY DFS 2026 rate filings",
+  },
 ];
 
 export const STATIC_PET_RATES: PetRate[] = [

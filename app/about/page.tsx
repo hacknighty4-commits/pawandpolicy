@@ -71,6 +71,16 @@ export default function AboutPage() {
           decides what we write, and a company can never pay us to change a
           price range or a recommendation.
         </p>
+        <h2>Contact</h2>
+        <p>
+          Questions, corrections, or a price that looks out of date? Email
+          us at{" "}
+          <a href="mailto:hello@pawandpolicy.com">
+            hello@pawandpolicy.com
+          </a>{" "}
+          or use the{" "}
+          <a href="/contact">contact page</a>.
+        </p>
       </div>
     </div>
   );

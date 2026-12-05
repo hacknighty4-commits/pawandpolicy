@@ -130,6 +130,20 @@ export default function ArticleLayout({
               Try our free tools to estimate your costs before you compare
               quotes.
             </p>
+            <div className="mt-3 space-y-1 text-sm">
+              <Link
+                href="/tools/car-insurance-cost-estimator"
+                className="block font-medium text-teal-700 hover:underline"
+              >
+                Car Insurance Cost Estimator →
+              </Link>
+              <Link
+                href="/tools/pet-vet-bill-calculator"
+                className="block font-medium text-teal-700 hover:underline"
+              >
+                Pet Vet Bill Calculator →
+              </Link>
+            </div>
             <Link
               href="/tools"
               className="mt-3 inline-block font-medium text-teal-700 hover:underline"

@@ -18,6 +18,16 @@ export default function ContactPage() {
         wrong? Send us a message — we read everything, and corrections to our
         articles are always welcome.
       </p>
+      <p className="mt-4 leading-relaxed text-slate-600">
+        You can also email us directly at{" "}
+        <a
+          href="mailto:hello@pawandpolicy.com"
+          className="font-bold text-teal-700 hover:underline"
+        >
+          hello@pawandpolicy.com
+        </a>
+        .
+      </p>
       <div className="mt-8">
         <ContactForm />
       </div>
