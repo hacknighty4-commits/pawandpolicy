@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AdPlaceholder from "@/components/AdPlaceholder";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import { getArticleSlugs, getArticleMeta } from "@/lib/articles";
 
 export const metadata: Metadata = {
@@ -28,6 +29,12 @@ const BREEDS = [
 export default function BreedsIndexPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          { label: "Pet Insurance by Breed" },
+        ]}
+      />
       <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         Pet Insurance by Breed
       </h1>

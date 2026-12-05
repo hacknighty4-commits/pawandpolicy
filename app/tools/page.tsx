@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Free Insurance Cost Tools",
@@ -37,6 +38,9 @@ const TOOLS = [
 export default function ToolsHubPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <Breadcrumbs
+        items={[{ label: "Home", href: "/" }, { label: "Tools" }]}
+      />
       <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         Free Insurance Cost Tools
       </h1>

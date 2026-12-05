@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AdPlaceholder from "@/components/AdPlaceholder";
+import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Car Insurance by State for New Drivers",
@@ -39,6 +40,12 @@ const STATES = [
 export default function StatesIndexPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          { label: "Car Insurance by State" },
+        ]}
+      />
       <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         Car Insurance by State
       </h1>

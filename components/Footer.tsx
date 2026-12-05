@@ -50,6 +50,26 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/compare-states" className="hover:text-teal-700">
+                  Compare Costs by State
+                </Link>
+              </li>
+              <li>
+                <Link href="/start-here" className="hover:text-teal-700">
+                  Start Here
+                </Link>
+              </li>
+              <li>
+                <Link href="/glossary" className="hover:text-teal-700">
+                  Insurance Glossary
+                </Link>
+              </li>
+              <li>
+                <Link href="/how-we-research" className="hover:text-teal-700">
+                  How We Research
+                </Link>
+              </li>
+              <li>
                 <Link href="/about" className="hover:text-teal-700">
                   About Us
                 </Link>

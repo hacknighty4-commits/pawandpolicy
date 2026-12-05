@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AdPlaceholder from "@/components/AdPlaceholder";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import { getArticleMeta } from "@/lib/articles";
 
 interface BreedHub {
@@ -82,6 +83,13 @@ export default async function BreedHubPage({ params }: PageProps) {
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          { label: "Pet Insurance by Breed", href: "/breeds" },
+          { label: hub.name },
+        ]}
+      />
       <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         {hub.title}
       </h1>

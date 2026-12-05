@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AdPlaceholder from "@/components/AdPlaceholder";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import CarInsuranceEstimator from "@/components/CarInsuranceEstimator";
 
 export const metadata: Metadata = {
@@ -12,6 +13,13 @@ export const metadata: Metadata = {
 export default function CarInsuranceCostEstimatorPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10 sm:py-12">
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          { label: "Tools", href: "/tools" },
+          { label: "Car Insurance Cost Estimator" },
+        ]}
+      />
       <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         Car Insurance Cost Estimator
       </h1>

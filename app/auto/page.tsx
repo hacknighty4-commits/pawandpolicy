@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AdPlaceholder from "@/components/AdPlaceholder";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import { getArticleSlugs, getArticleMeta } from "@/lib/articles";
 
 export const metadata: Metadata = {
@@ -17,6 +18,9 @@ export default function AutoHubPage() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <Breadcrumbs
+        items={[{ label: "Home", href: "/" }, { label: "Auto Insurance" }]}
+      />
       <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         Auto Insurance Guides
       </h1>
