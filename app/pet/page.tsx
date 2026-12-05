@@ -25,6 +25,16 @@ export default function PetHubPage() {
         breed, what it covers, and when it is actually worth it.
       </p>
 
+      <p className="mt-4 text-sm leading-relaxed text-slate-600">
+        <Link
+          href="/breeds"
+          className="font-semibold text-teal-700 hover:underline"
+        >
+          Browse by breed
+        </Link>{" "}
+        — Golden Retrievers and cats.
+      </p>
+
       <AdPlaceholder slot="header" className="mt-8" />
 
       {articles.length === 0 ? (

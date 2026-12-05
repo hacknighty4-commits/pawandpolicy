@@ -141,6 +141,12 @@ export default function HomePage() {
                 >
                   Pet Vet Bill Calculator →
                 </Link>
+                <Link
+                  href="/tools/coverage-needs-calculator"
+                  className="block font-bold text-teal-700 hover:underline"
+                >
+                  Coverage Needs Calculator →
+                </Link>
               </div>
               <Link
                 href="/tools"

@@ -34,6 +34,27 @@ const STATIC_PAGES: {
     priority: 0.8,
     changeFrequency: "monthly",
   },
+  {
+    path: "/tools/coverage-needs-calculator",
+    priority: 0.8,
+    changeFrequency: "monthly",
+  },
+  { path: "/states", priority: 0.8, changeFrequency: "weekly" },
+  { path: "/states/texas", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/states/florida", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/states/ohio", priority: 0.7, changeFrequency: "monthly" },
+  {
+    path: "/states/california",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  { path: "/breeds", priority: 0.8, changeFrequency: "weekly" },
+  {
+    path: "/breeds/golden-retriever",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  { path: "/breeds/cats", priority: 0.7, changeFrequency: "monthly" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

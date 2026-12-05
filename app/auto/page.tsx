@@ -25,6 +25,16 @@ export default function AutoHubPage() {
         costs in your state, and how to pay less — without the jargon.
       </p>
 
+      <p className="mt-4 text-sm leading-relaxed text-slate-600">
+        <Link
+          href="/states"
+          className="font-semibold text-teal-700 hover:underline"
+        >
+          Browse by state
+        </Link>{" "}
+        — Texas, Florida, Ohio, and California.
+      </p>
+
       <AdPlaceholder slot="header" className="mt-8" />
 
       {articles.length === 0 ? (

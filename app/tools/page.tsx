@@ -26,11 +26,11 @@ const TOOLS = [
     status: "live" as const,
   },
   {
-    slug: "how-much-car-insurance-do-i-need",
-    title: "How Much Car Insurance Do I Need?",
+    slug: "coverage-needs-calculator",
+    title: "Coverage Needs Calculator",
     description:
       "Answer a few questions about your state, car, and assets to get a recommended coverage level. Educational guidance, not financial advice.",
-    status: "soon" as const,
+    status: "live" as const,
   },
 ];
 
