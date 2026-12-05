@@ -107,7 +107,7 @@ export default function ComparePage() {
                 <td className="px-4 py-3 font-bold text-slate-900">
                   {row.insurer}
                 </td>
-                <td className="px-4 py-3 font-bold text-teal-700">
+                <td className="px-4 py-3 font-bold text-brand-navy">
                   {row.price}
                 </td>
                 <td className="px-4 py-3 leading-relaxed text-slate-600">
@@ -146,7 +146,7 @@ export default function ComparePage() {
             widely available price in our{" "}
             <Link
               href="/auto/best-car-insurance-for-new-drivers"
-              className="font-bold text-teal-700 hover:underline"
+              className="font-bold text-brand-navy hover:underline"
             >
               best car insurance for new drivers
             </Link>{" "}
@@ -187,7 +187,7 @@ export default function ComparePage() {
             price. For the full picture of what 19-year-olds pay, see{" "}
             <Link
               href="/auto/how-much-is-car-insurance-for-a-19-year-old"
-              className="font-bold text-teal-700 hover:underline"
+              className="font-bold text-brand-navy hover:underline"
             >
               how much car insurance costs for a 19-year-old
             </Link>
@@ -245,7 +245,7 @@ export default function ComparePage() {
         full{" "}
         <Link
           href="/auto/best-car-insurance-for-new-drivers"
-          className="font-bold text-teal-700 hover:underline"
+          className="font-bold text-brand-navy hover:underline"
         >
           best car insurance for new drivers
         </Link>{" "}
@@ -263,14 +263,14 @@ export default function ComparePage() {
         new drivers pay where you live:{" "}
         <Link
           href="/auto/cheapest-car-insurance-for-new-drivers-in-texas"
-          className="font-bold text-teal-700 hover:underline"
+          className="font-bold text-brand-navy hover:underline"
         >
           cheapest car insurance for new drivers in Texas
         </Link>
         , and our state guides for Ohio and Florida linked from the{" "}
         <Link
           href="/auto/best-car-insurance-for-new-drivers"
-          className="font-bold text-teal-700 hover:underline"
+          className="font-bold text-brand-navy hover:underline"
         >
           new-driver comparison
         </Link>
@@ -286,14 +286,14 @@ export default function ComparePage() {
         age, state, and coverage with our free{" "}
         <Link
           href="/tools/car-insurance-cost-estimator"
-          className="font-bold text-teal-700 hover:underline"
+          className="font-bold text-brand-navy hover:underline"
         >
           Car Insurance Cost Estimator
         </Link>
         , then check how much coverage you actually need with the{" "}
         <Link
           href="/tools/coverage-needs-calculator"
-          className="font-bold text-teal-700 hover:underline"
+          className="font-bold text-brand-navy hover:underline"
         >
           Coverage Needs Calculator
         </Link>
@@ -354,7 +354,7 @@ export default function ComparePage() {
 // Footer (components/Footer.tsx) — add one <li> to the "Explore" nav, after
 // "Insurance Tools":
 //   <li>
-//     <Link href="/compare" className="hover:text-teal-700">
+//     <Link href="/compare" className="hover:text-brand-navy">
 //       Compare Insurers
 //     </Link>
 //   </li>

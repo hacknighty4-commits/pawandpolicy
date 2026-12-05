@@ -32,7 +32,7 @@ export default function PetHubPage() {
       <p className="mt-4 text-sm leading-relaxed text-slate-600">
         <Link
           href="/breeds"
-          className="font-semibold text-teal-700 hover:underline"
+          className="font-semibold text-brand-navy hover:underline"
         >
           Browse by breed
         </Link>{" "}
@@ -57,7 +57,7 @@ export default function PetHubPage() {
             >
               <Link
                 href={`/pet/${article.slug}`}
-                className="text-lg font-bold text-teal-700 hover:underline"
+                className="text-lg font-bold text-brand-navy hover:underline"
               >
                 {article.title}
               </Link>

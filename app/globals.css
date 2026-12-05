@@ -6,7 +6,52 @@
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
+@theme {
+  --color-brand-navy: #1e3a5f;
+  --color-brand-navy-dark: #152c46;
+  --color-brand-orange: #f59e0b;
+  --color-brand-orange-light: #fef3c7;
+  --color-brand-navy-tint: #ebf1f7;
+}
+
 body {
   background-color: #ffffff;
   color: #1e293b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* P6 — readable comparison tables inside articles.
+ * The typography plugin styles tables with `:where()` selectors
+ * (specificity 0), so these plain `.prose` selectors win. */
+.prose table {
+  /* Horizontal scroll on narrow screens, with an inset edge shadow
+   * as the cue that more columns are off-screen. */
+  display: block;
+  overflow-x: auto;
+  box-shadow:
+    inset 14px 0 12px -12px rgb(15 23 42 / 0.18),
+    inset -14px 0 12px -12px rgb(15 23 42 / 0.18);
+}
+
+.prose thead th {
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+.prose tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.prose tbody td strong {
+  color: #1e3a5f;
 }

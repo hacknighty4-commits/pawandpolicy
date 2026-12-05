@@ -46,7 +46,7 @@ export default function NewsletterForm() {
 
   if (status === "subscribed" || status === "already") {
     return (
-      <p role="status" className="text-sm font-bold text-teal-700">
+      <p role="status" className="text-sm font-bold text-brand-navy">
         {status === "already"
           ? "You are already on the list — see you in the next email."
           : "You are on the list. Your first email arrives with our next guide."}
@@ -67,12 +67,12 @@ export default function NewsletterForm() {
           required
           autoComplete="email"
           placeholder="you@example.com"
-          className="w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
+          className="w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
         />
         <button
           type="submit"
           disabled={status === "sending"}
-          className="shrink-0 rounded-lg bg-teal-700 px-4 py-2 text-sm font-bold text-white hover:bg-teal-800 disabled:opacity-60"
+          className="shrink-0 rounded-lg bg-brand-navy px-4 py-2 text-sm font-bold text-white hover:bg-brand-navy-dark disabled:opacity-60"
         >
           {status === "sending" ? "Joining…" : "Subscribe"}
         </button>

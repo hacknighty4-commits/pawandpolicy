@@ -60,7 +60,7 @@ export default function AboutPage() {
             <p className="mt-2 text-sm">
               <Link
                 href="/author/alex-pratama"
-                className="font-medium text-teal-700 hover:underline"
+                className="font-medium text-brand-navy hover:underline"
               >
                 Read the full author profile →
               </Link>

@@ -134,7 +134,7 @@ export default function CoverageNeedsCalculator() {
                   value={value}
                   checked={ageBand === value}
                   onChange={() => setAgeBand(value)}
-                  className="accent-teal-700"
+                  className="accent-brand-navy"
                 />
                 {AGE_LABELS[value]}
               </label>
@@ -154,7 +154,7 @@ export default function CoverageNeedsCalculator() {
             name="state"
             value={stateCode}
             onChange={(event) => setStateCode(event.target.value)}
-            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
           >
             <option value="US">United States — national average</option>
             {US_STATES.map((state) => (
@@ -185,7 +185,7 @@ export default function CoverageNeedsCalculator() {
                   value={value}
                   checked={carAge === value}
                   onChange={() => setCarAge(value)}
-                  className="mt-0.5 accent-teal-700"
+                  className="mt-0.5 accent-brand-navy"
                 />
                 <span>{CAR_AGE_LABELS[value]}</span>
               </label>
@@ -209,7 +209,7 @@ export default function CoverageNeedsCalculator() {
                   value={value}
                   checked={ownership === value}
                   onChange={() => setOwnership(value)}
-                  className="mt-0.5 accent-teal-700"
+                  className="mt-0.5 accent-brand-navy"
                 />
                 <span>{OWNERSHIP_LABELS[value]}</span>
               </label>
@@ -234,7 +234,7 @@ export default function CoverageNeedsCalculator() {
                   value={value}
                   checked={afford === value}
                   onChange={() => setAfford(value)}
-                  className="mt-0.5 accent-teal-700"
+                  className="mt-0.5 accent-brand-navy"
                 />
                 <span>{AFFORD_LABELS[value]}</span>
               </label>
@@ -244,7 +244,7 @@ export default function CoverageNeedsCalculator() {
 
         <button
           type="submit"
-          className="rounded-lg bg-teal-700 px-5 py-3 text-sm font-bold text-white hover:bg-teal-800"
+          className="rounded-lg bg-brand-navy px-5 py-3 text-sm font-bold text-white hover:bg-brand-navy-dark"
         >
           See my recommendation
         </button>
@@ -253,9 +253,9 @@ export default function CoverageNeedsCalculator() {
       {result && (
         <div
           role="status"
-          className="mt-8 rounded-xl border border-teal-200 bg-teal-50 p-5"
+          className="mt-8 rounded-xl border border-slate-200 bg-brand-navy-tint p-5"
         >
-          <p className="text-sm font-bold uppercase tracking-wide text-teal-800">
+          <p className="text-sm font-bold uppercase tracking-wide text-brand-navy">
             Your recommendation
           </p>
           <p className="mt-2 text-2xl font-extrabold tracking-tight text-slate-900">
@@ -270,16 +270,16 @@ export default function CoverageNeedsCalculator() {
               <li key={bullet}>{bullet}</li>
             ))}
           </ul>
-          <div className="mt-5 flex flex-col gap-2 border-t border-teal-200 pt-4 text-sm font-bold">
+          <div className="mt-5 flex flex-col gap-2 border-t border-slate-200 pt-4 text-sm font-bold">
             <Link
               href="/tools/car-insurance-cost-estimator"
-              className="text-teal-700 hover:underline"
+              className="text-brand-navy hover:underline"
             >
               See what it costs → Car Insurance Cost Estimator
             </Link>
             <Link
               href="/auto/liability-vs-full-coverage-new-driver"
-              className="text-teal-700 hover:underline"
+              className="text-brand-navy hover:underline"
             >
               Learn more → Liability vs. Full Coverage for New Drivers
             </Link>

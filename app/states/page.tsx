@@ -65,7 +65,7 @@ export default function StatesIndexPage() {
           >
             <Link
               href={`/states/${state.slug}`}
-              className="text-lg font-bold text-teal-700 hover:underline"
+              className="text-lg font-bold text-brand-navy hover:underline"
             >
               Car Insurance in {state.name}
             </Link>
@@ -78,7 +78,7 @@ export default function StatesIndexPage() {
 
       <p className="mt-8 text-sm leading-relaxed text-slate-600">
         Looking for the basics first? Start with our{" "}
-        <Link href="/auto" className="font-semibold text-teal-700 hover:underline">
+        <Link href="/auto" className="font-semibold text-brand-navy hover:underline">
           auto insurance guides
         </Link>
         .

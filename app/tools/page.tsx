@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
@@ -11,6 +12,58 @@ export const metadata: Metadata = {
 
 // Tool pages are built by the calculator task. This hub lists the three
 // planned tools; each card links to its tool page once it exists.
+// Icons are small inline SVGs (no new assets); each one is decorative
+// (aria-hidden) because the card title already names the tool.
+const TOOL_ICONS: Record<string, ReactNode> = {
+  "car-insurance-cost-estimator": (
+    <svg
+      className="h-8 w-8 text-brand-navy"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth={1.8}
+      aria-hidden="true"
+    >
+      <rect x="5" y="3" width="14" height="18" rx="2" />
+      <path strokeLinecap="round" d="M8.5 7h7" />
+      <path strokeLinecap="round" d="M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01" />
+    </svg>
+  ),
+  "pet-vet-bill-calculator": (
+    <svg
+      className="h-8 w-8 text-brand-navy"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth={1.8}
+      aria-hidden="true"
+    >
+      <rect x="5" y="3" width="14" height="18" rx="2" />
+      <path strokeLinecap="round" d="M8.5 7h7" />
+      <circle cx="10" cy="12.5" r="1" fill="currentColor" stroke="none" />
+      <circle cx="14" cy="12.5" r="1" fill="currentColor" stroke="none" />
+      <circle cx="10" cy="16" r="1" fill="currentColor" stroke="none" />
+      <circle cx="14" cy="16" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  ),
+  "coverage-needs-calculator": (
+    <svg
+      className="h-8 w-8 text-brand-navy"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth={1.8}
+      aria-hidden="true"
+    >
+      <rect x="5" y="3" width="14" height="18" rx="2" />
+      <path strokeLinecap="round" d="M8.5 7h7" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="m8.5 12 1.2 1.2L12 11" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="m8.5 16 1.2 1.2L12 15" />
+      <path strokeLinecap="round" d="M14 12.5h2M14 16.5h2" />
+    </svg>
+  ),
+};
+
 const TOOLS = [
   {
     slug: "car-insurance-cost-estimator",
@@ -53,12 +106,15 @@ export default function ToolsHubPage() {
         {TOOLS.map((tool) => (
           <article
             key={tool.slug}
-            className="flex flex-col rounded-xl border border-slate-200 bg-white p-5"
+            className="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-brand-navy hover:shadow-md"
           >
+            <span aria-hidden="true" className="mb-3 block">
+              {TOOL_ICONS[tool.slug]}
+            </span>
             <span
               className={
                 tool.status === "live"
-                  ? "inline-flex w-fit rounded-full bg-teal-100 px-2.5 py-1 text-xs font-bold text-teal-800"
+                  ? "inline-flex w-fit rounded-full bg-brand-navy-tint px-2.5 py-1 text-xs font-bold text-brand-navy"
                   : "inline-flex w-fit rounded-full bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800"
               }
             >
@@ -73,14 +129,14 @@ export default function ToolsHubPage() {
             {tool.status === "live" ? (
               <Link
                 href={`/tools/${tool.slug}`}
-                className="mt-4 text-sm font-bold text-teal-700 hover:underline"
+                className="mt-4 text-sm font-bold text-brand-navy hover:underline"
               >
                 Open tool →
               </Link>
             ) : (
               <span
                 aria-disabled="true"
-                className="mt-4 text-sm font-bold text-slate-400"
+                className="mt-4 text-sm font-bold text-slate-600"
               >
                 Open tool →
               </span>

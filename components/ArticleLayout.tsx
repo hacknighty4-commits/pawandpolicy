@@ -7,7 +7,9 @@ import AuthorSchema from "@/components/AuthorSchema";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import type { HowToStep } from "@/lib/howto";
 import FaqSchema from "@/components/FaqSchema";
+import FaqAccordion from "@/components/FaqAccordion";
 import HowToSchema from "@/components/HowToSchema";
+import StickyCta from "@/components/StickyCta";
 
 interface ArticleLayoutProps {
   meta: ArticleMeta;
@@ -54,7 +56,7 @@ export default function ArticleLayout({
             By{" "}
             <Link
               href="/author/alex-pratama"
-              className="font-medium text-teal-700 hover:underline"
+              className="font-medium text-brand-navy hover:underline"
             >
               {meta.author}
             </Link>
@@ -82,7 +84,7 @@ export default function ArticleLayout({
 
           <AdPlaceholder slot="in-article" className="mt-6" />
 
-          <div className="prose prose-slate mt-8 max-w-none prose-headings:font-bold prose-headings:text-slate-900 prose-a:text-teal-700 prose-a:no-underline hover:prose-a:underline prose-table:text-sm">
+          <div className="prose prose-slate mt-8 max-w-none prose-headings:font-bold prose-headings:text-slate-900 prose-a:text-brand-navy prose-a:no-underline hover:prose-a:underline prose-table:text-sm">
             {children}
           </div>
 
@@ -91,21 +93,7 @@ export default function ArticleLayout({
               <h2 className="text-2xl font-bold text-slate-900">
                 Frequently Asked Questions
               </h2>
-              <div className="mt-4 space-y-4">
-                {meta.faq.map((item) => (
-                  <div
-                    key={item.question}
-                    className="rounded-lg border border-slate-200 bg-white p-4"
-                  >
-                    <h3 className="font-bold text-slate-900">
-                      {item.question}
-                    </h3>
-                    <p className="mt-1 text-sm leading-relaxed text-slate-600">
-                      {item.answer}
-                    </p>
-                  </div>
-                ))}
-              </div>
+              <FaqAccordion faqs={meta.faq} idPrefix="article-faq" />
               <FaqSchema faqs={meta.faq} />
             </section>
           )}
@@ -134,6 +122,7 @@ export default function ArticleLayout({
         </article>
 
         <aside className="space-y-6">
+          <StickyCta category={meta.category} />
           <AdPlaceholder slot="sidebar" />
           {related.length > 0 && (
             <nav
@@ -148,7 +137,7 @@ export default function ArticleLayout({
                   <li key={`${item.category}-${item.slug}`}>
                     <Link
                       href={`/${item.category}/${item.slug}`}
-                      className="font-medium text-teal-700 hover:underline"
+                      className="font-medium text-brand-navy hover:underline"
                     >
                       {item.title}
                     </Link>
@@ -168,20 +157,20 @@ export default function ArticleLayout({
             <div className="mt-3 space-y-1 text-sm">
               <Link
                 href="/tools/car-insurance-cost-estimator"
-                className="block font-medium text-teal-700 hover:underline"
+                className="block font-medium text-brand-navy hover:underline"
               >
                 Car Insurance Cost Estimator →
               </Link>
               <Link
                 href="/tools/pet-vet-bill-calculator"
-                className="block font-medium text-teal-700 hover:underline"
+                className="block font-medium text-brand-navy hover:underline"
               >
                 Pet Vet Bill Calculator →
               </Link>
             </div>
             <Link
               href="/tools"
-              className="mt-3 inline-block font-medium text-teal-700 hover:underline"
+              className="mt-3 inline-block font-medium text-brand-navy hover:underline"
             >
               See all tools →
             </Link>

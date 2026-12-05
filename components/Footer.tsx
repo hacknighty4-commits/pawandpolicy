@@ -20,8 +20,8 @@ export default function Footer() {
         <div className="mt-8 grid gap-8 sm:grid-cols-3">
           <div>
             <p className="text-lg font-extrabold tracking-tight text-slate-900">
-              <span className="text-teal-700">Paw</span> &amp;{" "}
-              <span className="text-teal-700">Policy</span>
+              <span className="text-brand-navy">Paw</span> &amp;{" "}
+              <span className="text-brand-navy">Policy</span>
             </p>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
               Beginner-friendly guides to car and pet insurance costs in the
@@ -35,52 +35,52 @@ export default function Footer() {
             </p>
             <ul className="mt-3 space-y-2 text-sm text-slate-600">
               <li>
-                <Link href="/auto" className="hover:text-teal-700">
+                <Link href="/auto" className="hover:text-brand-navy">
                   Auto Insurance
                 </Link>
               </li>
               <li>
-                <Link href="/pet" className="hover:text-teal-700">
+                <Link href="/pet" className="hover:text-brand-navy">
                   Pet Insurance
                 </Link>
               </li>
               <li>
-                <Link href="/tools" className="hover:text-teal-700">
+                <Link href="/tools" className="hover:text-brand-navy">
                   Insurance Tools
                 </Link>
               </li>
               <li>
-                <Link href="/compare-states" className="hover:text-teal-700">
+                <Link href="/compare-states" className="hover:text-brand-navy">
                   Compare Costs by State
                 </Link>
               </li>
               <li>
-                <Link href="/compare" className="hover:text-teal-700">
+                <Link href="/compare" className="hover:text-brand-navy">
                   Compare Insurers
                 </Link>
               </li>
               <li>
-                <Link href="/start-here" className="hover:text-teal-700">
+                <Link href="/start-here" className="hover:text-brand-navy">
                   Start Here
                 </Link>
               </li>
               <li>
-                <Link href="/glossary" className="hover:text-teal-700">
+                <Link href="/glossary" className="hover:text-brand-navy">
                   Insurance Glossary
                 </Link>
               </li>
               <li>
-                <Link href="/how-we-research" className="hover:text-teal-700">
+                <Link href="/how-we-research" className="hover:text-brand-navy">
                   How We Research
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-teal-700">
+                <Link href="/about" className="hover:text-brand-navy">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-teal-700">
+                <Link href="/contact" className="hover:text-brand-navy">
                   Contact Us
                 </Link>
               </li>
@@ -92,17 +92,17 @@ export default function Footer() {
             </p>
             <ul className="mt-3 space-y-2 text-sm text-slate-600">
               <li>
-                <Link href="/privacy-policy" className="hover:text-teal-700">
+                <Link href="/privacy-policy" className="hover:text-brand-navy">
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link href="/disclaimer" className="hover:text-teal-700">
+                <Link href="/disclaimer" className="hover:text-brand-navy">
                   Disclaimer
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="hover:text-teal-700">
+                <Link href="/terms" className="hover:text-brand-navy">
                   Terms of Service
                 </Link>
               </li>

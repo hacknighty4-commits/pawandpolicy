@@ -93,7 +93,7 @@ export default function AuthorPage() {
             <li key={`${article.category}-${article.slug}`}>
               <Link
                 href={`/${article.category}/${article.slug}`}
-                className="font-medium text-teal-700 hover:underline"
+                className="font-medium text-brand-navy hover:underline"
               >
                 {article.title}
               </Link>
@@ -104,11 +104,11 @@ export default function AuthorPage() {
 
       <p className="mt-10 text-sm leading-relaxed text-slate-600">
         Learn more on the{" "}
-        <Link href="/about" className="font-medium text-teal-700 hover:underline">
+        <Link href="/about" className="font-medium text-brand-navy hover:underline">
           About Paw &amp; Policy
         </Link>{" "}
         page, or get in touch via the{" "}
-        <Link href="/contact" className="font-medium text-teal-700 hover:underline">
+        <Link href="/contact" className="font-medium text-brand-navy hover:underline">
           contact page
         </Link>
         .

@@ -6,19 +6,24 @@ import { useRouter } from "next/navigation";
 import { searchIndex } from "@/lib/searchIndex";
 
 const MIN_QUERY_LENGTH = 2;
-const LISTBOX_ID = "site-search-listbox";
-const INPUT_ID = "site-search";
 const NO_RESULTS_MESSAGE =
   "No guides found — try Texas, Golden Retriever, or full coverage";
 
 const CATEGORY_STYLES: Record<string, string> = {
-  Auto: "bg-teal-50 text-teal-700",
-  Pet: "bg-teal-50 text-teal-700",
+  Auto: "bg-brand-navy-tint text-brand-navy",
+  Pet: "bg-brand-navy-tint text-brand-navy",
   Tool: "bg-amber-50 text-amber-700",
   Guide: "bg-slate-100 text-slate-600",
 };
 
-export default function SearchBox() {
+/**
+ * idPrefix keeps input/listbox ids unique when a page renders more than
+ * one SearchBox (e.g. the homepage search plus the one inside the mobile
+ * menu). Default keeps the original ids.
+ */
+export default function SearchBox({ idPrefix = "site-search" }: { idPrefix?: string } = {}) {
+  const LISTBOX_ID = `${idPrefix}-listbox`;
+  const INPUT_ID = idPrefix;
   const router = useRouter();
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
@@ -138,14 +143,14 @@ export default function SearchBox() {
           aria-expanded={showDropdown}
           aria-controls={LISTBOX_ID}
           aria-activedescendant={activeId}
-          className="w-full rounded-lg border border-slate-300 bg-white py-2 pl-9 pr-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-700/20"
+          className="w-full rounded-lg border border-slate-300 bg-white py-2 pl-9 pr-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-navy focus:outline-none focus:ring-2 focus:ring-brand-navy/20"
         />
         {query.length > 0 && (
           <button
             type="button"
             onClick={handleClear}
             aria-label="Clear search"
-            className="absolute right-2 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-700/40"
+            className="absolute right-2 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-navy/40"
           >
             <svg
               className="h-4 w-4"
@@ -184,7 +189,7 @@ export default function SearchBox() {
                     onClick={() => setOpen(false)}
                     onMouseEnter={() => setActiveIndex(index)}
                     className={`block px-4 py-2.5 ${
-                      index === activeIndex ? "bg-teal-50" : ""
+                      index === activeIndex ? "bg-brand-navy-tint" : ""
                     }`}
                   >
                     <span className="flex items-center gap-2">

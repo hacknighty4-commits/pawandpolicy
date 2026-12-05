@@ -116,7 +116,7 @@ export default function CarInsuranceEstimator() {
             max={99}
             value={age}
             onChange={(event) => setAge(Number(event.target.value))}
-            className="mt-1 w-full max-w-xs rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
+            className="mt-1 w-full max-w-xs rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
           />
           <p className="mt-1 text-xs leading-relaxed text-slate-500">
             Our reference data covers 19-year-old drivers. Other ages use
@@ -136,7 +136,7 @@ export default function CarInsuranceEstimator() {
             name="state"
             value={stateCode}
             onChange={(event) => setStateCode(event.target.value)}
-            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
           >
             <option value="US">United States — national average</option>
             {US_STATES.map((state) => (
@@ -160,7 +160,7 @@ export default function CarInsuranceEstimator() {
                   value={value}
                   checked={coverage === value}
                   onChange={() => setCoverage(value)}
-                  className="mt-0.5 accent-teal-700"
+                  className="mt-0.5 accent-brand-navy"
                 />
                 <span>
                   <span className="font-bold text-slate-900">
@@ -177,7 +177,7 @@ export default function CarInsuranceEstimator() {
 
         <button
           type="submit"
-          className="rounded-lg bg-teal-700 px-5 py-3 text-sm font-bold text-white hover:bg-teal-800"
+          className="rounded-lg bg-brand-navy px-5 py-3 text-sm font-bold text-white hover:bg-brand-navy-dark"
         >
           Estimate my cost
         </button>
@@ -186,9 +186,9 @@ export default function CarInsuranceEstimator() {
       {result && (
         <div
           role="status"
-          className="mt-8 rounded-xl border border-teal-200 bg-teal-50 p-5"
+          className="mt-8 rounded-xl border border-slate-200 bg-brand-navy-tint p-5"
         >
-          <p className="text-sm font-bold uppercase tracking-wide text-teal-800">
+          <p className="text-sm font-bold uppercase tracking-wide text-brand-navy">
             Your estimated cost
           </p>
           <p className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900">

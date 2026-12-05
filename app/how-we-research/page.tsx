@@ -139,7 +139,7 @@ export default function HowWeResearchPage() {
           independent insurance researcher. {AUTHOR_BIO}{" "}
           <Link
             href="/author/alex-pratama"
-            className="font-medium text-teal-700 hover:underline"
+            className="font-medium text-brand-navy hover:underline"
           >
             Read the full author profile →
           </Link>

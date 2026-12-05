@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 
 const PATHS = [
   {
+    id: "new-drivers",
     title: "New driver — just got a car",
     intro:
       "You just got your license and your first car, and now everyone is telling you that you need insurance. Start with the basics, then check what it will cost.",
@@ -33,6 +34,7 @@ const PATHS = [
     ],
   },
   {
+    id: "new-pet-owners",
     title: "New pet owner",
     intro:
       "You just adopted a dog or a cat, and the vet bills are already adding up. Learn what pet insurance covers, whether it is worth it, and what it usually costs.",
@@ -56,6 +58,7 @@ const PATHS = [
     ],
   },
   {
+    id: "new-residents",
     title: "New to the US",
     intro:
       "Insurance in the United States works differently from most other countries. These guides explain the system from zero — including what to do if you do not have a US license yet.",
@@ -96,6 +99,7 @@ export default function StartHerePage() {
         {PATHS.map((path) => (
           <article
             key={path.title}
+            id={path.id}
             className="flex flex-col rounded-xl border border-slate-200 bg-white p-5"
           >
             <h2 className="text-lg font-bold text-slate-900">{path.title}</h2>
@@ -107,7 +111,7 @@ export default function StartHerePage() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm font-medium text-teal-700 hover:underline"
+                    className="text-sm font-medium text-brand-navy hover:underline"
                   >
                     {link.label} →
                   </Link>
@@ -124,42 +128,42 @@ export default function StartHerePage() {
           Browse all car insurance guides on the{" "}
           <Link
             href="/auto"
-            className="font-medium text-teal-700 hover:underline"
+            className="font-medium text-brand-navy hover:underline"
           >
             auto insurance hub
           </Link>{" "}
           or all pet insurance guides on the{" "}
           <Link
             href="/pet"
-            className="font-medium text-teal-700 hover:underline"
+            className="font-medium text-brand-navy hover:underline"
           >
             pet insurance hub
           </Link>
           . Looking for one state or one breed? Try the{" "}
           <Link
             href="/states"
-            className="font-medium text-teal-700 hover:underline"
+            className="font-medium text-brand-navy hover:underline"
           >
             state guides
           </Link>{" "}
           or the{" "}
           <Link
             href="/breeds"
-            className="font-medium text-teal-700 hover:underline"
+            className="font-medium text-brand-navy hover:underline"
           >
             breed guides
           </Link>
           . And if a word does not make sense, the{" "}
           <Link
             href="/glossary"
-            className="font-medium text-teal-700 hover:underline"
+            className="font-medium text-brand-navy hover:underline"
           >
             glossary
           </Link>{" "}
           explains it in plain English. To see how we research prices, read{" "}
           <Link
             href="/how-we-research"
-            className="font-medium text-teal-700 hover:underline"
+            className="font-medium text-brand-navy hover:underline"
           >
             How We Research
           </Link>

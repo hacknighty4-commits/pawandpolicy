@@ -79,7 +79,7 @@ export default function CostChart({
     .join("; ")}. Source: ${source}`;
 
   return (
-    <figure className="mx-auto my-8 max-w-2xl">
+    <figure id="cost-chart" className="mx-auto my-8 max-w-2xl">
       {title && (
         <p className="mb-3 text-base font-bold text-slate-900">{title}</p>
       )}
