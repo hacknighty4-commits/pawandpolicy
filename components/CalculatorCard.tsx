@@ -25,7 +25,7 @@ export default function CalculatorCard({
   href,
 }: CalculatorCardProps) {
   return (
-    <div className="my-8 rounded-xl border border-teal-200 bg-teal-50 p-5">
+    <div className="not-prose my-8 rounded-xl border border-teal-200 bg-teal-50 p-5">
       <p className="text-sm font-bold uppercase tracking-wide text-teal-800">
         Your estimated cost
       </p>

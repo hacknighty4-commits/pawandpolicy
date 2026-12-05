@@ -6,6 +6,7 @@ import ArticleLayout from "@/components/ArticleLayout";
 import CalculatorCard from "@/components/CalculatorCard";
 import CostChart from "@/components/CostChart";
 import { SITE_URL } from "@/lib/site";
+import { AUTHOR_NAME, AUTHOR_URL } from "@/lib/author";
 import {
   getAllArticles,
   getArticleContent,
@@ -32,11 +33,13 @@ export async function generateMetadata({
   return {
     title: meta.title,
     description: meta.description,
+    authors: [{ name: AUTHOR_NAME, url: AUTHOR_URL }],
     alternates: { canonical: `/auto/${slug}` },
     openGraph: {
       type: "article",
       title: meta.title,
       description: meta.description,
+      authors: [AUTHOR_NAME],
       ...(meta.image
         ? {
             images: [

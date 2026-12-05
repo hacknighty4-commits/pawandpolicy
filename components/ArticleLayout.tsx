@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ArticleMeta } from "@/lib/articles";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import AuthorBox from "@/components/AuthorBox";
+import AuthorSchema from "@/components/AuthorSchema";
 import FaqSchema from "@/components/FaqSchema";
 
 interface ArticleLayoutProps {
@@ -46,10 +47,17 @@ export default function ArticleLayout({
             </p>
           )}
           <p className="mt-4 text-sm text-slate-500">
-            By {meta.author}
+            By{" "}
+            <Link
+              href="/author/bakhtiyar-rozaqi"
+              className="font-medium text-teal-700 hover:underline"
+            >
+              {meta.author}
+            </Link>
             {meta.date && <> · Published {meta.date}</>}
             {meta.lastReviewed && <> · Last reviewed {meta.lastReviewed}</>}
           </p>
+          <AuthorSchema />
 
           {meta.image && (
             <figure className="mt-6">

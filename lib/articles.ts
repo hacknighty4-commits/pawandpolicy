@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import { AUTHOR_NAME } from "@/lib/author";
 
 export type ArticleCategory = "auto" | "pet";
 
@@ -72,7 +73,7 @@ function toMeta(
     // Divisi Konten must set a real named author in frontmatter before
     // publishing. Never publish with a generic "Admin" author.
     author:
-      typeof data.author === "string" ? data.author : "Paw & Policy Team",
+      typeof data.author === "string" ? data.author : AUTHOR_NAME,
     image: typeof data.image === "string" ? data.image : undefined,
     imageAlt: typeof data.imageAlt === "string" ? data.imageAlt : undefined,
     faq: Array.isArray(data.faq)

@@ -12,6 +12,11 @@ const STATIC_PAGES: {
 }[] = [
   { path: "", priority: 1, changeFrequency: "monthly" },
   { path: "/about", priority: 0.8, changeFrequency: "monthly" },
+  {
+    path: "/author/bakhtiyar-rozaqi",
+    priority: 0.8,
+    changeFrequency: "monthly",
+  },
   { path: "/contact", priority: 0.8, changeFrequency: "monthly" },
   { path: "/privacy-policy", priority: 0.8, changeFrequency: "monthly" },
   { path: "/disclaimer", priority: 0.8, changeFrequency: "monthly" },

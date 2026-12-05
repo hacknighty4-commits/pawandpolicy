@@ -5,12 +5,14 @@ import { getSupabaseClient } from "@/lib/supabase";
 
 type Status = "idle" | "sending" | "sent" | "error" | "unconfigured";
 
-const TOPIC_LABELS: Record<string, string> = {
-  "car-insurance": "Car insurance question",
-  "pet-insurance": "Pet insurance question",
-  correction: "Correction to an article",
-  other: "Something else",
-};
+// Topic values are stored verbatim in the contact_submissions.topic
+// column. Never merge the topic into the message.
+const TOPICS = [
+  "Auto Insurance",
+  "Pet Insurance",
+  "Calculator Issue",
+  "Other",
+] as const;
 
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
@@ -20,7 +22,7 @@ export default function ContactForm() {
     const formData = new FormData(event.currentTarget);
     const name = String(formData.get("name") ?? "").trim();
     const email = String(formData.get("email") ?? "").trim();
-    const topic = String(formData.get("topic") ?? "other");
+    const topic = String(formData.get("topic") ?? "Other");
     const message = String(formData.get("message") ?? "").trim();
 
     const client = getSupabaseClient();
@@ -32,12 +34,13 @@ export default function ContactForm() {
     }
 
     setStatus("sending");
-    // The contact_submissions table has no topic column, so the topic is
-    // kept as the first line of the stored message.
+    // Topic and message are stored in separate columns. The message
+    // column contains only the message — no topic prefix or merge.
     const { error } = await client.from("contact_submissions").insert({
       name,
       email,
-      message: `[Topic: ${TOPIC_LABELS[topic] ?? topic}]\n\n${message}`,
+      topic,
+      message,
     });
     if (error) {
       setStatus("error");
@@ -122,10 +125,11 @@ export default function ContactForm() {
           name="topic"
           className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
         >
-          <option value="car-insurance">Car insurance question</option>
-          <option value="pet-insurance">Pet insurance question</option>
-          <option value="correction">Correction to an article</option>
-          <option value="other">Something else</option>
+          {TOPICS.map((topic) => (
+            <option key={topic} value={topic}>
+              {topic}
+            </option>
+          ))}
         </select>
       </div>
       <div>

@@ -1,3 +1,6 @@
+import Link from "next/link";
+import { AUTHOR_BIO, AUTHOR_NAME } from "@/lib/author";
+
 interface AuthorBoxProps {
   author: string;
   lastReviewed?: string;
@@ -24,11 +27,28 @@ export default function AuthorBox({ author, lastReviewed }: AuthorBoxProps) {
         </g>
       </svg>
       <div>
-        <p className="text-sm font-bold text-slate-900">Written by {author}</p>
+        <p className="text-sm font-bold text-slate-900">
+          Written by{" "}
+          <Link href="/author/bakhtiyar-rozaqi" className="text-teal-700 hover:underline">
+            {author}
+          </Link>
+        </p>
         <p className="mt-1 text-sm leading-relaxed text-slate-600">
-          {author} writes beginner-friendly guides about car and pet
-          insurance costs in the US, using price ranges and sources from
-          public industry data — never a quote, and never a sales pitch.
+          {AUTHOR_BIO}
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/author/bakhtiyar-rozaqi"
+            className="font-medium text-teal-700 hover:underline"
+          >
+            More about {AUTHOR_NAME} →
+          </Link>{" "}
+          <Link
+            href="/about"
+            className="font-medium text-teal-700 hover:underline"
+          >
+            About Paw &amp; Policy →
+          </Link>
         </p>
         {lastReviewed && (
           <p className="mt-2 text-xs text-slate-500">
