@@ -111,12 +111,15 @@ export default function CompareStatesPage() {
       <div className="prose prose-slate mt-8 max-w-none prose-headings:font-bold prose-headings:text-slate-900">
         <h2>Why the same driver pays more in Florida than in Ohio</h2>
         <p>
-          Florida is the most expensive state on this table and Ohio the
-          cheapest — about $442–$457 a month in Florida against about $267
-          in Ohio for the same 19-year-old with full coverage. The gap comes
-          from state rules (Florida&apos;s no-fault system and PIP
-          requirement), how often claims happen there, and how much claims
-          cost. Your state&apos;s rules are one of the few things about your
+          Florida is one of the most expensive states on this table and
+          Ohio the cheapest — about $442–$457 a month in Florida against
+          about $267 in Ohio for the same 19-year-old with full coverage.
+          California&apos;s range actually runs higher at the top end (up to
+          about $524 a month), but Florida&apos;s floor is the highest on
+          the table: even the cheapest Florida figure sits above where
+          California&apos;s range starts. The gap comes from state rules
+          (Florida&apos;s no-fault system and PIP requirement), how often
+          claims happen there, and how much claims cost. Your state&apos;s rules are one of the few things about your
           price you cannot change — but the company you pick, your
           deductible, and the discounts you claim can still move the number
           a lot.

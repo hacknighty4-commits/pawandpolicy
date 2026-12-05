@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import FaqSchema from "@/components/FaqSchema";
+import SearchBox from "@/components/SearchBox";
 import { getAllArticles } from "@/lib/articles";
 
 export const metadata: Metadata = {
@@ -66,6 +67,15 @@ export default function HomePage() {
             >
               Free cost tools
             </Link>
+            <Link
+              href="/start-here"
+              className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-bold text-slate-800 hover:border-teal-700 hover:text-teal-700"
+            >
+              New here? Start here →
+            </Link>
+          </div>
+          <div className="mt-6 max-w-md">
+            <SearchBox />
           </div>
         </div>
       </section>

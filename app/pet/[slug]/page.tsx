@@ -6,6 +6,7 @@ import ArticleLayout from "@/components/ArticleLayout";
 import CalculatorCard from "@/components/CalculatorCard";
 import CostChart from "@/components/CostChart";
 import { SITE_URL } from "@/lib/site";
+import { extractHowToSteps } from "@/lib/howto";
 import { AUTHOR_NAME, AUTHOR_URL } from "@/lib/author";
 import {
   getAllArticles,
@@ -63,8 +64,10 @@ export default async function PetArticlePage({ params }: PageProps) {
     .filter((item) => item.category === "pet" && item.slug !== slug)
     .slice(0, 3);
 
+  const howTo = extractHowToSteps(article.content);
+
   return (
-    <ArticleLayout meta={article.meta} related={related}>
+    <ArticleLayout meta={article.meta} related={related} howTo={howTo}>
       <MDXRemote
         source={article.content}
         components={{ CostChart, CalculatorCard }}
