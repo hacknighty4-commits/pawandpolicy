@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import ArticleLayout from "@/components/ArticleLayout";
+import CalculatorCard from "@/components/CalculatorCard";
+import CostChart from "@/components/CostChart";
+import { SITE_URL } from "@/lib/site";
 import {
   getAllArticles,
   getArticleContent,
@@ -33,6 +36,16 @@ export async function generateMetadata({
       type: "article",
       title: meta.title,
       description: meta.description,
+      ...(meta.image
+        ? {
+            images: [
+              {
+                url: `${SITE_URL}${meta.image}`,
+                alt: meta.imageAlt ?? meta.title,
+              },
+            ],
+          }
+        : {}),
     },
   };
 }
@@ -50,6 +63,7 @@ export default async function AutoArticlePage({ params }: PageProps) {
     <ArticleLayout meta={article.meta} related={related}>
       <MDXRemote
         source={article.content}
+        components={{ CostChart, CalculatorCard }}
         options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
       />
     </ArticleLayout>

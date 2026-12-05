@@ -29,7 +29,7 @@ const HOME_FAQS = [
 ];
 
 export default function HomePage() {
-  const latest = getAllArticles().slice(0, 10);
+  const latest = getAllArticles().slice(0, 15);
 
   return (
     <div>

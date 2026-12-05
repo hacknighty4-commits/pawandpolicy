@@ -51,6 +51,18 @@ export default function ArticleLayout({
             {meta.lastReviewed && <> · Last reviewed {meta.lastReviewed}</>}
           </p>
 
+          {meta.image && (
+            <figure className="mt-6">
+              <img
+                src={meta.image}
+                alt={meta.imageAlt ?? meta.title}
+                className="h-auto w-full rounded-xl object-cover"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+          )}
+
           <AdPlaceholder slot="in-article" className="mt-6" />
 
           <div className="prose prose-slate mt-8 max-w-none prose-headings:font-bold prose-headings:text-slate-900 prose-a:text-teal-700 prose-a:no-underline hover:prose-a:underline prose-table:text-sm">

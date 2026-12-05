@@ -19,6 +19,10 @@ export interface ArticleMeta {
   /** Last reviewed date, YYYY-MM-DD. */
   lastReviewed: string;
   author: string;
+  /** Hero image path, e.g. "/images/texas-19-year-old.jpg". */
+  image?: string;
+  /** Alt text for the hero image. */
+  imageAlt?: string;
   faq: FaqItem[];
 }
 
@@ -69,6 +73,8 @@ function toMeta(
     // publishing. Never publish with a generic "Admin" author.
     author:
       typeof data.author === "string" ? data.author : "Paw & Policy Team",
+    image: typeof data.image === "string" ? data.image : undefined,
+    imageAlt: typeof data.imageAlt === "string" ? data.imageAlt : undefined,
     faq: Array.isArray(data.faq)
       ? (data.faq as FaqItem[]).filter(
           (f) =>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Flat illustration of a small grey sedan and a large navy sedan with a shield, price box showing 151 versus 359 dollars per month">
+<title>Liability vs full coverage for a new driver</title>
+<desc>Flat illustration of a small grey sedan and a large navy sedan with a shield, price box showing 151 versus 359 dollars per month</desc>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<circle cx="600" cy="360" r="330" fill="#DBEAFE" opacity="0.55"/>
+<g transform="translate(760,300) scale(1.1)">
+<path d="M0,-70 L55,-45 L55,5 Q55,45 0,70 Q-55,45 -55,5 L-55,-45 Z" fill="#1E3A5F"/>
+<polyline points="-22,2 -8,16 26,-22" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x="0" y="648" width="1200" height="84" fill="#64748B"/><rect x="60" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="180" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="300" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="420" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="540" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="660" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="780" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="900" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="1020" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="1140" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><g transform="translate(120,590) scale(0.75)">
+<ellipse cx="130" cy="104" rx="122" ry="8" fill="#1E3A5F" opacity="0.08"/>
+<path d="M10,78 L10,58 Q10,46 24,44 L58,40 L78,14 Q84,6 96,6 L158,6 Q170,6 176,14 L194,40 L232,44 Q248,46 248,60 L248,74 Q248,82 240,82 L18,82 Q10,82 10,74 Z" fill="#64748B"/>
+<path d="M86,14 L120,14 L120,38 L72,38 Z" fill="#DBEAFE"/>
+<path d="M128,14 L156,14 L166,38 L128,38 Z" fill="#DBEAFE"/>
+<circle cx="242" cy="58" r="6" fill="#FBBF24"/>
+<rect x="10" y="54" width="10" height="10" rx="3" fill="#F59E0B"/>
+<circle cx="58" cy="84" r="20" fill="#1E3A5F"/><circle cx="58" cy="84" r="9" fill="#FBBF24"/>
+<circle cx="200" cy="84" r="20" fill="#1E3A5F"/><circle cx="200" cy="84" r="9" fill="#FBBF24"/>
+</g><g transform="translate(520,540) scale(1.2)">
+<ellipse cx="130" cy="104" rx="122" ry="8" fill="#1E3A5F" opacity="0.08"/>
+<path d="M10,78 L10,58 Q10,46 24,44 L58,40 L78,14 Q84,6 96,6 L158,6 Q170,6 176,14 L194,40 L232,44 Q248,46 248,60 L248,74 Q248,82 240,82 L18,82 Q10,82 10,74 Z" fill="#1E3A5F"/>
+<path d="M86,14 L120,14 L120,38 L72,38 Z" fill="#DBEAFE"/>
+<path d="M128,14 L156,14 L166,38 L128,38 Z" fill="#DBEAFE"/>
+<circle cx="242" cy="58" r="6" fill="#FBBF24"/>
+<rect x="10" y="54" width="10" height="10" rx="3" fill="#F59E0B"/>
+<circle cx="58" cy="84" r="20" fill="#1E3A5F"/><circle cx="58" cy="84" r="9" fill="#FBBF24"/>
+<circle cx="200" cy="84" r="20" fill="#1E3A5F"/><circle cx="200" cy="84" r="9" fill="#FBBF24"/>
+</g><g>
+<rect x="748" y="64" width="412" height="168" rx="20" fill="#E2E8F0"/>
+<rect x="740" y="56" width="412" height="168" rx="20" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="2"/>
+<rect x="764" y="80" width="56" height="8" rx="4" fill="#F59E0B"/>
+<text x="764" y="118" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" letter-spacing="2" fill="#F59E0B">COMPARE COVERAGE</text>
+<text x="764" y="164" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#1E3A5F">$151 vs $359 / month</text>
+<text x="764" y="200" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#64748B">Liability vs full coverage, 19-year-old</text>
+</g>
+</svg>

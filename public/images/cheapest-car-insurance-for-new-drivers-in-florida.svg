@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Flat illustration of a white sedan in front of a light blue Florida peninsula outline with a palm tree, price box showing 442 to 457 dollars per month">
+<title>Cheapest car insurance for new drivers in Florida</title>
+<desc>Flat illustration of a white sedan in front of a light blue Florida peninsula outline with a palm tree, price box showing 442 to 457 dollars per month</desc>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<circle cx="600" cy="360" r="330" fill="#DBEAFE" opacity="0.55"/>
+<g transform="translate(150,200) scale(1.1)">
+<polygon points="20,30 330,30 330,70 230,70 210,120 225,190 200,260 175,280 160,220 140,150 100,110 40,90 20,60" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="4" stroke-linejoin="round"/></g><g transform="translate(850,660) scale(1.0)">
+<path d="M-10,0 C-14,-70 -30,-130 -52,-175 L-36,-188 C-14,-140 6,-70 10,0 Z" fill="#64748B"/>
+<path d="M-44,-182 Q-120,-225 -168,-178 Q-112,-168 -44,-182 Z" fill="#1E3A5F"/>
+<path d="M-44,-182 Q-100,-245 -40,-258 Q-30,-210 -44,-182 Z" fill="#1E3A5F"/>
+<path d="M-44,-182 Q20,-240 70,-210 Q10,-180 -44,-182 Z" fill="#1E3A5F"/>
+<path d="M-44,-182 Q30,-200 80,-160 Q10,-150 -44,-182 Z" fill="#1E3A5F"/>
+<circle cx="-40" cy="-168" r="9" fill="#F59E0B"/><circle cx="-54" cy="-158" r="8" fill="#FBBF24"/>
+</g><rect x="0" y="648" width="1200" height="84" fill="#64748B"/><rect x="60" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="180" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="300" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="420" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="540" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="660" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="780" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="900" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="1020" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><rect x="1140" y="686" width="60" height="8" rx="4" fill="#FFFFFF"/><g transform="translate(250,560) scale(1.4)">
+<ellipse cx="130" cy="104" rx="122" ry="8" fill="#1E3A5F" opacity="0.08"/>
+<path d="M10,78 L10,58 Q10,46 24,44 L58,40 L78,14 Q84,6 96,6 L158,6 Q170,6 176,14 L194,40 L232,44 Q248,46 248,60 L248,74 Q248,82 240,82 L18,82 Q10,82 10,74 Z" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="3"/>
+<path d="M86,14 L120,14 L120,38 L72,38 Z" fill="#DBEAFE"/>
+<path d="M128,14 L156,14 L166,38 L128,38 Z" fill="#DBEAFE"/><line x1="122" y1="46" x2="122" y2="78" stroke="#1E3A5F" stroke-width="2" opacity="0.25"/>
+<circle cx="242" cy="58" r="6" fill="#FBBF24"/>
+<rect x="10" y="54" width="10" height="10" rx="3" fill="#F59E0B"/>
+<circle cx="58" cy="84" r="20" fill="#1E3A5F"/><circle cx="58" cy="84" r="9" fill="#FBBF24"/>
+<circle cx="200" cy="84" r="20" fill="#1E3A5F"/><circle cx="200" cy="84" r="9" fill="#FBBF24"/>
+</g><g>
+<rect x="748" y="64" width="412" height="168" rx="20" fill="#E2E8F0"/>
+<rect x="740" y="56" width="412" height="168" rx="20" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="2"/>
+<rect x="764" y="80" width="56" height="8" rx="4" fill="#F59E0B"/>
+<text x="764" y="118" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" letter-spacing="2" fill="#F59E0B">FULL COVERAGE</text>
+<text x="764" y="164" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#1E3A5F">$442–$457 / month</text>
+<text x="764" y="200" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#64748B">For 19-year-old, full coverage</text>
+</g>
+</svg>
