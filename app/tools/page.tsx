@@ -15,18 +15,21 @@ const TOOLS = [
     title: "Car Insurance Cost Estimator",
     description:
       "Enter your age, state, car, and coverage to estimate your monthly premium from reference data. An estimate, not a quote.",
+    status: "live" as const,
   },
   {
     slug: "pet-vet-bill-calculator",
     title: "Pet Vet Bill Calculator",
     description:
       "Estimate common vet bills for your pet's breed and age, and compare them with the cost of insurance.",
+    status: "live" as const,
   },
   {
     slug: "how-much-car-insurance-do-i-need",
     title: "How Much Car Insurance Do I Need?",
     description:
       "Answer a few questions about your state, car, and assets to get a recommended coverage level. Educational guidance, not financial advice.",
+    status: "soon" as const,
   },
 ];
 
@@ -47,8 +50,14 @@ export default function ToolsHubPage() {
             key={tool.slug}
             className="flex flex-col rounded-xl border border-slate-200 bg-white p-5"
           >
-            <span className="inline-flex w-fit rounded-full bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800">
-              Coming soon
+            <span
+              className={
+                tool.status === "live"
+                  ? "inline-flex w-fit rounded-full bg-teal-100 px-2.5 py-1 text-xs font-bold text-teal-800"
+                  : "inline-flex w-fit rounded-full bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800"
+              }
+            >
+              {tool.status === "live" ? "Available" : "Coming soon"}
             </span>
             <h2 className="mt-3 text-lg font-bold text-slate-900">
               {tool.title}
@@ -56,13 +65,21 @@ export default function ToolsHubPage() {
             <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">
               {tool.description}
             </p>
-            <Link
-              href={`/tools/${tool.slug}`}
-              className="mt-4 text-sm font-bold text-teal-700 hover:underline"
-              aria-disabled="true"
-            >
-              Open tool →
-            </Link>
+            {tool.status === "live" ? (
+              <Link
+                href={`/tools/${tool.slug}`}
+                className="mt-4 text-sm font-bold text-teal-700 hover:underline"
+              >
+                Open tool →
+              </Link>
+            ) : (
+              <span
+                aria-disabled="true"
+                className="mt-4 text-sm font-bold text-slate-400"
+              >
+                Open tool →
+              </span>
+            )}
           </article>
         ))}
       </div>

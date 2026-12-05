@@ -43,7 +43,9 @@ app/
 ├── auto/[slug]/page.tsx        # Auto article template (MDX)
 ├── pet/page.tsx                # Pet hub
 ├── pet/[slug]/page.tsx         # Pet article template (MDX)
-├── tools/page.tsx              # Tools hub (calculators are a later task)
+├── tools/page.tsx              # Tools hub (2 calculators live, 1 coming soon)
+├── tools/car-insurance-cost-estimator/page.tsx
+├── tools/pet-vet-bill-calculator/page.tsx
 ├── sitemap.ts                  # sitemap.xml, generated automatically
 └── robots.ts                   # robots.txt, generated automatically
 content/
@@ -54,13 +56,48 @@ components/
 ├── ArticleLayout.tsx           # Article page layout (breadcrumb, ads, FAQ, disclaimer, author)
 ├── AuthorBox.tsx               # Named author + last-reviewed date (E-E-A-T)
 ├── CalculatorEmbed.tsx         # Wrapper for calculator tools
+├── CarInsuranceEstimator.tsx  # Car insurance calculator (client component)
+├── PetVetBillCalculator.tsx   # Pet vet bill calculator (client component)
+├── NewsletterForm.tsx          # Footer newsletter signup (Supabase)
 ├── FaqSchema.tsx               # FAQ JSON-LD
 ├── Header.tsx / Footer.tsx
 lib/
 ├── articles.ts                 # Reads MDX frontmatter (title, description, dates, author, FAQ)
+├── rates.ts                    # Calculator rate data: Supabase first, static fallback
 ├── site.ts                     # Site URL (from env) and site name
 └── supabase.ts                 # Supabase client (env only, null when unconfigured)
 ```
+
+## Supabase tables
+
+Project `isurance-us` (`us-east-1`, Postgres 17). The site only uses the
+public anon key; row-level security allows public SELECT on the rate
+tables and public INSERT on the form tables.
+
+| Table | Columns | Used by |
+|---|---|---|
+| `state_auto_rates` | `state_code`, `state_name`, `age`, `coverage` (`full` / `liability`), `monthly_low`, `monthly_high`, `source` | Car Insurance Cost Estimator |
+| `pet_rates` | `pet_type` (`dog` / `cat`), `breed` (nullable), `plan` (`accident-only` / `accident-illness`), `monthly_low`, `monthly_high`, `source` | Pet Vet Bill Calculator |
+| `contact_submissions` | `name`, `email`, `message` | Contact form |
+| `newsletter_subscribers` | `email` (unique) | Footer newsletter form |
+
+Notes:
+
+- If Supabase env vars are missing or a rates query fails, both
+  calculators fall back to the static reference ranges in `lib/rates.ts`
+  (the same values currently stored in Supabase) and still show the
+  source and the estimate disclaimer.
+- The contact form has a Topic dropdown but the table has no `topic`
+  column, so the topic is stored as the first line of `message`.
+- A newsletter signup for an email that is already subscribed is
+  reported as "already on the list", not as an error.
+- The calculators have no data for most state/age combinations. In that
+  case they show the national average (19-year-old reference data) and
+  say so honestly, plus a note that prices vary by age.
+- Vet cost figures shown as "not covered" come from the AVMA
+  (2024–2026): routine care $200–$400/year (dog), $150–$300/year (cat);
+  average total vet spending $598/year (dog), $529/year (cat); emergency
+  visits $800–$1,500, emergency surgery $3,000–$8,000+.
 
 ## Adding an article
 

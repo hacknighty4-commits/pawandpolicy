@@ -1,4 +1,5 @@
 import Link from "next/link";
+import NewsletterForm from "@/components/NewsletterForm";
 import { SITE_NAME } from "@/lib/site";
 
 export default function Footer() {
@@ -6,7 +7,17 @@ export default function Footer() {
   return (
     <footer className="border-t border-slate-200 bg-slate-50">
       <div className="mx-auto max-w-5xl px-4 py-10">
-        <div className="grid gap-8 sm:grid-cols-3">
+        <div className="rounded-xl border border-slate-200 bg-white p-5">
+          <p className="text-base font-bold text-slate-900">
+            One money-saving tip a month
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-slate-600">
+            A new guide and one tip to pay less for insurance — no spam, and
+            you can leave anytime.
+          </p>
+          <NewsletterForm />
+        </div>
+        <div className="mt-8 grid gap-8 sm:grid-cols-3">
           <div>
             <p className="text-lg font-extrabold tracking-tight text-slate-900">
               <span className="text-teal-700">Paw</span> &amp;{" "}

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { MDXRemote } from "next-mdx-remote";
-import { serialize } from "next-mdx-remote/serialize";
+import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import ArticleLayout from "@/components/ArticleLayout";
 import {
@@ -43,17 +42,16 @@ export default async function PetArticlePage({ params }: PageProps) {
   const article = getArticleContent("pet", slug);
   if (!article) notFound();
 
-  const mdxSource = await serialize(article.content, {
-    mdxOptions: { remarkPlugins: [remarkGfm] },
-  });
-
   const related = getAllArticles()
     .filter((item) => item.category === "pet" && item.slug !== slug)
     .slice(0, 3);
 
   return (
     <ArticleLayout meta={article.meta} related={related}>
-      <MDXRemote {...mdxSource} />
+      <MDXRemote
+        source={article.content}
+        options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
+      />
     </ArticleLayout>
   );
 }

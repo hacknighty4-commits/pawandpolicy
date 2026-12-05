@@ -19,6 +19,16 @@ const STATIC_PAGES: {
   { path: "/auto", priority: 0.9, changeFrequency: "weekly" },
   { path: "/pet", priority: 0.9, changeFrequency: "weekly" },
   { path: "/tools", priority: 0.9, changeFrequency: "weekly" },
+  {
+    path: "/tools/car-insurance-cost-estimator",
+    priority: 0.8,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/tools/pet-vet-bill-calculator",
+    priority: 0.8,
+    changeFrequency: "monthly",
+  },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
