@@ -31,8 +31,11 @@ export default function PrivacyPolicyPage() {
           this and other websites. Google&apos;s use of advertising cookies
           enables it and its partners to serve ads to you based on your
           visit to this site and/or other sites on the Internet. You may opt
-          out of personalized advertising by visiting Google&apos;s Ads
-          Settings page.
+          out of personalized advertising by visiting{" "}
+          <a href="https://adssettings.google.com">
+            Google&apos;s Ads Settings page
+          </a>
+          .
         </p>
         <h2>Analytics</h2>
         <p>
