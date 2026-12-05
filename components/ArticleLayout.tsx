@@ -1,0 +1,144 @@
+import type { ReactNode } from "react";
+import Link from "next/link";
+import type { ArticleMeta } from "@/lib/articles";
+import AdPlaceholder from "@/components/AdPlaceholder";
+import AuthorBox from "@/components/AuthorBox";
+import FaqSchema from "@/components/FaqSchema";
+
+interface ArticleLayoutProps {
+  meta: ArticleMeta;
+  related: ArticleMeta[];
+  children: ReactNode;
+}
+
+const CATEGORY_LABELS: Record<ArticleMeta["category"], string> = {
+  auto: "Auto Insurance",
+  pet: "Pet Insurance",
+};
+
+export default function ArticleLayout({
+  meta,
+  related,
+  children,
+}: ArticleLayoutProps) {
+  return (
+    <div className="mx-auto max-w-5xl px-4 py-8 sm:py-10">
+      <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
+        <Link href="/" className="hover:text-teal-700">
+          Home
+        </Link>
+        <span aria-hidden="true"> / </span>
+        <Link href={`/${meta.category}`} className="hover:text-teal-700">
+          {CATEGORY_LABELS[meta.category]}
+        </Link>
+        <span aria-hidden="true"> / </span>
+        <span className="text-slate-700">{meta.title}</span>
+      </nav>
+
+      <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_300px]">
+        <article>
+          <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl">
+            {meta.title}
+          </h1>
+          {meta.description && (
+            <p className="mt-4 text-lg leading-relaxed text-slate-600">
+              {meta.description}
+            </p>
+          )}
+          <p className="mt-4 text-sm text-slate-500">
+            By {meta.author}
+            {meta.date && <> · Published {meta.date}</>}
+            {meta.lastReviewed && <> · Last reviewed {meta.lastReviewed}</>}
+          </p>
+
+          <AdPlaceholder slot="in-article" className="mt-6" />
+
+          <div className="prose prose-slate mt-8 max-w-none prose-headings:font-bold prose-headings:text-slate-900 prose-a:text-teal-700 prose-a:no-underline hover:prose-a:underline prose-table:text-sm">
+            {children}
+          </div>
+
+          {meta.faq.length > 0 && (
+            <section aria-label="Frequently asked questions" className="mt-10">
+              <h2 className="text-2xl font-bold text-slate-900">
+                Frequently Asked Questions
+              </h2>
+              <div className="mt-4 space-y-4">
+                {meta.faq.map((item) => (
+                  <div
+                    key={item.question}
+                    className="rounded-lg border border-slate-200 bg-white p-4"
+                  >
+                    <h3 className="font-bold text-slate-900">
+                      {item.question}
+                    </h3>
+                    <p className="mt-1 text-sm leading-relaxed text-slate-600">
+                      {item.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+              <FaqSchema faqs={meta.faq} />
+            </section>
+          )}
+
+          <aside
+            aria-label="Disclaimer"
+            className="mt-10 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-900"
+          >
+            <strong>Disclaimer:</strong> We are not an insurance agent,
+            broker, or company. All prices on this page are average estimates
+            from public sources, not quotes — your actual price depends on
+            your age, state, vehicle or pet, and driving or claims history.
+            Always compare real quotes before you buy.
+          </aside>
+
+          <AuthorBox
+            author={meta.author}
+            lastReviewed={meta.lastReviewed}
+          />
+        </article>
+
+        <aside className="space-y-6">
+          <AdPlaceholder slot="sidebar" />
+          {related.length > 0 && (
+            <nav
+              aria-label="Related guides"
+              className="rounded-xl border border-slate-200 bg-white p-5"
+            >
+              <h2 className="text-base font-bold text-slate-900">
+                Related guides
+              </h2>
+              <ul className="mt-3 space-y-3 text-sm">
+                {related.map((item) => (
+                  <li key={`${item.category}-${item.slug}`}>
+                    <Link
+                      href={`/${item.category}/${item.slug}`}
+                      className="font-medium text-teal-700 hover:underline"
+                    >
+                      {item.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-relaxed text-slate-600">
+            <p className="font-bold text-slate-900">
+              Not sure what coverage you need?
+            </p>
+            <p className="mt-1">
+              Try our free tools to estimate your costs before you compare
+              quotes.
+            </p>
+            <Link
+              href="/tools"
+              className="mt-3 inline-block font-medium text-teal-700 hover:underline"
+            >
+              See all tools →
+            </Link>
+          </div>
+        </aside>
+      </div>
+    </div>
+  );
+}

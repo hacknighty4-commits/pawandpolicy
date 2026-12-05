@@ -1,0 +1,77 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Free Insurance Cost Tools",
+  description:
+    "Free tools to estimate your car insurance premium, your vet bills, and how much coverage you actually need — before you compare quotes.",
+};
+
+// Tool pages are built by the calculator task. This hub lists the three
+// planned tools; each card links to its tool page once it exists.
+const TOOLS = [
+  {
+    slug: "car-insurance-cost-estimator",
+    title: "Car Insurance Cost Estimator",
+    description:
+      "Enter your age, state, car, and coverage to estimate your monthly premium from reference data. An estimate, not a quote.",
+  },
+  {
+    slug: "pet-vet-bill-calculator",
+    title: "Pet Vet Bill Calculator",
+    description:
+      "Estimate common vet bills for your pet's breed and age, and compare them with the cost of insurance.",
+  },
+  {
+    slug: "how-much-car-insurance-do-i-need",
+    title: "How Much Car Insurance Do I Need?",
+    description:
+      "Answer a few questions about your state, car, and assets to get a recommended coverage level. Educational guidance, not financial advice.",
+  },
+];
+
+export default function ToolsHubPage() {
+  return (
+    <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+        Free Insurance Cost Tools
+      </h1>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
+        Estimate your costs before you talk to any insurer. Every tool gives
+        an educational estimate from reference data — never a quote.
+      </p>
+
+      <div className="mt-8 grid gap-4 sm:grid-cols-3">
+        {TOOLS.map((tool) => (
+          <article
+            key={tool.slug}
+            className="flex flex-col rounded-xl border border-slate-200 bg-white p-5"
+          >
+            <span className="inline-flex w-fit rounded-full bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800">
+              Coming soon
+            </span>
+            <h2 className="mt-3 text-lg font-bold text-slate-900">
+              {tool.title}
+            </h2>
+            <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">
+              {tool.description}
+            </p>
+            <Link
+              href={`/tools/${tool.slug}`}
+              className="mt-4 text-sm font-bold text-teal-700 hover:underline"
+              aria-disabled="true"
+            >
+              Open tool →
+            </Link>
+          </article>
+        ))}
+      </div>
+
+      <aside className="mt-10 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-900">
+        <strong>Good to know:</strong> our tools estimate costs from public
+        reference data. They cannot predict what any insurer will charge you.
+        Always compare real quotes before you buy.
+      </aside>
+    </div>
+  );
+}

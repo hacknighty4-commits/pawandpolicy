@@ -1,0 +1,46 @@
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/site";
+import { getAllArticles } from "@/lib/articles";
+
+// Static pages and category hubs. Article URLs are added automatically from
+// the MDX files in content/, so the sitemap stays correct as new guides are
+// published.
+const STATIC_PAGES: {
+  path: string;
+  priority: number;
+  changeFrequency: "monthly" | "weekly";
+}[] = [
+  { path: "", priority: 1, changeFrequency: "monthly" },
+  { path: "/about", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/contact", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/privacy-policy", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/disclaimer", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/terms", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/auto", priority: 0.9, changeFrequency: "weekly" },
+  { path: "/pet", priority: 0.9, changeFrequency: "weekly" },
+  { path: "/tools", priority: 0.9, changeFrequency: "weekly" },
+];
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+
+  const staticUrls: MetadataRoute.Sitemap = STATIC_PAGES.map((page) => ({
+    url: `${SITE_URL}${page.path}`,
+    lastModified: now,
+    changeFrequency: page.changeFrequency,
+    priority: page.priority,
+  }));
+
+  const articleUrls: MetadataRoute.Sitemap = getAllArticles().map(
+    (article) => ({
+      url: `${SITE_URL}/${article.category}/${article.slug}`,
+      lastModified: article.lastReviewed
+        ? new Date(article.lastReviewed)
+        : now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    }),
+  );
+
+  return [...staticUrls, ...articleUrls];
+}
