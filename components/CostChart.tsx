@@ -21,7 +21,11 @@ interface CostChartProps {
 }
 
 const DEFAULT_COLORS = ["#1E3A5F", "#F59E0B", "#94A3B8", "#1E3A5F"];
-const MAX_BARS = 4;
+// Raised from 4 to 6 on 2026-12-05: articles with 5-6 bars (e.g. Best for
+// New Drivers: 6 bars incl. State Farm $169) were silently truncated,
+// so the live chart disagreed with its own table. 6 is the most bars any
+// current article has; keep the cap in sync if an article ever needs more.
+const MAX_BARS = 6;
 const VIEW_WIDTH = 480;
 const BAR_MAX_WIDTH = 440;
 const ROW_HEIGHT = 64;

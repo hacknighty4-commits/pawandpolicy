@@ -4,11 +4,15 @@ import type { ArticleMeta } from "@/lib/articles";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import AuthorBox from "@/components/AuthorBox";
 import AuthorSchema from "@/components/AuthorSchema";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import type { HowToStep } from "@/lib/howto";
 import FaqSchema from "@/components/FaqSchema";
+import HowToSchema from "@/components/HowToSchema";
 
 interface ArticleLayoutProps {
   meta: ArticleMeta;
   related: ArticleMeta[];
+  howTo?: HowToStep[];
   children: ReactNode;
 }
 
@@ -20,21 +24,21 @@ const CATEGORY_LABELS: Record<ArticleMeta["category"], string> = {
 export default function ArticleLayout({
   meta,
   related,
+  howTo,
   children,
 }: ArticleLayoutProps) {
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 sm:py-10">
-      <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
-        <Link href="/" className="hover:text-teal-700">
-          Home
-        </Link>
-        <span aria-hidden="true"> / </span>
-        <Link href={`/${meta.category}`} className="hover:text-teal-700">
-          {CATEGORY_LABELS[meta.category]}
-        </Link>
-        <span aria-hidden="true"> / </span>
-        <span className="text-slate-700">{meta.title}</span>
-      </nav>
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          {
+            label: CATEGORY_LABELS[meta.category],
+            href: `/${meta.category}`,
+          },
+          { label: meta.title },
+        ]}
+      />
 
       <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_300px]">
         <article>
@@ -65,7 +69,12 @@ export default function ArticleLayout({
                 src={meta.image}
                 alt={meta.imageAlt ?? meta.title}
                 className="h-auto w-full rounded-xl object-cover"
-                loading="lazy"
+                // Hero is above the fold (LCP image): load eagerly, not lazy.
+                // Lazy-loading it delayed the first paint of the hero on
+                // some articles (seen 2026-12-05 on the full-coverage 19yo
+                // article, whose SVG is only 3,429 bytes).
+                loading="eager"
+                fetchPriority="high"
                 decoding="async"
               />
             </figure>
@@ -100,6 +109,12 @@ export default function ArticleLayout({
               <FaqSchema faqs={meta.faq} />
             </section>
           )}
+
+          <HowToSchema
+            name={meta.title}
+            description={meta.description}
+            steps={howTo ?? []}
+          />
 
           <aside
             aria-label="Disclaimer"
