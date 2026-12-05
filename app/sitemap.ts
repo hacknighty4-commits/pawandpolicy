@@ -13,7 +13,7 @@ const STATIC_PAGES: {
   { path: "", priority: 1, changeFrequency: "monthly" },
   { path: "/about", priority: 0.8, changeFrequency: "monthly" },
   {
-    path: "/author/bakhtiyar-rozaqi",
+    path: "/author/alex-pratama",
     priority: 0.8,
     changeFrequency: "monthly",
   },

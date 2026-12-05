@@ -29,7 +29,7 @@ export default function AuthorBox({ author, lastReviewed }: AuthorBoxProps) {
       <div>
         <p className="text-sm font-bold text-slate-900">
           Written by{" "}
-          <Link href="/author/bakhtiyar-rozaqi" className="text-teal-700 hover:underline">
+          <Link href="/author/alex-pratama" className="text-teal-700 hover:underline">
             {author}
           </Link>
         </p>
@@ -38,7 +38,7 @@ export default function AuthorBox({ author, lastReviewed }: AuthorBoxProps) {
         </p>
         <p className="mt-2 text-sm">
           <Link
-            href="/author/bakhtiyar-rozaqi"
+            href="/author/alex-pratama"
             className="font-medium text-teal-700 hover:underline"
           >
             More about {AUTHOR_NAME} →

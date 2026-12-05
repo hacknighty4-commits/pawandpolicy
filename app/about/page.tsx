@@ -59,7 +59,7 @@ export default function AboutPage() {
             </p>
             <p className="mt-2 text-sm">
               <Link
-                href="/author/bakhtiyar-rozaqi"
+                href="/author/alex-pratama"
                 className="font-medium text-teal-700 hover:underline"
               >
                 Read the full author profile →

@@ -49,7 +49,7 @@ export default function ArticleLayout({
           <p className="mt-4 text-sm text-slate-500">
             By{" "}
             <Link
-              href="/author/bakhtiyar-rozaqi"
+              href="/author/alex-pratama"
               className="font-medium text-teal-700 hover:underline"
             >
               {meta.author}
