@@ -56,7 +56,7 @@ export default function ArticleLayout({
             By{" "}
             <Link
               href="/author/alex-pratama"
-              className="font-medium text-brand-navy hover:underline"
+              className="font-medium text-teal-700 hover:underline"
             >
               {meta.author}
             </Link>
@@ -84,7 +84,7 @@ export default function ArticleLayout({
 
           <AdPlaceholder slot="in-article" className="mt-6" />
 
-          <div className="prose prose-slate mt-8 max-w-none prose-headings:font-bold prose-headings:text-slate-900 prose-a:text-brand-navy prose-a:no-underline hover:prose-a:underline prose-table:text-sm">
+          <div className="prose prose-slate mt-8 max-w-none prose-headings:font-bold prose-headings:text-slate-900 prose-a:text-teal-700 prose-a:no-underline hover:prose-a:underline prose-table:text-sm">
             {children}
           </div>
 
@@ -137,7 +137,7 @@ export default function ArticleLayout({
                   <li key={`${item.category}-${item.slug}`}>
                     <Link
                       href={`/${item.category}/${item.slug}`}
-                      className="font-medium text-brand-navy hover:underline"
+                      className="font-medium text-teal-700 hover:underline"
                     >
                       {item.title}
                     </Link>
@@ -157,20 +157,20 @@ export default function ArticleLayout({
             <div className="mt-3 space-y-1 text-sm">
               <Link
                 href="/tools/car-insurance-cost-estimator"
-                className="block font-medium text-brand-navy hover:underline"
+                className="block font-medium text-teal-700 hover:underline"
               >
                 Car Insurance Cost Estimator →
               </Link>
               <Link
                 href="/tools/pet-vet-bill-calculator"
-                className="block font-medium text-brand-navy hover:underline"
+                className="block font-medium text-teal-700 hover:underline"
               >
                 Pet Vet Bill Calculator →
               </Link>
             </div>
             <Link
               href="/tools"
-              className="mt-3 inline-block font-medium text-brand-navy hover:underline"
+              className="mt-3 inline-block font-medium text-teal-700 hover:underline"
             >
               See all tools →
             </Link>

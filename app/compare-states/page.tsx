@@ -60,7 +60,7 @@ export default function CompareStatesPage() {
           </thead>
           <tbody>
             {national && (
-              <tr className="border-b border-slate-200 bg-brand-navy-tint/60 font-semibold">
+              <tr className="border-b border-slate-200 bg-teal-50/60 font-semibold">
                 <td className="px-4 py-3 text-slate-900">
                   United States (national average)
                 </td>
@@ -73,7 +73,7 @@ export default function CompareStatesPage() {
                 <td className="px-4 py-3">
                   <Link
                     href={NATIONAL_GUIDE}
-                    className="font-medium text-brand-navy hover:underline"
+                    className="font-medium text-teal-700 hover:underline"
                   >
                     National guide →
                   </Link>
@@ -95,7 +95,7 @@ export default function CompareStatesPage() {
                 <td className="px-4 py-3">
                   <Link
                     href={STATE_HUBS[rate.state_code] ?? NATIONAL_GUIDE}
-                    className="font-medium text-brand-navy hover:underline"
+                    className="font-medium text-teal-700 hover:underline"
                   >
                     {STATE_HUBS[rate.state_code]
                       ? `${rate.state_name} guide →`
@@ -131,14 +131,14 @@ export default function CompareStatesPage() {
           We add states as we research them — start with the{" "}
           <Link
             href="/tools/car-insurance-cost-estimator"
-            className="font-medium text-brand-navy hover:underline"
+            className="font-medium text-teal-700 hover:underline"
           >
             Car Insurance Cost Estimator
           </Link>{" "}
           for a rough estimate, or browse the{" "}
           <Link
             href="/states"
-            className="font-medium text-brand-navy hover:underline"
+            className="font-medium text-teal-700 hover:underline"
           >
             states we already cover
           </Link>
@@ -153,7 +153,7 @@ export default function CompareStatesPage() {
         always compare real quotes before you buy. See{" "}
         <Link
           href="/how-we-research"
-          className="font-medium text-brand-navy underline"
+          className="font-medium text-teal-700 underline"
         >
           how we research
         </Link>{" "}

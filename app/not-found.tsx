@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function NotFoundPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
-      <p className="text-sm font-bold uppercase tracking-wide text-brand-navy">
+      <p className="text-sm font-bold uppercase tracking-wide text-teal-700">
         404 — Page not found
       </p>
       <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
@@ -68,7 +68,7 @@ export default function NotFoundPage() {
           >
             <Link
               href={item.href}
-              className="text-lg font-bold text-brand-navy hover:underline"
+              className="text-lg font-bold text-teal-700 hover:underline"
             >
               {item.label}
             </Link>
@@ -83,7 +83,7 @@ export default function NotFoundPage() {
         Still stuck?{" "}
         <Link
           href="/contact"
-          className="font-semibold text-brand-navy hover:underline"
+          className="font-semibold text-teal-700 hover:underline"
         >
           Contact us
         </Link>{" "}

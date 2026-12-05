@@ -124,7 +124,7 @@ export default async function StateHubPage({ params }: PageProps) {
           >
             <Link
               href={`/auto/${article.slug}`}
-              className="text-lg font-bold text-brand-navy hover:underline"
+              className="text-lg font-bold text-teal-700 hover:underline"
             >
               {article.title}
             </Link>
@@ -153,7 +153,7 @@ export default async function StateHubPage({ params }: PageProps) {
           >
             <Link
               href={`/auto/${article.slug}`}
-              className="text-lg font-bold text-brand-navy hover:underline"
+              className="text-lg font-bold text-teal-700 hover:underline"
             >
               {article.title}
             </Link>
@@ -167,11 +167,11 @@ export default async function StateHubPage({ params }: PageProps) {
       </ul>
 
       <p className="mt-8 text-sm leading-relaxed text-slate-600">
-        <Link href="/states" className="font-semibold text-brand-navy hover:underline">
+        <Link href="/states" className="font-semibold text-teal-700 hover:underline">
           Browse all states
         </Link>{" "}
         or see all{" "}
-        <Link href="/auto" className="font-semibold text-brand-navy hover:underline">
+        <Link href="/auto" className="font-semibold text-teal-700 hover:underline">
           auto insurance guides
         </Link>
         .

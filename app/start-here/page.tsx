@@ -111,7 +111,7 @@ export default function StartHerePage() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm font-medium text-brand-navy hover:underline"
+                    className="text-sm font-medium text-teal-700 hover:underline"
                   >
                     {link.label} →
                   </Link>
@@ -128,42 +128,42 @@ export default function StartHerePage() {
           Browse all car insurance guides on the{" "}
           <Link
             href="/auto"
-            className="font-medium text-brand-navy hover:underline"
+            className="font-medium text-teal-700 hover:underline"
           >
             auto insurance hub
           </Link>{" "}
           or all pet insurance guides on the{" "}
           <Link
             href="/pet"
-            className="font-medium text-brand-navy hover:underline"
+            className="font-medium text-teal-700 hover:underline"
           >
             pet insurance hub
           </Link>
           . Looking for one state or one breed? Try the{" "}
           <Link
             href="/states"
-            className="font-medium text-brand-navy hover:underline"
+            className="font-medium text-teal-700 hover:underline"
           >
             state guides
           </Link>{" "}
           or the{" "}
           <Link
             href="/breeds"
-            className="font-medium text-brand-navy hover:underline"
+            className="font-medium text-teal-700 hover:underline"
           >
             breed guides
           </Link>
           . And if a word does not make sense, the{" "}
           <Link
             href="/glossary"
-            className="font-medium text-brand-navy hover:underline"
+            className="font-medium text-teal-700 hover:underline"
           >
             glossary
           </Link>{" "}
           explains it in plain English. To see how we research prices, read{" "}
           <Link
             href="/how-we-research"
-            className="font-medium text-brand-navy hover:underline"
+            className="font-medium text-teal-700 hover:underline"
           >
             How We Research
           </Link>

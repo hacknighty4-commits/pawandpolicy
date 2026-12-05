@@ -32,7 +32,7 @@ export default function AutoHubPage() {
       <p className="mt-4 text-sm leading-relaxed text-slate-600">
         <Link
           href="/states"
-          className="font-semibold text-brand-navy hover:underline"
+          className="font-semibold text-teal-700 hover:underline"
         >
           Browse by state
         </Link>{" "}
@@ -57,7 +57,7 @@ export default function AutoHubPage() {
             >
               <Link
                 href={`/auto/${article.slug}`}
-                className="text-lg font-bold text-brand-navy hover:underline"
+                className="text-lg font-bold text-teal-700 hover:underline"
               >
                 {article.title}
               </Link>

@@ -27,12 +27,12 @@ export default function CalculatorCard({
   return (
     <div
       id="calculator-card"
-      className="not-prose my-8 rounded-xl border border-slate-200 bg-brand-navy-tint p-5"
+      className="not-prose my-8 rounded-xl border border-teal-200 bg-teal-50 p-5"
     >
-      <p className="text-sm font-bold uppercase tracking-wide text-brand-navy">
+      <p className="text-sm font-bold uppercase tracking-wide text-teal-800">
         Your estimated cost
       </p>
-      <p className="mt-1 text-xs font-bold uppercase tracking-wide text-brand-navy">
+      <p className="mt-1 text-xs font-bold uppercase tracking-wide text-teal-700">
         {TOOL_LABELS[tool]}
       </p>
       <p className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900">
@@ -51,7 +51,7 @@ export default function CalculatorCard({
       </p>
       <Link
         href={href}
-        className="mt-4 inline-block rounded-lg bg-brand-navy px-5 py-3 text-sm font-bold text-white hover:bg-brand-navy-dark"
+        className="mt-4 inline-block rounded-lg bg-teal-700 px-5 py-3 text-sm font-bold text-white hover:bg-teal-800"
       >
         Try Your Own Estimate →
       </Link>

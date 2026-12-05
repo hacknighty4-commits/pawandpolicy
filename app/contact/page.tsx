@@ -23,7 +23,7 @@ export default function ContactPage() {
         You can also email us directly at{" "}
         <a
           href="mailto:hello@pawandpolicy.com"
-          className="font-bold text-brand-navy hover:underline"
+          className="font-bold text-teal-700 hover:underline"
         >
           hello@pawandpolicy.com
         </a>

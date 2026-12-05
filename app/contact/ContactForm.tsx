@@ -53,7 +53,7 @@ export default function ContactForm() {
     return (
       <div
         role="status"
-        className="rounded-xl border border-slate-200 bg-brand-navy-tint p-5 text-sm leading-relaxed text-brand-navy"
+        className="rounded-xl border border-teal-200 bg-teal-50 p-5 text-sm leading-relaxed text-teal-900"
       >
         <p className="font-bold">Thanks for reaching out.</p>
         <p className="mt-1">
@@ -68,7 +68,7 @@ export default function ContactForm() {
     return (
       <div
         role="status"
-        className="rounded-xl border border-slate-200 bg-brand-navy-tint p-5 text-sm leading-relaxed text-brand-navy"
+        className="rounded-xl border border-teal-200 bg-teal-50 p-5 text-sm leading-relaxed text-teal-900"
       >
         <p className="font-bold">Thanks for reaching out.</p>
         <p className="mt-1">
@@ -94,7 +94,7 @@ export default function ContactForm() {
           type="text"
           required
           autoComplete="name"
-          className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
         />
       </div>
       <div>
@@ -110,7 +110,7 @@ export default function ContactForm() {
           type="email"
           required
           autoComplete="email"
-          className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
         />
       </div>
       <div>
@@ -123,7 +123,7 @@ export default function ContactForm() {
         <select
           id="topic"
           name="topic"
-          className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
         >
           {TOPICS.map((topic) => (
             <option key={topic} value={topic}>
@@ -144,7 +144,7 @@ export default function ContactForm() {
           name="message"
           rows={6}
           required
-          className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
         />
       </div>
       {status === "error" && (
@@ -156,7 +156,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="rounded-lg bg-brand-navy px-5 py-3 text-sm font-bold text-white hover:bg-brand-navy-dark disabled:opacity-60"
+        className="rounded-lg bg-teal-700 px-5 py-3 text-sm font-bold text-white hover:bg-teal-800 disabled:opacity-60"
       >
         {status === "sending" ? "Sending…" : "Send message"}
       </button>

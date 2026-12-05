@@ -44,12 +44,12 @@ export default function FaqAccordion({
                 aria-expanded={open}
                 aria-controls={`${idPrefix}-panel-${i}`}
                 onClick={() => setOpenIndex(openIndex === i ? null : i)}
-                className="flex w-full items-center justify-between gap-4 p-4 text-left font-bold text-slate-900 transition-colors duration-150 hover:text-brand-navy"
+                className="flex w-full items-center justify-between gap-4 p-4 text-left font-bold text-slate-900 transition-colors duration-150 hover:text-teal-700"
               >
                 <span>{faq.question}</span>
                 <span
                   aria-hidden="true"
-                  className="shrink-0 text-xl font-bold leading-none text-brand-navy"
+                  className="shrink-0 text-xl font-bold leading-none text-teal-700"
                 >
                   {open ? "−" : "+"}
                 </span>

@@ -38,13 +38,13 @@ export default function HomePage() {
   return (
     <div>
       {/* Hero */}
-      <section className="bg-gradient-to-br from-brand-navy via-brand-navy to-brand-navy-dark">
+      <section className="border-b border-slate-200 bg-slate-50">
         <div className="mx-auto max-w-5xl px-4 py-12 sm:py-16">
-          <h1 className="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
+          <h1 className="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl">
             How much does insurance really cost? We explain it in plain
             English.
           </h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/90">
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
             Beginner-friendly guides to car insurance and pet insurance in
             the US — real price ranges, state-by-state breakdowns, and honest
             comparisons, so you can pick what is most worth it for your
@@ -53,25 +53,25 @@ export default function HomePage() {
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
               href="/auto"
-              className="rounded-lg bg-brand-orange px-6 py-3 text-base font-bold text-brand-navy transition-colors duration-150 hover:bg-amber-400"
+              className="rounded-lg bg-teal-700 px-6 py-3 text-base font-bold text-white transition-colors duration-150 hover:bg-teal-800"
             >
               Car insurance guides
             </Link>
             <Link
               href="/pet"
-              className="rounded-lg border border-white/70 px-5 py-3 text-sm font-bold text-white transition-colors duration-150 hover:border-white hover:bg-white hover:text-brand-navy"
+              className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-bold text-slate-800 transition-colors duration-150 hover:border-teal-700 hover:text-teal-700"
             >
               Pet insurance guides
             </Link>
             <Link
               href="/tools"
-              className="rounded-lg border border-white/70 px-5 py-3 text-sm font-bold text-white transition-colors duration-150 hover:border-white hover:bg-white hover:text-brand-navy"
+              className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-bold text-slate-800 transition-colors duration-150 hover:border-teal-700 hover:text-teal-700"
             >
               Free cost tools
             </Link>
             <Link
               href="/start-here"
-              className="rounded-lg border border-white/70 px-5 py-3 text-sm font-bold text-white transition-colors duration-150 hover:border-white hover:bg-white hover:text-brand-navy"
+              className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-bold text-slate-800 transition-colors duration-150 hover:border-teal-700 hover:text-teal-700"
             >
               New here? Start here →
             </Link>
@@ -79,26 +79,26 @@ export default function HomePage() {
           <div className="mt-6 max-w-md">
             <SearchBox />
           </div>
-          <p className="mt-5 text-sm font-medium text-white/90">
+          <p className="mt-5 text-sm font-medium text-slate-600">
             ✓ Not an agent · ✓ Prices from public sources · ✓ Free tools, no
             sign-up
           </p>
-          <dl className="mt-8 grid gap-6 border-t border-white/20 pt-6 sm:grid-cols-3">
+          <dl className="mt-8 grid gap-6 border-t border-slate-200 pt-6 sm:grid-cols-3">
             <div>
-              <dt className="text-sm text-white/80">Full coverage at 19</dt>
-              <dd className="mt-1 text-2xl font-extrabold text-brand-orange">
+              <dt className="text-sm text-slate-600">Full coverage at 19</dt>
+              <dd className="mt-1 text-2xl font-extrabold text-teal-700">
                 $359/mo
               </dd>
             </div>
             <div>
-              <dt className="text-sm text-white/80">Dog insurance</dt>
-              <dd className="mt-1 text-2xl font-extrabold text-brand-orange">
+              <dt className="text-sm text-slate-600">Dog insurance</dt>
+              <dd className="mt-1 text-2xl font-extrabold text-teal-700">
                 $62/mo
               </dd>
             </div>
             <div>
-              <dt className="text-sm text-white/80">Beginner guides</dt>
-              <dd className="mt-1 text-2xl font-extrabold text-brand-orange">
+              <dt className="text-sm text-slate-600">Beginner guides</dt>
+              <dd className="mt-1 text-2xl font-extrabold text-teal-700">
                 25 guides
               </dd>
             </div>
@@ -116,7 +116,7 @@ export default function HomePage() {
               What we help you figure out
             </h2>
             <div className="mt-5 grid gap-4 sm:grid-cols-3">
-              <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-navy hover:shadow-md">
+              <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-700 hover:shadow-md">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -125,7 +125,7 @@ export default function HomePage() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   aria-hidden="true"
-                  className="h-8 w-8 text-brand-navy"
+                  className="h-8 w-8 text-teal-700"
                 >
                   <path d="M4 16v-3.5L6.5 8h11L20 12.5V16" />
                   <path d="M4 16h2.3" />
@@ -134,7 +134,7 @@ export default function HomePage() {
                   <circle cx="8" cy="16.5" r="1.7" />
                   <circle cx="16" cy="16.5" r="1.7" />
                 </svg>
-                <p className="mt-3 text-xs font-bold uppercase tracking-wide text-brand-navy">
+                <p className="mt-3 text-xs font-bold uppercase tracking-wide text-teal-700">
                   Auto insurance · 60%
                 </p>
                 <h3 className="mt-2 text-lg font-bold text-slate-900">
@@ -147,17 +147,17 @@ export default function HomePage() {
                 </p>
                 <Link
                   href="/auto"
-                  className="mt-3 inline-block text-sm font-bold text-brand-navy transition-colors duration-150 hover:underline"
+                  className="mt-3 inline-block text-sm font-bold text-teal-700 transition-colors duration-150 hover:underline"
                 >
                   Browse auto guides →
                 </Link>
               </article>
-              <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-navy hover:shadow-md">
+              <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-700 hover:shadow-md">
                 <svg
                   viewBox="0 0 24 24"
                   fill="currentColor"
                   aria-hidden="true"
-                  className="h-8 w-8 text-brand-navy"
+                  className="h-8 w-8 text-teal-700"
                 >
                   <ellipse cx="12" cy="15.2" rx="4.5" ry="3.8" />
                   <ellipse
@@ -189,7 +189,7 @@ export default function HomePage() {
                     transform="rotate(15 18.2 10.5)"
                   />
                 </svg>
-                <p className="mt-3 text-xs font-bold uppercase tracking-wide text-brand-navy">
+                <p className="mt-3 text-xs font-bold uppercase tracking-wide text-teal-700">
                   Pet insurance · 30%
                 </p>
                 <h3 className="mt-2 text-lg font-bold text-slate-900">
@@ -201,12 +201,12 @@ export default function HomePage() {
                 </p>
                 <Link
                   href="/pet"
-                  className="mt-3 inline-block text-sm font-bold text-brand-navy transition-colors duration-150 hover:underline"
+                  className="mt-3 inline-block text-sm font-bold text-teal-700 transition-colors duration-150 hover:underline"
                 >
                   Browse pet guides →
                 </Link>
               </article>
-              <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-navy hover:shadow-md">
+              <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-700 hover:shadow-md">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -215,7 +215,7 @@ export default function HomePage() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   aria-hidden="true"
-                  className="h-8 w-8 text-brand-navy"
+                  className="h-8 w-8 text-teal-700"
                 >
                   <rect x="5" y="3" width="14" height="18" rx="2" />
                   <path d="M8.5 7.5h7" />
@@ -226,7 +226,7 @@ export default function HomePage() {
                   <path d="M12 15.5h.01" />
                   <path d="M15.5 15.5h.01" />
                 </svg>
-                <p className="mt-3 text-xs font-bold uppercase tracking-wide text-brand-navy">
+                <p className="mt-3 text-xs font-bold uppercase tracking-wide text-teal-700">
                   Tools · 10%
                 </p>
                 <h3 className="mt-2 text-lg font-bold text-slate-900">
@@ -240,26 +240,26 @@ export default function HomePage() {
                 <div className="mt-3 space-y-1 text-sm">
                   <Link
                     href="/tools/car-insurance-cost-estimator"
-                    className="block font-bold text-brand-navy transition-colors duration-150 hover:underline"
+                    className="block font-bold text-teal-700 transition-colors duration-150 hover:underline"
                   >
                     Car Insurance Cost Estimator →
                   </Link>
                   <Link
                     href="/tools/pet-vet-bill-calculator"
-                    className="block font-bold text-brand-navy transition-colors duration-150 hover:underline"
+                    className="block font-bold text-teal-700 transition-colors duration-150 hover:underline"
                   >
                     Pet Vet Bill Calculator →
                   </Link>
                   <Link
                     href="/tools/coverage-needs-calculator"
-                    className="block font-bold text-brand-navy transition-colors duration-150 hover:underline"
+                    className="block font-bold text-teal-700 transition-colors duration-150 hover:underline"
                   >
                     Coverage Needs Calculator →
                   </Link>
                 </div>
                 <Link
                   href="/tools"
-                  className="mt-3 inline-block text-sm font-bold text-brand-navy transition-colors duration-150 hover:underline"
+                  className="mt-3 inline-block text-sm font-bold text-teal-700 transition-colors duration-150 hover:underline"
                 >
                   See all tools →
                 </Link>
@@ -275,7 +275,7 @@ export default function HomePage() {
               Built for three kinds of beginners
             </h2>
             <div className="mt-5 grid gap-4 sm:grid-cols-3">
-              <article className="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-navy hover:shadow-md">
+              <article className="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-700 hover:shadow-md">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -284,7 +284,7 @@ export default function HomePage() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   aria-hidden="true"
-                  className="h-8 w-8 text-brand-navy"
+                  className="h-8 w-8 text-teal-700"
                 >
                   <circle cx="12" cy="12" r="8.5" />
                   <circle cx="12" cy="12" r="2.5" />
@@ -302,17 +302,17 @@ export default function HomePage() {
                 </p>
                 <Link
                   href="/start-here#new-drivers"
-                  className="mt-4 inline-block self-start rounded-lg border border-brand-navy px-4 py-2 text-sm font-bold text-brand-navy transition-colors duration-150 hover:bg-brand-navy hover:text-white"
+                  className="mt-4 inline-block self-start rounded-lg border border-teal-700 px-4 py-2 text-sm font-bold text-teal-700 transition-colors duration-150 hover:bg-teal-700 hover:text-white"
                 >
                   Start →
                 </Link>
               </article>
-              <article className="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-navy hover:shadow-md">
+              <article className="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-700 hover:shadow-md">
                 <svg
                   viewBox="0 0 24 24"
                   fill="currentColor"
                   aria-hidden="true"
-                  className="h-8 w-8 text-brand-navy"
+                  className="h-8 w-8 text-teal-700"
                 >
                   <ellipse cx="12" cy="15.2" rx="4.5" ry="3.8" />
                   <ellipse
@@ -352,12 +352,12 @@ export default function HomePage() {
                 </p>
                 <Link
                   href="/start-here#new-pet-owners"
-                  className="mt-4 inline-block self-start rounded-lg border border-brand-navy px-4 py-2 text-sm font-bold text-brand-navy transition-colors duration-150 hover:bg-brand-navy hover:text-white"
+                  className="mt-4 inline-block self-start rounded-lg border border-teal-700 px-4 py-2 text-sm font-bold text-teal-700 transition-colors duration-150 hover:bg-teal-700 hover:text-white"
                 >
                   Start →
                 </Link>
               </article>
-              <article className="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-navy hover:shadow-md">
+              <article className="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-700 hover:shadow-md">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -366,7 +366,7 @@ export default function HomePage() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   aria-hidden="true"
-                  className="h-8 w-8 text-brand-navy"
+                  className="h-8 w-8 text-teal-700"
                 >
                   <circle cx="12" cy="12" r="8.5" />
                   <path d="M3.5 12h17" />
@@ -382,7 +382,7 @@ export default function HomePage() {
                 </p>
                 <Link
                   href="/start-here#new-residents"
-                  className="mt-4 inline-block self-start rounded-lg border border-brand-navy px-4 py-2 text-sm font-bold text-brand-navy transition-colors duration-150 hover:bg-brand-navy hover:text-white"
+                  className="mt-4 inline-block self-start rounded-lg border border-teal-700 px-4 py-2 text-sm font-bold text-teal-700 transition-colors duration-150 hover:bg-teal-700 hover:text-white"
                 >
                   Start →
                 </Link>
@@ -407,7 +407,7 @@ export default function HomePage() {
                 {latest.map((article) => (
                   <li
                     key={`${article.category}-${article.slug}`}
-                    className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-navy hover:shadow-md"
+                    className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-700 hover:shadow-md"
                   >
                     <Link
                       href={`/${article.category}/${article.slug}`}
@@ -424,15 +424,15 @@ export default function HomePage() {
                       )}
                       <div className="p-5">
                         <span
-                          className={`inline-block rounded-full px-2.5 py-0.5 text-xs font-bold text-brand-navy ${
+                          className={`inline-block rounded-full px-2.5 py-0.5 text-xs font-bold text-teal-700 ${
                             article.category === "auto"
-                              ? "bg-brand-navy-tint"
-                              : "bg-brand-orange-light"
+                              ? "bg-teal-50"
+                              : "bg-teal-50"
                           }`}
                         >
                           {article.category === "auto" ? "Auto" : "Pet"}
                         </span>
-                        <h3 className="mt-2 text-lg font-bold leading-snug text-slate-900 transition-colors duration-150 group-hover:text-brand-navy">
+                        <h3 className="mt-2 text-lg font-bold leading-snug text-slate-900 transition-colors duration-150 group-hover:text-teal-700">
                           {article.title}
                         </h3>
                         {article.description && (

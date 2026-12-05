@@ -54,7 +54,7 @@ export default function BreedsIndexPage() {
           >
             <Link
               href={`/breeds/${breed.slug}`}
-              className="text-lg font-bold text-brand-navy hover:underline"
+              className="text-lg font-bold text-teal-700 hover:underline"
             >
               Pet Insurance for {breed.name}
             </Link>
@@ -67,7 +67,7 @@ export default function BreedsIndexPage() {
 
       <p className="mt-8 text-sm leading-relaxed text-slate-600">
         Looking for the basics first? Start with our{" "}
-        <Link href="/pet" className="font-semibold text-brand-navy hover:underline">
+        <Link href="/pet" className="font-semibold text-teal-700 hover:underline">
           pet insurance guides
         </Link>
         .

@@ -17,8 +17,8 @@ export default function Header() {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
         <Link href="/" className="shrink-0 text-xl font-extrabold tracking-tight text-slate-900">
-          <span className="text-brand-navy">Paw</span> &amp;{" "}
-          <span className="text-brand-navy">Policy</span>
+          <span className="text-teal-700">Paw</span> &amp;{" "}
+          <span className="text-teal-700">Policy</span>
         </Link>
         <nav
           aria-label="Main navigation"
@@ -30,7 +30,7 @@ export default function Header() {
               href={link.href}
               className={
                 link.href === "/start-here"
-                  ? "whitespace-nowrap rounded-md px-2 py-1.5 font-bold text-brand-navy hover:bg-brand-navy-tint sm:px-3"
+                  ? "whitespace-nowrap rounded-md px-2 py-1.5 font-bold text-teal-700 hover:bg-teal-50 sm:px-3"
                   : "whitespace-nowrap rounded-md px-2 py-1.5 hover:bg-slate-100 hover:text-slate-900 sm:px-3"
               }
             >

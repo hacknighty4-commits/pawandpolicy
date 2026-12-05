@@ -107,7 +107,7 @@ export default async function BreedHubPage({ params }: PageProps) {
           >
             <Link
               href={`/pet/${article.slug}`}
-              className="text-lg font-bold text-brand-navy hover:underline"
+              className="text-lg font-bold text-teal-700 hover:underline"
             >
               {article.title}
             </Link>
@@ -136,7 +136,7 @@ export default async function BreedHubPage({ params }: PageProps) {
           >
             <Link
               href={`/pet/${article.slug}`}
-              className="text-lg font-bold text-brand-navy hover:underline"
+              className="text-lg font-bold text-teal-700 hover:underline"
             >
               {article.title}
             </Link>
@@ -150,11 +150,11 @@ export default async function BreedHubPage({ params }: PageProps) {
       </ul>
 
       <p className="mt-8 text-sm leading-relaxed text-slate-600">
-        <Link href="/breeds" className="font-semibold text-brand-navy hover:underline">
+        <Link href="/breeds" className="font-semibold text-teal-700 hover:underline">
           Browse all breeds
         </Link>{" "}
         or see all{" "}
-        <Link href="/pet" className="font-semibold text-brand-navy hover:underline">
+        <Link href="/pet" className="font-semibold text-teal-700 hover:underline">
           pet insurance guides
         </Link>
         .

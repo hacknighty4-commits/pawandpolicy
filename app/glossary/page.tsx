@@ -34,7 +34,7 @@ const TERMS: Term[] = [
         state requires at least some liability coverage.{" "}
         <Link
           href="/auto/what-is-liability-car-insurance"
-          className="font-medium text-brand-navy hover:underline"
+          className="font-medium text-teal-700 hover:underline"
         >
           See: what is liability car insurance →
         </Link>
@@ -50,7 +50,7 @@ const TERMS: Term[] = [
         single policy type, and it does not cover literally everything.{" "}
         <Link
           href="/auto/what-is-full-coverage-car-insurance"
-          className="font-medium text-brand-navy hover:underline"
+          className="font-medium text-teal-700 hover:underline"
         >
           See: what is full coverage car insurance →
         </Link>
@@ -131,7 +131,7 @@ const TERMS: Term[] = [
         It is the cheapest type of pet insurance.{" "}
         <Link
           href="/pet/accident-only-vs-accident-and-illness-pet-insurance"
-          className="font-medium text-brand-navy hover:underline"
+          className="font-medium text-teal-700 hover:underline"
         >
           See: accident-only vs. accident-and-illness →
         </Link>
@@ -148,7 +148,7 @@ const TERMS: Term[] = [
         sends pets to the vet.{" "}
         <Link
           href="/pet/accident-only-vs-accident-and-illness-pet-insurance"
-          className="font-medium text-brand-navy hover:underline"
+          className="font-medium text-teal-700 hover:underline"
         >
           See: accident-only vs. accident-and-illness →
         </Link>
@@ -202,7 +202,7 @@ export default function GlossaryPage() {
         Still confused by a word in one of our guides? Email us at{" "}
         <a
           href="mailto:hello@pawandpolicy.com"
-          className="font-medium text-brand-navy hover:underline"
+          className="font-medium text-teal-700 hover:underline"
         >
           hello@pawandpolicy.com
         </a>{" "}

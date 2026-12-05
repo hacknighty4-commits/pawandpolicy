@@ -119,7 +119,7 @@ export default function PetVetBillCalculator() {
                   value={value}
                   checked={petType === value}
                   onChange={() => handlePetTypeChange(value)}
-                  className="accent-brand-navy"
+                  className="accent-teal-700"
                 />
                 {value === "dog" ? "Dog" : "Cat"}
               </label>
@@ -139,7 +139,7 @@ export default function PetVetBillCalculator() {
             name="breed"
             value={breed}
             onChange={(event) => setBreed(event.target.value)}
-            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
           >
             {breeds.map((option) => (
               <option key={option} value={option}>
@@ -166,7 +166,7 @@ export default function PetVetBillCalculator() {
             name="age"
             value={age}
             onChange={(event) => setAge(event.target.value as Age)}
-            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-brand-navy focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
           >
             {(Object.keys(AGE_LABELS) as Age[]).map((value) => (
               <option key={value} value={value}>
@@ -192,7 +192,7 @@ export default function PetVetBillCalculator() {
                   value={value}
                   checked={plan === value}
                   onChange={() => setPlan(value)}
-                  className="mt-0.5 accent-brand-navy"
+                  className="mt-0.5 accent-teal-700"
                 />
                 <span>
                   <span className="font-bold text-slate-900">
@@ -209,7 +209,7 @@ export default function PetVetBillCalculator() {
 
         <button
           type="submit"
-          className="rounded-lg bg-brand-navy px-5 py-3 text-sm font-bold text-white hover:bg-brand-navy-dark"
+          className="rounded-lg bg-teal-700 px-5 py-3 text-sm font-bold text-white hover:bg-teal-800"
         >
           Estimate my cost
         </button>
@@ -218,9 +218,9 @@ export default function PetVetBillCalculator() {
       {result && (
         <div
           role="status"
-          className="mt-8 rounded-xl border border-slate-200 bg-brand-navy-tint p-5"
+          className="mt-8 rounded-xl border border-teal-200 bg-teal-50 p-5"
         >
-          <p className="text-sm font-bold uppercase tracking-wide text-brand-navy">
+          <p className="text-sm font-bold uppercase tracking-wide text-teal-800">
             Your estimated premium
           </p>
           <p className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900">
@@ -246,7 +246,7 @@ export default function PetVetBillCalculator() {
             this estimate does not adjust the premium for age.
           </p>
 
-          <div className="mt-5 border-t border-slate-200 pt-4">
+          <div className="mt-5 border-t border-teal-200 pt-4">
             <p className="text-sm font-bold text-slate-900">
               What this plan does not pay for
             </p>

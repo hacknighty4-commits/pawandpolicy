@@ -76,7 +76,7 @@ export default function StickyCta({ category }: StickyCtaProps) {
     <>
       {/* Mobile: thin fixed bar at the bottom of the viewport. */}
       <div className="fixed inset-x-0 bottom-0 z-40 lg:hidden">
-        <div className="flex h-14 items-center justify-between gap-3 border-t border-brand-navy-dark bg-brand-navy px-4 shadow-lg">
+        <div className="flex h-14 items-center justify-between gap-3 border-t border-teal-800 bg-teal-700 px-4 shadow-lg">
           <Link
             href={tool.href}
             className="text-sm font-bold text-white hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
@@ -113,7 +113,7 @@ export default function StickyCta({ category }: StickyCtaProps) {
           type="button"
           onClick={() => setDismissed(true)}
           aria-label="Dismiss calculator shortcut"
-          className="float-right flex h-8 w-8 items-center justify-center rounded-md text-slate-400 hover:bg-slate-100 hover:text-slate-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
+          className="float-right flex h-8 w-8 items-center justify-center rounded-md text-slate-400 hover:bg-slate-100 hover:text-slate-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-700"
         >
           <svg
             className="h-4 w-4"
@@ -135,7 +135,7 @@ export default function StickyCta({ category }: StickyCtaProps) {
         </p>
         <Link
           href={tool.href}
-          className="mt-3 inline-block rounded-lg bg-brand-navy px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-navy-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy focus-visible:ring-offset-2"
+          className="mt-3 inline-block rounded-lg bg-teal-700 px-4 py-2.5 text-sm font-bold text-white hover:bg-teal-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2"
         >
           Estimate your cost →
         </Link>
