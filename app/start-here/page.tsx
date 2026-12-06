@@ -170,6 +170,16 @@ export default function StartHerePage() {
           .
         </p>
         <p>
+          Help other readers:{" "}
+          <Link
+            href="/share-your-rate"
+            className="font-medium text-teal-700 hover:underline"
+          >
+            share what you pay for insurance
+          </Link>
+          . It takes less than a minute, and it is completely anonymous.
+        </p>
+        <p>
           Remember: everything here is an educational estimate, never a
           quote. Always compare real quotes before you buy.
         </p>

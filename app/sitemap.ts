@@ -13,6 +13,11 @@ const STATIC_PAGES: {
   { path: "", priority: 1, changeFrequency: "monthly" },
   { path: "/about", priority: 0.8, changeFrequency: "monthly" },
   { path: "/start-here", priority: 0.8, changeFrequency: "monthly" },
+  {
+    path: "/share-your-rate",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
   { path: "/glossary", priority: 0.8, changeFrequency: "monthly" },
   {
     path: "/how-we-research",
