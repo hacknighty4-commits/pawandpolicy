@@ -5,6 +5,23 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { searchIndex } from "@/lib/searchIndex";
 
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
+// GA4 recommended `search` event. Guarded: fires only once gtag has loaded
+// (it loads via GoogleAnalytics after interactive); silently no-ops
+// otherwise, e.g. when analytics is blocked. Sent on Enter, including
+// zero-result searches (a searched term with no match is a content-gap
+// signal, not a non-event).
+function trackSearch(term: string) {
+  if (typeof window === "undefined") return;
+  if (typeof window.gtag !== "function") return;
+  window.gtag("event", "search", { search_term: term });
+}
+
 const MIN_QUERY_LENGTH = 2;
 const NO_RESULTS_MESSAGE =
   "No guides found. Try Texas, Golden Retriever, or full coverage";
@@ -83,6 +100,10 @@ export default function SearchBox({ idPrefix = "site-search" }: { idPrefix?: str
       return;
     }
     if (event.key === "Enter") {
+      const term = query.trim();
+      if (term.length >= MIN_QUERY_LENGTH) {
+        trackSearch(term);
+      }
       if (showDropdown && results.length > 0) {
         event.preventDefault();
         goToFirstResult();
