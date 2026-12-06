@@ -26,6 +26,15 @@ const BREED_HUBS: Record<string, BreedHub> = {
       "best-pet-insurance-for-golden-retriever",
     ],
   },
+  "labrador-retriever": {
+    name: "Labrador Retrievers",
+    title: "Pet Insurance for Labrador Retrievers",
+    description:
+      "What pet insurance costs for a Labrador Retriever, which plans cover the health problems Labradors are most likely to develop, and how to compare them.",
+    intro:
+      "Labrador Retrievers are wonderful family dogs, but they are prone to expensive health problems like hip dysplasia and cruciate ligament injuries. These guides break down what insurance costs for a Labrador and which plans are worth comparing.",
+    articleSlugs: ["best-pet-insurance-for-labrador"],
+  },
   cats: {
     name: "Cats",
     title: "Pet Insurance for Cats",
