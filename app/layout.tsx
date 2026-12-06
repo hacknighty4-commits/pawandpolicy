@@ -33,6 +33,10 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  other: {
+    // Pinterest domain verification (business account hacknighty4)
+    "p:domain_verify": "dda0d2ecb9d15680edeb2209304f18b7",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
