@@ -245,6 +245,16 @@ export default function CarInsuranceEstimator() {
             </Link>
             . It is anonymous and takes less than a minute.
           </p>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600">
+            Shopping for your first policy?{" "}
+            <a
+              href="/new-driver-insurance-checklist.pdf"
+              className="font-bold text-teal-700 hover:underline"
+            >
+              Download your free New Driver Insurance Checklist (PDF)
+            </a>
+            .
+          </p>
           <div className="mt-5 flex flex-col gap-2 border-t border-teal-200 pt-4 text-sm font-bold">
             <Link
               href="/tools/find-your-cheapest-insurance"
