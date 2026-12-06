@@ -19,14 +19,14 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — Car & Pet Insurance Guides for US Beginners`,
+    default: `${SITE_NAME}: Car & Pet Insurance Guides for US Beginners`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_TAGLINE,
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: `${SITE_NAME} — Car & Pet Insurance Guides for US Beginners`,
+    title: `${SITE_NAME}: Car & Pet Insurance Guides for US Beginners`,
     description: SITE_TAGLINE,
   },
   robots: {

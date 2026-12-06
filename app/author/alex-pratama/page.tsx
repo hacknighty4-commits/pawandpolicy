@@ -4,13 +4,13 @@ import { AUTHOR_BIO, AUTHOR_NAME, AUTHOR_PERSON_JSON_LD } from "@/lib/author";
 import { getAllArticles } from "@/lib/articles";
 
 export const metadata: Metadata = {
-  title: `${AUTHOR_NAME} — Author`,
+  title: `${AUTHOR_NAME}: Author`,
   description: AUTHOR_BIO,
   alternates: { canonical: "/author/alex-pratama" },
   authors: [{ name: AUTHOR_NAME, url: "/author/alex-pratama" }],
   openGraph: {
     type: "profile",
-    title: `${AUTHOR_NAME} — Author | Paw & Policy`,
+    title: `${AUTHOR_NAME}: Author | Paw & Policy`,
     description: AUTHOR_BIO,
   },
 };
@@ -58,10 +58,10 @@ export default function AuthorPage() {
         <h2>Why I started Paw &amp; Policy</h2>
         <p>
           Insurance in the United States is confusing, and the people who
-          need it explained most — new drivers, new pet owners, and new
-          residents — are the ones least likely to find a clear answer. I
+          need it explained most, new drivers, new pet owners, and new
+          residents, are the ones least likely to find a clear answer. I
           started Paw &amp; Policy to give them one: plain-English guides
-          that answer a single question — how much will my car or pet
+          that answer a single question: how much will my car or pet
           insurance cost, and which option is most worth it for my budget?
         </p>
         <p>

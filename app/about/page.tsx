@@ -18,8 +18,8 @@ export default function AboutPage() {
       <div className="prose prose-slate mt-6 max-w-none prose-headings:font-bold prose-headings:text-slate-900">
         <p>
           Paw &amp; Policy exists for one reason: insurance in the United
-          States is confusing, and the people who need it explained most —
-          new drivers, new pet owners, and new residents — are the ones least
+          States is confusing, and the people who need it explained most,
+          new drivers, new pet owners, and new residents, are the ones least
           likely to find a clear answer.
         </p>
         <h2>What we do</h2>
@@ -52,7 +52,7 @@ export default function AboutPage() {
           </svg>
           <div>
             <p className="text-base font-bold text-slate-900">
-              {AUTHOR_NAME} — Independent Insurance Researcher
+              {AUTHOR_NAME}, Independent Insurance Researcher
             </p>
             <p className="mt-1 text-sm leading-relaxed text-slate-600">
               {AUTHOR_BIO}
@@ -70,7 +70,7 @@ export default function AboutPage() {
         <p>
           {AUTHOR_NAME} started Paw &amp; Policy because insurance in the
           United States is confusing, and the people who need it explained
-          most — new drivers, new pet owners, and new residents — are the
+          most, new drivers, new pet owners, and new residents, are the
           ones least likely to find a clear answer. He is not an insurance
           agent or broker, and he does not sell insurance.
         </p>

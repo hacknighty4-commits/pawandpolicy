@@ -22,12 +22,12 @@ export default function PrivacyPolicyPage() {
           This website currently collects almost no personal information. We
           do not require accounts, and we do not track individual visitors.
           If you use the contact form, we receive the name, email address,
-          and message you type in — only to answer you.
+          and message you type in, only to answer you.
         </p>
         <h2>Cookies and advertising</h2>
         <p>
-          When advertising is enabled on this site, third-party vendors —
-          including Google — use cookies to serve ads based on your visits to
+          When advertising is enabled on this site, third-party vendors,
+          including Google, use cookies to serve ads based on your visits to
           this and other websites. Google&apos;s use of advertising cookies
           enables it and its partners to serve ads to you based on your
           visit to this site and/or other sites on the Internet. You may opt
@@ -56,7 +56,7 @@ export default function PrivacyPolicyPage() {
         </p>
         <h2>Changes</h2>
         <p>
-          We may update this policy when the site changes — for example when
+          We may update this policy when the site changes, for example when
           advertising or the newsletter is enabled. The date above always
           shows the latest version.
         </p>

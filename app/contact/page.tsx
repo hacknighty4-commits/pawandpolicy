@@ -16,7 +16,7 @@ export default function ContactPage() {
       </h1>
       <p className="mt-4 leading-relaxed text-slate-600">
         Have a question about a guide, a price we quoted, or something we got
-        wrong? Send us a message — we read everything, and corrections to our
+        wrong? Send us a message. We read everything, and corrections to our
         articles are always welcome.
       </p>
       <p className="mt-4 leading-relaxed text-slate-600">

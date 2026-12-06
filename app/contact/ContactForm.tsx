@@ -73,7 +73,7 @@ export default function ContactForm() {
         <p className="font-bold">Thanks for reaching out.</p>
         <p className="mt-1">
           Our contact form is still being connected, so your message was not
-          sent yet. Please check back soon — the form will be live shortly.
+          sent yet. Please check back soon. The form will be live shortly.
         </p>
       </div>
     );
