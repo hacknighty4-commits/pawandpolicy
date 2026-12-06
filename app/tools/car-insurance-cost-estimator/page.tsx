@@ -6,7 +6,7 @@ import CarInsuranceEstimator from "@/components/CarInsuranceEstimator";
 export const metadata: Metadata = {
   title: "Car Insurance Cost Estimator",
   description:
-    "Estimate your monthly car insurance cost by age, state, and coverage — full coverage or liability only. An educational estimate from reference data, not a quote.",
+    "Estimate your monthly car insurance cost by age, state, and coverage: full coverage or liability only. An educational estimate from reference data, not a quote.",
   alternates: { canonical: "/tools/car-insurance-cost-estimator" },
 };
 
@@ -25,7 +25,7 @@ export default function CarInsuranceCostEstimatorPage() {
       </h1>
       <p className="mt-4 leading-relaxed text-slate-600">
         Enter your age, state, and coverage to see a monthly estimate from
-        reference data. It takes less than a minute — and it is free.
+        reference data. It takes less than a minute, and it is free.
       </p>
 
       <div className="mt-8">
@@ -50,7 +50,7 @@ export default function CarInsuranceCostEstimatorPage() {
           </li>
           <li>
             Your real premium also depends on your driving record, car,
-            address, and — in states that allow it — your credit history.
+            address, and, in states that allow it, your credit history.
           </li>
         </ul>
         <p className="mt-4 text-sm leading-relaxed text-slate-600">

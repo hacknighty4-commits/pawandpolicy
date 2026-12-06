@@ -46,7 +46,7 @@ export default function HomePage() {
           </h1>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
             Beginner-friendly guides to car insurance and pet insurance in
-            the US — real price ranges, state-by-state breakdowns, and honest
+            the US, with real price ranges, state-by-state breakdowns, and honest
             comparisons, so you can pick what is most worth it for your
             budget.
           </p>
@@ -234,7 +234,7 @@ export default function HomePage() {
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">
                   Estimate your car insurance premium, your vet bills, and how
-                  much coverage you actually need — before you talk to any
+                  much coverage you actually need before you talk to any
                   insurer.
                 </p>
                 <div className="mt-3 space-y-1 text-sm">
@@ -296,7 +296,7 @@ export default function HomePage() {
                   New drivers (18–25)
                 </h3>
                 <p className="mt-1 flex-1 text-sm leading-relaxed text-slate-600">
-                  You just got your license and your first used car — and the
+                  You just got your license and your first used car, and the
                   insurance quote shocked you. We explain why it costs that
                   much and how to bring it down.
                 </p>
@@ -376,7 +376,7 @@ export default function HomePage() {
                   New residents in the US
                 </h3>
                 <p className="mt-1 flex-1 text-sm leading-relaxed text-slate-600">
-                  Liability, collision, full coverage, deductible, premium —
+                  Liability, collision, full coverage, deductible, premium:
                   US insurance terms are confusing. Every term is explained the
                   first time it appears.
                 </p>
@@ -399,8 +399,8 @@ export default function HomePage() {
             </h2>
             {latest.length === 0 ? (
               <p className="mt-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-sm leading-relaxed text-slate-600">
-                Our first guides are being written right now. Check back soon —
-                we publish beginner-friendly, source-backed guides every week.
+                Our first guides are being written right now. Check back soon.
+                We publish beginner-friendly, source-backed guides every week.
               </p>
             ) : (
               <ul className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -464,7 +464,7 @@ export default function HomePage() {
         <aside className="mt-12 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-900">
           <strong>Good to know:</strong> We are not an insurance company,
           agent, or broker. Prices on this site are average estimates from
-          public sources — not quotes. Your real price depends on your age,
+          public sources, not quotes. Your real price depends on your age,
           state, vehicle or pet, and history. Always compare real quotes
           before you buy.
         </aside>

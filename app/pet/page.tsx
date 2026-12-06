@@ -35,8 +35,8 @@ export default function PetHubPage() {
           className="font-semibold text-teal-700 hover:underline"
         >
           Browse by breed
-        </Link>{" "}
-        — Golden Retrievers and cats.
+        </Link>:
+        Golden Retrievers and cats.
       </p>
 
       <AdPlaceholder slot="header" className="mt-8" />
@@ -45,7 +45,7 @@ export default function PetHubPage() {
         <p className="mt-8 rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-sm leading-relaxed text-slate-600">
           Our pet insurance guides are being written right now. The first
           batch covers costs for Golden Retrievers, Labradors, French
-          Bulldogs, and cats — plus whether insurance is worth it for a new
+          Bulldogs, and cats, plus whether insurance is worth it for a new
           puppy. Check back soon.
         </p>
       ) : (

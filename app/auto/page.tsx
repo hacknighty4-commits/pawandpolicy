@@ -26,7 +26,7 @@ export default function AutoHubPage() {
       </h1>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
         Plain-English guides for new drivers: what coverage means, what it
-        costs in your state, and how to pay less — without the jargon.
+        costs in your state, and how to pay less, all without the jargon.
       </p>
 
       <p className="mt-4 text-sm leading-relaxed text-slate-600">
@@ -35,8 +35,8 @@ export default function AutoHubPage() {
           className="font-semibold text-teal-700 hover:underline"
         >
           Browse by state
-        </Link>{" "}
-        — Texas, Florida, Ohio, and California.
+        </Link>:
+        Texas, Florida, Ohio, and California.
       </p>
 
       <AdPlaceholder slot="header" className="mt-8" />
@@ -44,7 +44,7 @@ export default function AutoHubPage() {
       {articles.length === 0 ? (
         <p className="mt-8 rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-sm leading-relaxed text-slate-600">
           Our auto insurance guides are being written right now. The first
-          batch covers the basics — how to get insurance for the first time,
+          batch covers the basics: how to get insurance for the first time,
           what liability means, and what a 19-year-old pays in Ohio, Texas,
           Florida, and California. Check back soon.
         </p>

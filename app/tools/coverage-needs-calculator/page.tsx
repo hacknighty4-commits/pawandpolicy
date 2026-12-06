@@ -26,7 +26,7 @@ export default function CoverageNeedsCalculatorPage() {
       <p className="mt-4 leading-relaxed text-slate-600">
         Not sure whether you need full coverage or liability only? Answer
         five simple questions about your car and your budget, and we will
-        point you to the coverage that fits. It takes less than a minute —
+        point you to the coverage that fits. It takes less than a minute,
         and it is free.
       </p>
 

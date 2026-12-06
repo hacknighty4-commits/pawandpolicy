@@ -6,7 +6,7 @@ import PetVetBillCalculator from "@/components/PetVetBillCalculator";
 export const metadata: Metadata = {
   title: "Pet Vet Bill Calculator",
   description:
-    "Estimate your pet insurance premium by pet type, breed, and plan — and see what vet bills insurance does not cover. An educational estimate, not a quote.",
+    "Estimate your pet insurance premium by pet type, breed, and plan, and see what vet bills insurance does not cover. An educational estimate, not a quote.",
   alternates: { canonical: "/tools/pet-vet-bill-calculator" },
 };
 
@@ -24,7 +24,7 @@ export default function PetVetBillCalculatorPage() {
         Pet Vet Bill Calculator
       </h1>
       <p className="mt-4 leading-relaxed text-slate-600">
-        Pick your pet, breed, and plan to see an estimated monthly premium —
+        Pick your pet, breed, and plan to see an estimated monthly premium,
         plus the vet bills your plan will not pay for.
       </p>
 
@@ -41,8 +41,8 @@ export default function PetVetBillCalculatorPage() {
         <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-600">
           <li>
             Premiums come from published reference ranges. Where we have a
-            price for your exact breed — Golden Retrievers and French
-            Bulldogs — we show it; otherwise we show the average for dogs
+            price for your exact breed (Golden Retrievers and French
+            Bulldogs), we show it; otherwise we show the average for dogs
             or cats.
           </li>
           <li>
