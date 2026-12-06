@@ -48,7 +48,7 @@ export default function NewsletterForm() {
     return (
       <p role="status" className="text-sm font-bold text-teal-700">
         {status === "already"
-          ? "You are already on the list — see you in the next email."
+          ? "You are already on the list. See you in the next email."
           : "You are on the list. Your first email arrives with our next guide."}
       </p>
     );
@@ -84,7 +84,7 @@ export default function NewsletterForm() {
       )}
       {status === "unconfigured" && (
         <p role="status" className="mt-2 text-sm leading-relaxed text-slate-600">
-          Newsletter signup is still being connected — please check back
+          Newsletter signup is still being connected. Please check back
           soon.
         </p>
       )}

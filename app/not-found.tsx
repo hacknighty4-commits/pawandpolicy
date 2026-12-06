@@ -15,14 +15,14 @@ export default function NotFoundPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
       <p className="text-sm font-bold uppercase tracking-wide text-teal-700">
-        404 — Page not found
+        404: Page not found
       </p>
       <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         We could not find that page
       </h1>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
         The link may be mistyped, or the guide may have moved. Try searching
-        for what you need — for example &ldquo;Texas&rdquo;, &ldquo;Golden
+        for what you need. For example &ldquo;Texas&rdquo;, &ldquo;Golden
         Retriever&rdquo;, or &ldquo;full coverage&rdquo;.
       </p>
 

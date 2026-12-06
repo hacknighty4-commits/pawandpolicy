@@ -117,7 +117,7 @@ export default function ArticleLayout({
           >
             <strong>Disclaimer:</strong> We are not an insurance agent,
             broker, or company. All prices on this page are average estimates
-            from public sources, not quotes — your actual price depends on
+            from public sources, not quotes. Your actual price depends on
             your age, state, vehicle or pet, and driving or claims history.
             Always compare real quotes before you buy.
           </aside>

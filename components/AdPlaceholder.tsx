@@ -38,7 +38,7 @@ export default function AdPlaceholder({
         Advertisement
       </span>
       <span className="mt-1 text-xs text-slate-600">
-        {SLOT_LABELS[slot]} ad slot — reserved for Google AdSense
+        {SLOT_LABELS[slot]} ad slot, reserved for Google AdSense
       </span>
     </div>
   );

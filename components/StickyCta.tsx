@@ -130,7 +130,7 @@ export default function StickyCta({ category }: StickyCtaProps) {
           Want your own number?
         </p>
         <p className="mt-1 text-sm leading-relaxed text-slate-600">
-          Try our free {tool.label} — no sign-up, just an estimate from
+          Try our free {tool.label}. No sign-up, just an estimate from
           reference data.
         </p>
         <Link

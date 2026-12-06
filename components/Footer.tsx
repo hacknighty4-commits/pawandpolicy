@@ -12,7 +12,7 @@ export default function Footer() {
             One money-saving tip a month
           </p>
           <p className="mt-1 text-sm leading-relaxed text-slate-600">
-            A new guide and one tip to pay less for insurance — no spam, and
+            A new guide and one tip to pay less for insurance. No spam, and
             you can leave anytime.
           </p>
           <NewsletterForm />
@@ -25,7 +25,7 @@ export default function Footer() {
             </p>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
               Beginner-friendly guides to car and pet insurance costs in the
-              US — written in plain English, with real price ranges and
+              US, written in plain English, with real price ranges and
               sources.
             </p>
           </div>
