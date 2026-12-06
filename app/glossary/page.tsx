@@ -23,7 +23,7 @@ const TERMS: Term[] = [
   {
     term: "Premium",
     definition:
-      "The amount you pay for insurance, usually every month. You pay the premium whether or not you ever file a claim — it is the price of having the coverage.",
+      "The amount you pay for insurance, usually every month. You pay the premium whether or not you ever file a claim. It is the price of having the coverage.",
   },
   {
     term: "Liability coverage",
@@ -65,7 +65,7 @@ const TERMS: Term[] = [
   {
     term: "Comprehensive coverage",
     definition:
-      "Coverage that pays to repair or replace your car after damage that is not a crash — for example theft, fire, hail, a fallen tree, or hitting an animal.",
+      "Coverage that pays to repair or replace your car after damage that is not a crash, for example theft, fire, hail, a fallen tree, or hitting an animal.",
   },
   {
     term: "Claim",
@@ -75,7 +75,7 @@ const TERMS: Term[] = [
   {
     term: "Quote",
     definition:
-      "A price estimate an insurer gives you for a policy, based on your information. A quote is not a final price — the insurer can change it after underwriting, and it is not the same as buying the policy.",
+      "A price estimate an insurer gives you for a policy, based on your information. A quote is not a final price. The insurer can change it after underwriting, and it is not the same as buying the policy.",
   },
   {
     term: "Policy",
@@ -100,7 +100,7 @@ const TERMS: Term[] = [
   {
     term: "Copay / coinsurance (pet)",
     definition:
-      "Your share of a vet bill after the deductible. A copay is a fixed amount, while coinsurance is a percentage — for example, with 20% coinsurance on a $1,000 bill, you pay $200 and the insurer pays $800. Pet insurance almost always uses coinsurance, shown as a reimbursement rate.",
+      "Your share of a vet bill after the deductible. A copay is a fixed amount, while coinsurance is a percentage. For example, with 20% coinsurance on a $1,000 bill, you pay $200 and the insurer pays $800. Pet insurance almost always uses coinsurance, shown as a reimbursement rate.",
   },
   {
     term: "Waiting period",
@@ -110,7 +110,7 @@ const TERMS: Term[] = [
   {
     term: "Pre-existing condition",
     definition:
-      "A health problem your pet had — or showed signs of — before the policy started. Pet insurers generally do not cover pre-existing conditions, which is why enrolling a young, healthy pet usually costs less.",
+      "A health problem your pet had, or showed signs of, before the policy started. Pet insurers generally do not cover pre-existing conditions, which is why enrolling a young, healthy pet usually costs less.",
   },
   {
     term: "Reimbursement rate",
@@ -158,7 +158,7 @@ const TERMS: Term[] = [
   {
     term: "Telematics",
     definition:
-      "A program where the insurer tracks how you drive — through a phone app or a small device in the car — and sets your price based on your actual driving. Safe drivers can save money; hard braking and speeding can raise the price.",
+      "A program where the insurer tracks how you drive, through a phone app or a small device in the car, and sets your price based on your actual driving. Safe drivers can save money; hard braking and speeding can raise the price.",
   },
   {
     term: "Bundling",
@@ -181,7 +181,7 @@ export default function GlossaryPage() {
       <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
         Insurance has its own language, and most guides use it without
         explaining it. Here are the words beginners meet first, in plain
-        English — no jargon, no fine print.
+        English: no jargon, no fine print.
       </p>
 
       <dl className="mt-8 space-y-4">

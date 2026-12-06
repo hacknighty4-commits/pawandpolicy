@@ -38,8 +38,8 @@ export default function HowWeResearchPage() {
               rel="noopener noreferrer"
             >
               National Association of Insurance Commissioners (NAIC)
-            </a>{" "}
-            — the organization of state insurance regulators, which
+            </a>:
+            the organization of state insurance regulators, which
             publishes industry data and consumer guides.
           </li>
           <li>
@@ -49,8 +49,8 @@ export default function HowWeResearchPage() {
               rel="noopener noreferrer"
             >
               Insurance Information Institute (Triple-I)
-            </a>{" "}
-            — an industry research group that publishes average premium
+            </a>:
+            an industry research group that publishes average premium
             data and plain-English explainers.
           </li>
           <li>
@@ -60,12 +60,12 @@ export default function HowWeResearchPage() {
               rel="noopener noreferrer"
             >
               North American Pet Health Insurance Association (NAPHIA)
-            </a>{" "}
-            — the trade association for pet insurers in the United States
+            </a>:
+            the trade association for pet insurers in the United States
             and Canada, which publishes industry premium and claims data.
           </li>
           <li>
-            <strong>State insurance departments</strong> — the regulators
+            <strong>State insurance departments</strong>: the regulators
             that publish rate filings, consumer guides, and complaint
             data for their state, including the{" "}
             <a
@@ -102,7 +102,7 @@ export default function HowWeResearchPage() {
             .
           </li>
           <li>
-            <strong>Insurer official pages</strong> — published rate
+            <strong>Insurer official pages</strong>: published rate
             examples and coverage descriptions from major insurers&apos;
             own websites, used only to cross-check the ranges above, never
             as the only source.
@@ -121,8 +121,8 @@ export default function HowWeResearchPage() {
           ranges every quarter. The ranges currently on this site were last
           reviewed in December 2026, and the next full price review is
           scheduled for January 2027. If a source publishes a major update
-          between reviews — for example, a state approves a large rate
-          change — we update the affected articles sooner.
+          between reviews, for example when a state approves a large rate
+          change, we update the affected articles sooner.
         </p>
         <p>
           A price range that is out of date is worse than no price at all.

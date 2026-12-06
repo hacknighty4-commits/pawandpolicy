@@ -6,7 +6,7 @@ import { STATIC_AUTO_RATES, formatRange } from "@/lib/rates";
 export const metadata: Metadata = {
   title: "Car Insurance Costs by State for a 19-Year-Old",
   description:
-    "Compare what full coverage car insurance costs for a 19-year-old in each state we have researched — Texas, Florida, Ohio, California, and New York — against the national average. Averages from public sources, not quotes.",
+    "Compare what full coverage car insurance costs for a 19-year-old in each state we have researched (Texas, Florida, Ohio, California, and New York) against the national average. Averages from public sources, not quotes.",
   alternates: { canonical: "/compare-states" },
 };
 
@@ -41,7 +41,7 @@ export default function CompareStatesPage() {
       </h1>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
         The same 19-year-old driver pays a very different price depending on
-        the state — because each state sets its own minimum coverage rules
+        the state, because each state sets its own minimum coverage rules
         and prices vary by where you live. This table compares the states we
         have researched so far, all for full coverage at age 19.
       </p>
@@ -112,7 +112,7 @@ export default function CompareStatesPage() {
         <h2>Why the same driver pays more in Florida than in Ohio</h2>
         <p>
           Florida is one of the most expensive states on this table and
-          Ohio the cheapest — about $442–$457 a month in Florida against
+          Ohio the cheapest: about $442–$457 a month in Florida against
           about $267 in Ohio for the same 19-year-old with full coverage.
           California&apos;s range actually runs higher at the top end (up to
           about $524 a month), but Florida&apos;s floor is the highest on
@@ -120,7 +120,7 @@ export default function CompareStatesPage() {
           California&apos;s range starts. The gap comes from state rules
           (Florida&apos;s no-fault system and PIP requirement), how often
           claims happen there, and how much claims cost. Your state&apos;s rules are one of the few things about your
-          price you cannot change — but the company you pick, your
+          price you cannot change, but the company you pick, your
           deductible, and the discounts you claim can still move the number
           a lot.
         </p>
@@ -128,7 +128,7 @@ export default function CompareStatesPage() {
         <p>
           We have not researched the other states yet, so we do not show a
           number for them. A made-up number would be worse than no number.
-          We add states as we research them — start with the{" "}
+          We add states as we research them. Start with the{" "}
           <Link
             href="/tools/car-insurance-cost-estimator"
             className="font-medium text-teal-700 hover:underline"
@@ -149,8 +149,8 @@ export default function CompareStatesPage() {
       <aside className="mt-10 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-900">
         <strong>Remember:</strong> these are average estimates from public
         sources, not quotes. Your real premium depends on your age, state,
-        car, and driving history. We are not an insurance agent or broker —
-        always compare real quotes before you buy. See{" "}
+        car, and driving history. We are not an insurance agent or broker,
+        so always compare real quotes before you buy. See{" "}
         <Link
           href="/how-we-research"
           className="font-medium text-teal-700 underline"

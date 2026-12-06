@@ -4,14 +4,14 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Start Here",
   description:
-    "New to car insurance, pet insurance, or the US? Pick your path and follow the guides in order — plain English, no jargon, no quotes.",
+    "New to car insurance, pet insurance, or the US? Pick your path and follow the guides in order. Plain English, no jargon, no quotes.",
   alternates: { canonical: "/start-here" },
 };
 
 const PATHS = [
   {
     id: "new-drivers",
-    title: "New driver — just got a car",
+    title: "New driver, just got a car",
     intro:
       "You just got your license and your first car, and now everyone is telling you that you need insurance. Start with the basics, then check what it will cost.",
     links: [
@@ -61,7 +61,7 @@ const PATHS = [
     id: "new-residents",
     title: "New to the US",
     intro:
-      "Insurance in the United States works differently from most other countries. These guides explain the system from zero — including what to do if you do not have a US license yet.",
+      "Insurance in the United States works differently from most other countries. These guides explain the system from zero, including what to do if you do not have a US license yet.",
     links: [
       {
         href: "/auto/can-i-get-car-insurance-without-us-drivers-license",
@@ -77,7 +77,7 @@ const PATHS = [
       },
       {
         href: "/glossary",
-        label: "Insurance glossary — every term in plain English",
+        label: "Insurance glossary: every term in plain English",
       },
     ],
   },

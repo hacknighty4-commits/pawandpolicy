@@ -31,7 +31,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "State Farm vs GEICO vs Progressive for New Drivers (2026)",
   description:
-    "Compare full coverage prices for new drivers: GEICO $336, State Farm $404, and Progressive $446 a month for young drivers on a parent's policy (MoneyGeek, 2026) — plus who each insurer is best for and where each falls short.",
+    "Compare full coverage prices for new drivers: GEICO $336, State Farm $404, and Progressive $446 a month for young drivers on a parent's policy (MoneyGeek, 2026), plus who each insurer is best for and where each falls short.",
   alternates: { canonical: "/compare" },
 };
 
@@ -63,7 +63,7 @@ export default function ComparePage() {
         State Farm vs GEICO vs Progressive for New Drivers
       </h1>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
-        There is no single cheapest insurer for new drivers — but for young
+        There is no single cheapest insurer for new drivers, but for young
         drivers on a parent&apos;s policy, the gap between these three is
         real money. GEICO averages about $336 a month for full coverage,
         State Farm about $404, and Progressive about $446 (MoneyGeek, 2026).
@@ -78,7 +78,7 @@ export default function ComparePage() {
       <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">
         Average full coverage for young drivers ages 16 to 25 added to a
         parent&apos;s policy. These are national averages from one study, so
-        all three numbers are directly comparable — your own quote will vary
+        all three numbers are directly comparable. Your own quote will vary
         by state, car, and driving record.
       </p>
 
@@ -135,11 +135,11 @@ export default function ComparePage() {
       <div className="mt-6 space-y-6">
         <section className="rounded-xl border border-slate-200 bg-white p-5">
           <h3 className="text-lg font-bold text-slate-900">
-            GEICO — the cheapest of the three
+            GEICO: the cheapest of the three
           </h3>
           <p className="mt-2 leading-relaxed text-slate-600">
             At about $336 a month for a young driver on a parent&apos;s
-            policy, GEICO is the lowest price here by $68 a month — and it
+            policy, GEICO is the lowest price here by $68 a month, and it
             sells in every state, so almost any new driver can get a quote.
             For adult new drivers of any age, GEICO averages about $156 a
             month for full coverage (autoinsurance.com, 2026), the cheapest
@@ -157,18 +157,18 @@ export default function ComparePage() {
             <strong className="text-slate-900">Watch out:</strong> GEICO
             scores below average for claims satisfaction in the J.D. Power
             study, and its teen standalone rates run higher than the
-            competition. Get the quote — but check the claims record before
+            competition. Get the quote, but check the claims record before
             you buy on price alone.
           </p>
         </section>
 
         <section className="rounded-xl border border-slate-200 bg-white p-5">
           <h3 className="text-lg font-bold text-slate-900">
-            State Farm — the best for a first standalone policy
+            State Farm: the best for a first standalone policy
           </h3>
           <p className="mt-2 leading-relaxed text-slate-600">
             State Farm averages about $404 a month for a young driver on a
-            parent&apos;s policy — $68 more than GEICO — and about $169 a
+            parent&apos;s policy, $68 more than GEICO, and about $169 a
             month for adult new drivers (autoinsurance.com, 2026), the
             highest of the three here. What you pay for is a local agent in
             almost every town, above-average claims satisfaction, and the
@@ -197,12 +197,12 @@ export default function ComparePage() {
 
         <section className="rounded-xl border border-slate-200 bg-white p-5">
           <h3 className="text-lg font-bold text-slate-900">
-            Progressive — the priciest here, but the best bet for some
+            Progressive: the priciest here, but the best bet for some
             drivers
           </h3>
           <p className="mt-2 leading-relaxed text-slate-600">
             Progressive averages about $446 a month for a young driver on a
-            parent&apos;s policy — the highest of the three, and $110 a
+            parent&apos;s policy, the highest of the three and $110 a
             month more than GEICO. A separate 2026 analysis (WSJ Buy Side /
             Quadrant) puts Progressive young-driver full coverage at $406 a
             month, also near the top of its list. So why is Progressive on
@@ -210,7 +210,7 @@ export default function ComparePage() {
             best: Progressive is often the cheapest option for higher-risk
             drivers, including new drivers who already have a ticket or an
             accident on their record. And its Snapshot telematics program
-            can cut up to 30% for safe driving — an average saving of about
+            can cut up to 30% for safe driving, an average saving of about
             $322 a year for drivers who complete the program
             (autoinsurance.com, 2026). A careful young driver who proves it
             with Snapshot can end up paying less at Progressive than the
@@ -221,7 +221,7 @@ export default function ComparePage() {
             Progressive scores below average on customer satisfaction, and
             it earned a C- on the CRASH Network&apos;s 2026 Insurer Report
             Card (via WSJ Buy Side). Snapshot can also raise your rate if
-            your driving scores are poor — the discount is earned, not
+            your driving scores are poor. The discount is earned, not
             guaranteed. Note also that Progressive has no published
             new-driver average in the autoinsurance.com 2026 comparison we
             cite elsewhere on this site; its often-quoted ~$172 a month is
@@ -239,7 +239,7 @@ export default function ComparePage() {
         first time, the numbers are much lower: GEICO averages about $156 a
         month and State Farm about $169 a month for full coverage
         (autoinsurance.com, 2026). Progressive did not publish a
-        new-driver-specific average in that comparison — its ~$172 a month
+        new-driver-specific average in that comparison. Its ~$172 a month
         is the national average across all drivers, so a new
         driver&apos;s actual Progressive price will usually be higher. Our
         full{" "}
@@ -258,7 +258,7 @@ export default function ComparePage() {
       </h2>
       <p className="mt-2 max-w-3xl leading-relaxed text-slate-600">
         A 19-year-old in Ohio pays about $267 a month for full coverage,
-        while one in Florida pays $442 to $457 — same age, same coverage,
+        while one in Florida pays $442 to $457. Same age, same coverage,
         completely different bill. Before you compare companies, check what
         new drivers pay where you live:{" "}
         <Link
@@ -281,7 +281,7 @@ export default function ComparePage() {
         Run your own numbers first
       </h2>
       <p className="mt-2 max-w-3xl leading-relaxed text-slate-600">
-        Averages tell you where to start — they cannot tell you what you
+        Averages tell you where to start. They cannot tell you what you
         will pay. Before you request quotes, get an estimate for your own
         age, state, and coverage with our free{" "}
         <Link
@@ -299,7 +299,7 @@ export default function ComparePage() {
         </Link>
         . When you do request quotes, get at least three, use identical
         coverage limits and deductibles on every one, and ask about every
-        discount — good student, telematics, defensive driving, and paying
+        discount: good student, telematics, defensive driving, and paying
         in full.
       </p>
 
@@ -308,7 +308,7 @@ export default function ComparePage() {
         guide. We are not an insurance company, agent, or broker, and
         nothing on this page is a quote, an offer of insurance, or a
         recommendation to buy any specific policy. Prices are national
-        averages from the sources below and change often — always compare
+        averages from the sources below and change often, so always compare
         real quotes before you buy.
       </aside>
 
@@ -319,28 +319,28 @@ export default function ComparePage() {
             MoneyGeek 2026 analysis of drivers ages 16–25 added to a
             parent&apos;s full-coverage policy, as reported by Automobiles
             Illustrated, &ldquo;Cheapest Car Insurance for New Drivers&rdquo;
-            (updated November 16, 2026) — GEICO $336, State Farm $404,
+            (updated November 16, 2026): GEICO $336, State Farm $404,
             Progressive $446 a month.
           </li>
           <li>
             autoinsurance.com, &ldquo;Best Auto Insurance for New
-            Drivers,&rdquo; 2026 — adult new-driver full coverage: GEICO
+            Drivers,&rdquo; 2026: adult new-driver full coverage: GEICO
             $156, State Farm $169 a month; Progressive national average for
             all drivers ~$172 a month; J.D. Power claims satisfaction
             ratings; Snapshot savings of up to 30%.
           </li>
           <li>
             WSJ Buy Side / Quadrant Information Services, Progressive Car
-            Insurance Review, 2026 — young-driver full coverage $406 a
+            Insurance Review, 2026: young-driver full coverage $406 a
             month; CRASH Network 2026 Insurer Report Card grade C-.
           </li>
           <li>
             MoneyGeek, &ldquo;Cheapest Car Insurance for 19-Year-Olds,&rdquo;
-            2026 — State Farm&apos;s narrow family-to-standalone price gap.
+            2026: State Farm&apos;s narrow family-to-standalone price gap.
           </li>
           <li>
             Figures reviewed December 5, 2026. Prices are averages and
-            change often — always get your own quote.
+            change often, so always get your own quote.
           </li>
         </ul>
       </section>

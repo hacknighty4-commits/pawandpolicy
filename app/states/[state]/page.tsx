@@ -50,7 +50,7 @@ const STATE_HUBS: Record<string, StateHub> = {
     description:
       "What car insurance costs for a 19-year-old in California, the state minimum, and how new drivers can pay less.",
     intro:
-      "California is among the most expensive states for young drivers, and it has its own rules — including a ban on using credit scores to set prices. This guide breaks down what a 19-year-old pays in California and how to pay less.",
+      "California is among the most expensive states for young drivers, and it has its own rules, including a ban on using credit scores to set prices. This guide breaks down what a 19-year-old pays in California and how to pay less.",
     articleSlugs: [
       "how-much-is-car-insurance-for-a-19-year-old-in-california",
     ],
