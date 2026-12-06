@@ -126,6 +126,49 @@ export default function ArticleLayout({
             author={meta.author}
             lastReviewed={meta.lastReviewed}
           />
+
+          <section
+            aria-label="What to do next"
+            className="mt-10 rounded-xl border border-teal-200 bg-teal-50 p-5"
+          >
+            <h2 className="text-xl font-bold text-slate-900">
+              What to do next
+            </h2>
+            <div className="mt-3 flex flex-col gap-2 text-sm font-bold">
+              <Link
+                href={
+                  meta.category === "auto"
+                    ? "/tools/car-insurance-cost-estimator"
+                    : "/tools/pet-vet-bill-calculator"
+                }
+                className="text-teal-700 hover:underline"
+              >
+                Try your own estimate →{" "}
+                {meta.category === "auto"
+                  ? "Car Insurance Cost Estimator"
+                  : "Pet Vet Bill Calculator"}
+              </Link>
+            </div>
+            {related.length > 0 && (
+              <>
+                <p className="mt-4 text-sm font-bold text-slate-900">
+                  Keep reading
+                </p>
+                <ul className="mt-2 space-y-2 text-sm">
+                  {related.map((item) => (
+                    <li key={`${item.category}-${item.slug}`}>
+                      <Link
+                        href={`/${item.category}/${item.slug}`}
+                        className="font-medium text-teal-700 hover:underline"
+                      >
+                        {item.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </section>
         </article>
 
         <aside className="min-w-0 space-y-6">

@@ -171,6 +171,32 @@ export default function HowWeResearchPage() {
           </li>
         </ul>
       </div>
+
+      <section
+        aria-label="What to read next"
+        className="mt-10 rounded-xl border border-teal-200 bg-teal-50 p-5"
+      >
+        <h2 className="text-xl font-bold text-slate-900">
+          What to read next
+        </h2>
+        <p className="mt-2 text-sm leading-relaxed text-slate-600">
+          Now that you know where our numbers come from, put them to use.
+        </p>
+        <div className="mt-3 flex flex-col gap-2 text-sm font-bold">
+          <Link
+            href="/start-here"
+            className="text-teal-700 hover:underline"
+          >
+            Start with our beginner guides →
+          </Link>
+          <Link
+            href="/tools/car-insurance-cost-estimator"
+            className="text-teal-700 hover:underline"
+          >
+            Estimate your car insurance cost →
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

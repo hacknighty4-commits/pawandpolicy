@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { getSupabaseClient } from "@/lib/supabase";
 
@@ -60,6 +61,20 @@ export default function ContactForm() {
           Your message was sent. We read everything and reply to questions
           and corrections as soon as we can.
         </p>
+        <div className="mt-4 space-y-1 text-sm font-bold">
+          <Link
+            href="/start-here"
+            className="block text-teal-700 hover:underline"
+          >
+            Start with our beginner guides →
+          </Link>
+          <Link
+            href="/tools"
+            className="block text-teal-700 hover:underline"
+          >
+            Try a free cost tool →
+          </Link>
+        </div>
       </div>
     );
   }
@@ -75,6 +90,20 @@ export default function ContactForm() {
           Our contact form is still being connected, so your message was not
           sent yet. Please check back soon. The form will be live shortly.
         </p>
+        <div className="mt-4 space-y-1 text-sm font-bold">
+          <Link
+            href="/start-here"
+            className="block text-teal-700 hover:underline"
+          >
+            Start with our beginner guides →
+          </Link>
+          <Link
+            href="/tools"
+            className="block text-teal-700 hover:underline"
+          >
+            Try a free cost tool →
+          </Link>
+        </div>
       </div>
     );
   }

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 
 // Anonymous reader premium survey. The form posts JSON to the API route,
@@ -172,6 +173,26 @@ export default function ShareRateForm() {
           Your answer was saved anonymously. It will help other readers
           estimate what insurance might cost them.
         </p>
+        <div className="mt-4 space-y-1 text-sm font-bold">
+          <Link
+            href={
+              insuranceType === "auto"
+                ? "/tools/find-your-cheapest-insurance"
+                : "/tools/pet-vet-bill-calculator"
+            }
+            className="block text-teal-700 hover:underline"
+          >
+            {insuranceType === "auto"
+              ? "Find your cheapest price →"
+              : "Estimate your pet's vet bills →"}
+          </Link>
+          <Link
+            href="/start-here"
+            className="block text-teal-700 hover:underline"
+          >
+            Start with our beginner guides →
+          </Link>
+        </div>
       </div>
     );
   }
@@ -187,6 +208,20 @@ export default function ShareRateForm() {
           Rate sharing is still being connected, so your answer was not saved
           yet. Please check back soon. The survey will be live shortly.
         </p>
+        <div className="mt-4 space-y-1 text-sm font-bold">
+          <Link
+            href="/tools/find-your-cheapest-insurance"
+            className="block text-teal-700 hover:underline"
+          >
+            Find your cheapest price →
+          </Link>
+          <Link
+            href="/start-here"
+            className="block text-teal-700 hover:underline"
+          >
+            Start with our beginner guides →
+          </Link>
+        </div>
       </div>
     );
   }

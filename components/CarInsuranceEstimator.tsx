@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import {
   fetchAutoRates,
@@ -234,6 +235,20 @@ export default function CarInsuranceEstimator() {
             Source: {result.rate.source}. Prices are averages from public
             sources and change over time.
           </p>
+          <div className="mt-5 flex flex-col gap-2 border-t border-teal-200 pt-4 text-sm font-bold">
+            <Link
+              href="/tools/find-your-cheapest-insurance"
+              className="text-teal-700 hover:underline"
+            >
+              Find your cheapest price → Find Your Cheapest Insurance
+            </Link>
+            <Link
+              href="/auto/how-much-is-car-insurance-for-a-19-year-old"
+              className="text-teal-700 hover:underline"
+            >
+              Learn more → How Much Is Car Insurance for a 19-Year-Old
+            </Link>
+          </div>
         </div>
       )}
     </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import {
   fetchPetRates,
@@ -311,6 +312,28 @@ export default function PetVetBillCalculator() {
             {VET_COSTS.source}. Prices are averages from public sources and
             change over time.
           </p>
+          <div className="mt-5 flex flex-col gap-2 border-t border-teal-200 pt-4 text-sm font-bold">
+            <Link
+              href={
+                petType === "dog"
+                  ? "/pet/how-much-is-pet-insurance-for-a-dog"
+                  : "/pet/how-much-is-pet-insurance-for-a-cat"
+              }
+              className="text-teal-700 hover:underline"
+            >
+              See what it costs →{" "}
+              {petType === "dog"
+                ? "How Much Is Pet Insurance for a Dog"
+                : "How Much Is Pet Insurance for a Cat"}
+            </Link>
+            <Link
+              href="/pet/accident-only-vs-accident-and-illness-pet-insurance"
+              className="text-teal-700 hover:underline"
+            >
+              Learn more → Accident-Only vs. Accident and Illness Pet
+              Insurance
+            </Link>
+          </div>
         </div>
       )}
     </div>

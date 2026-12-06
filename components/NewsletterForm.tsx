@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { getSupabaseClient } from "@/lib/supabase";
 
@@ -46,11 +47,29 @@ export default function NewsletterForm() {
 
   if (status === "subscribed" || status === "already") {
     return (
-      <p role="status" className="text-sm font-bold text-teal-700">
-        {status === "already"
-          ? "You are already on the list. See you in the next email."
-          : "You are on the list. Your first email arrives with our next guide."}
-      </p>
+      <div>
+        <p role="status" className="text-sm font-bold text-teal-700">
+          {status === "already"
+            ? "You are already on the list. See you in the next email."
+            : "You are on the list. Your first email arrives with our next guide."}
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/start-here"
+            className="font-medium text-teal-700 hover:underline"
+          >
+            Start with our beginner guides →
+          </Link>
+        </p>
+        <p className="mt-1 text-sm">
+          <Link
+            href="/tools"
+            className="font-medium text-teal-700 hover:underline"
+          >
+            Try a free cost tool →
+          </Link>
+        </p>
+      </div>
     );
   }
 

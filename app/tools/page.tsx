@@ -166,6 +166,16 @@ export default function ToolsHubPage() {
         ))}
       </div>
 
+      <p className="mt-8 text-sm leading-relaxed text-slate-600">
+        Not sure where to start?{" "}
+        <Link
+          href="/start-here"
+          className="font-semibold text-teal-700 hover:underline"
+        >
+          Start with our beginner guides →
+        </Link>
+      </p>
+
       <aside className="mt-10 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-900">
         <strong>Good to know:</strong> our tools estimate costs from public
         reference data. They cannot predict what any insurer will charge you.

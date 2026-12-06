@@ -126,6 +126,27 @@ export default function AboutPage() {
           <a href="/contact">contact page</a>.
         </p>
       </div>
+
+      <section
+        aria-label="What to do next"
+        className="mt-10 rounded-xl border border-teal-200 bg-teal-50 p-5"
+      >
+        <h2 className="text-xl font-bold text-slate-900">
+          What to do next
+        </h2>
+        <p className="mt-2 text-sm leading-relaxed text-slate-600">
+          New here? Start with the guides written for beginners, or
+          estimate your own costs with a free tool.
+        </p>
+        <div className="mt-3 flex flex-col gap-2 text-sm font-bold">
+          <Link href="/start-here" className="text-teal-700 hover:underline">
+            Start here →
+          </Link>
+          <Link href="/tools" className="text-teal-700 hover:underline">
+            Try a free cost tool →
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }
