@@ -6,7 +6,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Free Insurance Cost Tools",
   description:
-    "Free tools to estimate your car insurance premium, your vet bills, and how much coverage you actually need — before you compare quotes.",
+    "Free tools to estimate your car insurance premium, your vet bills, and how much coverage you actually need before you compare quotes.",
   alternates: { canonical: "/tools" },
 };
 
@@ -99,7 +99,7 @@ export default function ToolsHubPage() {
       </h1>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
         Estimate your costs before you talk to any insurer. Every tool gives
-        an educational estimate from reference data — never a quote.
+        an educational estimate from reference data, never a quote.
       </p>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-3">

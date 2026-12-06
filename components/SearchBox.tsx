@@ -7,7 +7,7 @@ import { searchIndex } from "@/lib/searchIndex";
 
 const MIN_QUERY_LENGTH = 2;
 const NO_RESULTS_MESSAGE =
-  "No guides found — try Texas, Golden Retriever, or full coverage";
+  "No guides found. Try Texas, Golden Retriever, or full coverage";
 
 const CATEGORY_STYLES: Record<string, string> = {
   Auto: "bg-teal-50 text-teal-700",
@@ -137,7 +137,7 @@ export default function SearchBox({ idPrefix = "site-search" }: { idPrefix?: str
           onChange={(event) => handleChange(event.target.value)}
           onFocus={() => setOpen(true)}
           onKeyDown={handleKeyDown}
-          placeholder="Search guides — try Texas, Golden Retriever, or full coverage"
+          placeholder="Search guides: try Texas, Golden Retriever, or full coverage"
           autoComplete="off"
           role="combobox"
           aria-expanded={showDropdown}

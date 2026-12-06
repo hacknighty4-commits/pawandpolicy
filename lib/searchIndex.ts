@@ -16,31 +16,31 @@ export interface SearchEntry {
 export const SEARCH_INDEX: SearchEntry[] = [
   {
     "title": "Best Car Insurance for New Drivers (2026 Comparison)",
-    "description": "There is no single best company for new drivers. Compare full coverage prices from USAA, GEICO, Erie, Travelers and State Farm — $128 to $169 a month — and learn how to pick the right one.",
+    "description": "There is no single best company for new drivers. Compare full coverage prices from USAA, GEICO, Erie, Travelers and State Farm ($128 to $169 a month) and learn how to pick the right one.",
     "href": "/auto/best-car-insurance-for-new-drivers",
     "category": "Auto"
   },
   {
     "title": "Can I Get Car Insurance Without a US Driver's License?",
-    "description": "Yes — in most states you can insure a car with a foreign license or an international driving permit. Here's what insurers accept, what you'll need, and how much it costs.",
+    "description": "Yes, in most states you can insure a car with a foreign license or an international driving permit. Here's what insurers accept, what you'll need, and how much it costs.",
     "href": "/auto/can-i-get-car-insurance-without-us-drivers-license",
     "category": "Auto"
   },
   {
     "title": "Car Insurance for New Drivers With No Credit History (What Actually Works)",
-    "description": "No credit history usually means higher car insurance — but not in every state, and not forever. Here's why insurers check credit, which states ban it, and six ways to pay less.",
+    "description": "No credit history usually means higher car insurance, but not in every state, and not forever. Here's why insurers check credit, which states ban it, and six ways to pay less.",
     "href": "/auto/car-insurance-no-credit-history",
     "category": "Auto"
   },
   {
     "title": "Cheapest Car Insurance for New Drivers in Florida",
-    "description": "Florida is one of the most expensive states for new drivers — full coverage averages $442–$457 a month for a 19-year-old. Here is the cheapest path anyway.",
+    "description": "Florida is one of the most expensive states for new drivers. Full coverage averages $442–$457 a month for a 19-year-old. Here is the cheapest path anyway.",
     "href": "/auto/cheapest-car-insurance-for-new-drivers-in-florida",
     "category": "Auto"
   },
   {
     "title": "Cheapest Car Insurance for New Drivers in Ohio",
-    "description": "Ohio is one of the cheapest states for new drivers — full coverage averages about $267 a month for a 19-year-old. Here is the breakdown, the cheapest companies, and the discounts that actually work.",
+    "description": "Ohio is one of the cheapest states for new drivers: full coverage averages about $267 a month for a 19-year-old. Here is the breakdown, the cheapest companies, and the discounts that actually work.",
     "href": "/auto/cheapest-car-insurance-for-new-drivers-in-ohio",
     "category": "Auto"
   },
@@ -52,13 +52,13 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "Do You Need Full Coverage on a Used Car?",
-    "description": "If your annual full coverage premium is more than 10% of your used car's value, consider dropping collision. A 19-year-old in Ohio pays about $267 a month for full coverage — $3,204 a year, or 40% of an $8,000 car.",
+    "description": "If your annual full coverage premium is more than 10% of your used car's value, consider dropping collision. A 19-year-old in Ohio pays about $267 a month for full coverage ($3,204 a year, or 40% of an $8,000 car).",
     "href": "/auto/do-you-need-full-coverage-on-a-used-car",
     "category": "Auto"
   },
   {
     "title": "How Much Is Car Insurance for a 19-Year-Old in California?",
-    "description": "Full coverage averages $433–$524 a month for a 19-year-old in California — among the most expensive in the US. Here is the breakdown, the state minimum, and how to pay less.",
+    "description": "Full coverage averages $433–$524 a month for a 19-year-old in California, among the most expensive in the US. Here is the breakdown, the state minimum, and how to pay less.",
     "href": "/auto/how-much-is-car-insurance-for-a-19-year-old-in-california",
     "category": "Auto"
   },
@@ -70,13 +70,13 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "How Much Is Car Insurance for a 19-Year-Old in Texas?",
-    "description": "Full coverage averages $312–$342 a month for a 19-year-old in Texas. Here is the breakdown by coverage, city, and provider — and how to pay less.",
+    "description": "Full coverage averages $312–$342 a month for a 19-year-old in Texas. Here is the breakdown by coverage, city, and provider, and how to pay less.",
     "href": "/auto/how-much-is-car-insurance-for-a-19-year-old-in-texas",
     "category": "Auto"
   },
   {
     "title": "How Much Is Car Insurance for a 19-Year-Old?",
-    "description": "Full coverage averages about $359 a month nationally for a 19-year-old in 2026. Here is the breakdown by state and coverage — and why some sources report up to $534 a month.",
+    "description": "Full coverage averages about $359 a month nationally for a 19-year-old in 2026. Here is the breakdown by state and coverage, and why some sources report up to $534 a month.",
     "href": "/auto/how-much-is-car-insurance-for-a-19-year-old",
     "category": "Auto"
   },
@@ -88,13 +88,13 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "How to Get Car Insurance for the First Time: A Step-by-Step Guide for New Drivers",
-    "description": "First time buying car insurance? Here's exactly what you need, how to compare quotes, and what a 19-year-old pays on average — about $359 a month for full coverage.",
+    "description": "First time buying car insurance? Here's exactly what you need, how to compare quotes, and what a 19-year-old pays on average: about $359 a month for full coverage.",
     "href": "/auto/how-to-get-car-insurance-for-the-first-time",
     "category": "Auto"
   },
   {
-    "title": "How to Get Cheap Car Insurance at 18 — Every Discount That Actually Works",
-    "description": "Car insurance at 18 averages $582 a month on a parent's policy. Here is every discount that actually works — good student, telematics, deductible, and more — and how to stack them.",
+    "title": "How to Get Cheap Car Insurance at 18: Every Discount That Actually Works",
+    "description": "Car insurance at 18 averages $582 a month on a parent's policy. Here is every discount that actually works (good student, telematics, deductible, and more) and how to stack them.",
     "href": "/auto/how-to-get-cheap-car-insurance-at-18",
     "category": "Auto"
   },
@@ -112,7 +112,7 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "What Is Liability Car Insurance? A Beginner's Guide (With State Minimums)",
-    "description": "Liability car insurance pays for damage and injuries you cause to others — and almost every state requires it. Here's what it covers, what it costs, and how much you need.",
+    "description": "Liability car insurance pays for damage and injuries you cause to others, and almost every state requires it. Here's what it covers, what it costs, and how much you need.",
     "href": "/auto/what-is-liability-car-insurance",
     "category": "Auto"
   },
@@ -148,7 +148,7 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "How Much Is Pet Insurance for a Puppy? First Year Costs",
-    "description": "A puppy's first year brings vaccine visits, spaying or neutering, and the highest risk of swallowed socks and broken legs. Premiums run $29–$43 a month — here is the full first-year math.",
+    "description": "A puppy's first year brings vaccine visits, spaying or neutering, and the highest risk of swallowed socks and broken legs. Premiums run $29–$43 a month. Here is the full first-year math.",
     "href": "/pet/how-much-is-pet-insurance-for-a-puppy-first-year-costs",
     "category": "Pet"
   },
@@ -160,25 +160,25 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "Is Pet Insurance Worth It for a Puppy? Honest Breakdown",
-    "description": "A puppy costs about $29–$43 a month to insure. One emergency — a swallowed sock, a broken leg — can cost $1,500–$5,000. Here is the honest math.",
+    "description": "A puppy costs about $29–$43 a month to insure. One emergency, like a swallowed sock or a broken leg, can cost $1,500–$5,000. Here is the honest math.",
     "href": "/pet/is-pet-insurance-worth-it-for-a-puppy",
     "category": "Pet"
   },
   {
     "title": "Free Insurance Cost Tools",
-    "description": "Free tools to estimate your car insurance premium, your vet bills, and how much coverage you actually need — before you compare quotes.",
+    "description": "Free tools to estimate your car insurance premium, your vet bills, and how much coverage you actually need, before you compare quotes.",
     "href": "/tools",
     "category": "Tool"
   },
   {
     "title": "Car Insurance Cost Estimator",
-    "description": "Estimate your monthly car insurance cost by age, state, and coverage — full coverage or liability only. An educational estimate from reference data, not a quote.",
+    "description": "Estimate your monthly car insurance cost by age, state, and coverage: full coverage or liability only. An educational estimate from reference data, not a quote.",
     "href": "/tools/car-insurance-cost-estimator",
     "category": "Tool"
   },
   {
     "title": "Pet Vet Bill Calculator",
-    "description": "Estimate your pet insurance premium by pet type, breed, and plan — and see what vet bills insurance does not cover. An educational estimate, not a quote.",
+    "description": "Estimate your pet insurance premium by pet type, breed, and plan, and see what vet bills insurance does not cover. An educational estimate, not a quote.",
     "href": "/tools/pet-vet-bill-calculator",
     "category": "Tool"
   },
@@ -238,7 +238,7 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "How We Research",
-    "description": "How Paw & Policy researches insurance prices, checks facts, and keeps every guide up to date — so you know where our numbers come from.",
+    "description": "How Paw & Policy researches insurance prices, checks facts, and keeps every guide up to date, so you know where our numbers come from.",
     "href": "/how-we-research",
     "category": "Guide"
   },
@@ -250,7 +250,7 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "Insurance Glossary",
-    "description": "Plain-English definitions of insurance terms — full coverage, liability, deductible, premium, and more — without the jargon.",
+    "description": "Plain-English definitions of insurance terms (full coverage, liability, deductible, premium, and more) without the jargon.",
     "href": "/glossary",
     "category": "Guide"
   }

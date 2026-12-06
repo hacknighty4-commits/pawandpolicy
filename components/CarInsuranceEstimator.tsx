@@ -120,7 +120,7 @@ export default function CarInsuranceEstimator() {
           />
           <p className="mt-1 text-xs leading-relaxed text-slate-500">
             Our reference data covers 19-year-old drivers. Other ages use
-            the same national range — see the note under your result.
+            the same national range. See the note under your result.
           </p>
         </div>
 
@@ -138,7 +138,7 @@ export default function CarInsuranceEstimator() {
             onChange={(event) => setStateCode(event.target.value)}
             className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
           >
-            <option value="US">United States — national average</option>
+            <option value="US">United States (national average)</option>
             {US_STATES.map((state) => (
               <option key={state.code} value={state.code}>
                 {state.name}
@@ -167,8 +167,8 @@ export default function CarInsuranceEstimator() {
                     {COVERAGE_LABELS[value]}
                   </span>
                   {value === "full"
-                    ? " — liability + collision + comprehensive. Usually required if you have a car loan."
-                    : " — covers damage you cause to others only. Cheaper, but it does not repair your own car."}
+                    ? ": liability + collision + comprehensive. Usually required if you have a car loan."
+                    : ": covers damage you cause to others only. Cheaper, but it does not repair your own car."}
                 </span>
               </label>
             ))}
@@ -218,7 +218,7 @@ export default function CarInsuranceEstimator() {
             {result.match.ageFallback && (
               <li>
                 Our reference data is for 19-year-old drivers. Your price
-                will differ by age — drivers 25 and older usually pay less,
+                will differ by age. Drivers 25 and older usually pay less,
                 and drivers under 19 usually pay more.
               </li>
             )}

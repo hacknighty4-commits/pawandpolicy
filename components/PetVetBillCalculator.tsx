@@ -175,7 +175,7 @@ export default function PetVetBillCalculator() {
             ))}
           </select>
           <p className="mt-1 text-xs leading-relaxed text-slate-500">
-            Age does not change the premium below — it is the adult
+            Age does not change the premium below. It is the adult
             baseline. It does change what vet care to expect; see the notes
             under your result.
           </p>
@@ -199,8 +199,8 @@ export default function PetVetBillCalculator() {
                     {PLAN_LABELS[value]}
                   </span>
                   {value === "accident-only"
-                    ? " — covers injuries from accidents only. Cheapest, but it does not cover illness."
-                    : " — covers accidents and illness. The most common choice for new pet owners."}
+                    ? ": covers injuries from accidents only. Cheapest, but it does not cover illness."
+                    : ": covers accidents and illness. The most common choice for new pet owners."}
                 </span>
               </label>
             ))}
@@ -241,8 +241,8 @@ export default function PetVetBillCalculator() {
           </p>
           <p className="mt-2 text-sm leading-relaxed text-slate-600">
             This premium is the adult baseline from reference data.
-            Premiums usually rise with age — puppies, kittens, and seniors
-            often cost more — but the exact amount varies by insurer, so
+            Premiums usually rise with age. Puppies, kittens, and seniors
+            often cost more, but the exact amount varies by insurer, so
             this estimate does not adjust the premium for age.
           </p>
 
@@ -252,7 +252,7 @@ export default function PetVetBillCalculator() {
             </p>
             <ul className="mt-2 space-y-2 text-sm leading-relaxed text-slate-700">
               <li>
-                Routine care — checkups and vaccines — is not covered by
+                Routine care, checkups and vaccines, is not covered by
                 either plan unless you buy a wellness add-on. Typical
                 routine care runs {formatRange(routine.low, routine.high)}{" "}
                 a year for a {petType}.

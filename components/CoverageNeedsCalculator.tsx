@@ -28,8 +28,8 @@ const CAR_AGE_LABELS: Record<CarAge, string> = {
 };
 
 const OWNERSHIP_LABELS: Record<Ownership, string> = {
-  loan: "Loan or lease — I still make payments",
-  owned: "Owned outright — no payments",
+  loan: "Loan or lease: I still make payments",
+  owned: "Owned outright: no payments",
 };
 
 const AFFORD_LABELS: Record<Afford, string> = {
@@ -58,8 +58,8 @@ function getRecommendation(
 }
 
 const RECOMMENDATION_HEADINGS: Record<RecommendationKind, string> = {
-  "full-required": "Full coverage — it is required",
-  "full-strong": "Full coverage — strongly recommended",
+  "full-required": "Full coverage: it is required",
+  "full-strong": "Full coverage: strongly recommended",
   "liability-ok": "Liability only may be enough",
   "full-worth-it": "Full coverage is usually worth it",
 };
@@ -85,33 +85,33 @@ export default function CoverageNeedsCalculator() {
   const bullets: string[] = [];
   if (result === "full-required") {
     bullets.push(
-      "Your lender or leasing company requires full coverage until the loan or lease is paid off — this is part of your contract, not a choice.",
+      "Your lender or leasing company requires full coverage until the loan or lease is paid off. This is part of your contract, not a choice.",
       "Full coverage means liability plus collision and comprehensive, so your own car is repaired or replaced after an accident, theft, or storm.",
-      "Once the loan is paid off, you can revisit this question — your needs change when you own the car outright.",
+      "Once the loan is paid off, you can revisit this question. Your needs change when you own the car outright.",
     );
   } else if (result === "full-strong") {
     bullets.push(
-      "Your car is newer, so it is worth a lot — and you said you could not replace it out of pocket if it were totaled tomorrow.",
+      "Your car is newer, so it is worth a lot, and you said you could not replace it out of pocket if it were totaled tomorrow.",
       "Full coverage pays to repair or replace your own car after an accident, theft, or storm, so one bad day does not leave you without a car and without money.",
-      "Ask about a higher deductible when you get quotes — it usually lowers your premium, and you only pay it if you make a claim.",
+      "Ask about a higher deductible when you get quotes. It usually lowers your premium, and you only pay it if you make a claim.",
     );
   } else if (result === "liability-ok") {
     bullets.push(
-      "Your car is older and low value, you own it outright, and you could afford to replace it — so paying for collision and comprehensive may cost more than the car is worth.",
+      "Your car is older and low value, you own it outright, and you could afford to replace it, so paying for collision and comprehensive may cost more than the car is worth.",
       "Liability only still covers damage you cause to other people and their cars, which is the part your state requires.",
       "Keep an emergency fund for a replacement car, and recheck this if you buy a newer car or take out a loan.",
     );
   } else if (result === "full-worth-it") {
     bullets.push(
-      "Your answers sit in the middle — your car still has real value, or replacing it would be a stretch.",
+      "Your answers sit in the middle. Your car still has real value, or replacing it would be a stretch.",
       "Full coverage protects your own car after an accident, theft, or storm, so you are not stuck paying for repairs or a replacement alone.",
-      "A higher deductible is the usual way to make full coverage cheaper — you pay more only if you make a claim.",
+      "A higher deductible is the usual way to make full coverage cheaper. You pay more only if you make a claim.",
     );
   }
 
   if (result && ageBand === "18-21") {
     bullets.push(
-      "As a driver aged 18–21, a crash is more likely to be expensive for you — full coverage limits how much one accident can cost you.",
+      "As a driver aged 18–21, a crash is more likely to be expensive for you, so full coverage limits how much one accident can cost you.",
     );
   }
 
@@ -156,7 +156,7 @@ export default function CoverageNeedsCalculator() {
             onChange={(event) => setStateCode(event.target.value)}
             className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
           >
-            <option value="US">United States — national average</option>
+            <option value="US">United States (national average)</option>
             {US_STATES.map((state) => (
               <option key={state.code} value={state.code}>
                 {state.name}
