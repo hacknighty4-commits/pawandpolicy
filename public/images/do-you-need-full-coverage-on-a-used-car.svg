@@ -1,26 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Flat illustration of an older sedan with a shield and a callout box explaining the 10 percent rule">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Flat illustration of a blue sedan with a shield and a callout box explaining the 10 percent rule">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B94FF"/><stop offset="0.55" stop-color="#2F6BF2"/><stop offset="1" stop-color="#1B47C4"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF4FF"/><stop offset="1" stop-color="#9CC4F5"/></linearGradient>
+    <radialGradient id="rim" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#A8B4C6"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF3C4" stop-opacity="0.75"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></linearGradient>
+    <filter id="blur3" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
 <title>Full coverage on a used car</title>
-<desc>Flat illustration of an older sedan with a shield and a callout box explaining the 10 percent rule</desc>
+<desc>Flat illustration of a blue sedan with a shield and a callout box explaining the 10 percent rule</desc>
 <rect width="1200" height="800" fill="#FFFFFF"/>
 <circle cx="600" cy="360" r="330" fill="#DBEAFE" opacity="0.55"/>
-<rect x="0" y="648" width="1200" height="152" fill="#DBEAFE"/><g transform="translate(200,470) rotate(-15) scale(1.0)" fill="#F59E0B">
-<ellipse cx="0" cy="12" rx="22" ry="16"/>
-<circle cx="-26" cy="-12" r="9"/><circle cx="-9" cy="-21" r="9"/>
-<circle cx="9" cy="-21" r="9"/><circle cx="26" cy="-12" r="9"/></g><g transform="translate(1010,690) rotate(10) scale(0.9)" fill="#F59E0B">
-<ellipse cx="0" cy="12" rx="22" ry="16"/>
-<circle cx="-26" cy="-12" r="9"/><circle cx="-9" cy="-21" r="9"/>
-<circle cx="9" cy="-21" r="9"/><circle cx="26" cy="-12" r="9"/></g><g>
-<path d="M280,462 L322,392 Q332,378 348,378 L556,378 Q572,378 582,392 L624,462 Z" fill="#1E3A5F"/>
-<path d="M316,450 L344,398 L452,398 L452,450 Z" fill="#DBEAFE"/>
-<path d="M472,398 L548,398 L580,450 L472,450 Z" fill="#DBEAFE"/>
-<rect x="140" y="452" width="660" height="72" rx="24" fill="#1E3A5F"/>
-<rect x="756" y="474" width="36" height="16" rx="8" fill="#FBBF24"/>
-<path d="M772,474 L766,482 L776,486 L770,492" fill="none" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
-<rect x="140" y="474" width="18" height="16" rx="8" fill="#F59E0B"/>
+<rect x="0" y="648" width="1200" height="152" fill="#DBEAFE"/><g>
+<g transform="translate(461,624) scale(2.97)">
+    <ellipse cx="2" cy="0" rx="118" ry="7" fill="#0B1220" opacity="0.32" filter="url(#blur3)"/>
+    <polygon points="112,-38 230,-62 230,-10 112,-24" fill="url(#beam)"/>
+    <path d="M-108,-14 L-108,-33 Q-108,-40 -101,-42 L-88,-45 C-80,-46 -72,-58 -56,-68 C-48,-72 -42,-73 -34,-73 L16,-73 C30,-73 42,-62 58,-50 L94,-45 C106,-44 112,-40 114,-32 L114,-18 Q114,-12 107,-12 L-102,-12 Q-108,-12 -108,-14 Z" fill="url(#body)" stroke="#0F2A66" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M-96,-44 L-86,-44 C-78,-45 -70,-57 -55,-66 C-48,-70 -42,-71 -34,-71 L16,-71 C28,-71 38,-62 52,-51 L-96,-44 Z" fill="#FFFFFF" opacity="0.14"/>
+    <path d="M-104,-34 L108,-36" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity="0.45" stroke-linecap="round"/>
+    <path d="M-105,-19 L109,-19 L109,-13 Q109,-12 107,-12 L-102,-12 Q-106,-12 -106,-16 Z" fill="#0F2A66" opacity="0.55"/>
+    <path d="M-50,-50 C-47,-58 -42,-65 -36,-68 L-9,-68 L-9,-50 Z" fill="url(#glass)" stroke="#0F2A66" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-3,-50 L-3,-68 L16,-68 C26,-68 35,-60 47,-50 Z" fill="url(#glass)" stroke="#0F2A66" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-30,-66 L-22,-66 L-34,-52 L-42,-52 Z" fill="#FFFFFF" opacity="0.55"/>
+    <path d="M6,-66 L12,-66 L1,-52 L-5,-52 Z" fill="#FFFFFF" opacity="0.55"/>
+    <path d="M-6,-50 L-6,-16 M-52,-45 L-52,-16 M45,-46 L45,-16" fill="none" stroke="#0F2A66" stroke-width="1.4" opacity="0.6" stroke-linecap="round"/>
+    <rect x="-24" y="-40" width="13" height="3.6" rx="1.8" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="22" y="-40" width="13" height="3.6" rx="1.8" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M44,-51 L54,-52 Q58,-52 57,-48 L47,-47 Z" fill="#1E3A8A" stroke="#0F2A66" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M103,-41 C109,-40 112,-37 113,-33 L102,-33 Z" fill="#FFF7D6" stroke="#0F2A66" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M-108,-40 L-102,-41 L-102,-30 L-108,-30 Z" fill="#F43F5E" stroke="#0F2A66" stroke-width="1.2"/>
+    <rect x="96" y="-26" width="16" height="4" rx="2" fill="#0F2A66" opacity="0.85"/>
+    <path d="M110,-20 L114,-20 L114,-15 L110,-15 Z" fill="#FBBF24"/>
+    <circle cx="-62" cy="-17" r="25" fill="#0F2A66" opacity="0.9"/>
+    <circle cx="66" cy="-17" r="25" fill="#0F2A66" opacity="0.9"/>
+    
+    <g transform="translate(-62,-17)">
+      <circle r="20" fill="#0B1220"/>
+      <circle r="14.5" fill="url(#rim)"/>
+      <circle r="14.5" fill="none" stroke="#94A3B8" stroke-width="1"/>
+      <g stroke="#64748B" stroke-width="2.4" stroke-linecap="round">
+        <line x1="0" y1="-12" x2="0" y2="12"/><line x1="-11.4" y1="-3.7" x2="11.4" y2="3.7"/><line x1="11.4" y1="-3.7" x2="-11.4" y2="3.7"/>
+        <line x1="-7" y1="9.7" x2="7" y2="-9.7"/><line x1="7" y1="9.7" x2="-7" y2="-9.7"/>
+      </g>
+      <circle r="5" fill="#CBD5E1" stroke="#64748B" stroke-width="1.2"/>
+      <circle r="1.8" fill="#475569"/>
+    </g>
+    
+    <g transform="translate(66,-17)">
+      <circle r="20" fill="#0B1220"/>
+      <circle r="14.5" fill="url(#rim)"/>
+      <circle r="14.5" fill="none" stroke="#94A3B8" stroke-width="1"/>
+      <g stroke="#64748B" stroke-width="2.4" stroke-linecap="round">
+        <line x1="0" y1="-12" x2="0" y2="12"/><line x1="-11.4" y1="-3.7" x2="11.4" y2="3.7"/><line x1="11.4" y1="-3.7" x2="-11.4" y2="3.7"/>
+        <line x1="-7" y1="9.7" x2="7" y2="-9.7"/><line x1="7" y1="9.7" x2="-7" y2="-9.7"/>
+      </g>
+      <circle r="5" fill="#CBD5E1" stroke="#64748B" stroke-width="1.2"/>
+      <circle r="1.8" fill="#475569"/>
+    </g>
+  </g>
+
 <path d="M470,460 L470,516 M600,460 L600,516" stroke="#FFFFFF" stroke-width="3" opacity="0.3"/>
 <path d="M520,482 L545,480 M525,494 L548,492" stroke="#DBEAFE" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
-<circle cx="290" cy="524" r="44" fill="#1E3A5F"/><circle cx="290" cy="524" r="20" fill="#FFFFFF"/><circle cx="290" cy="524" r="8" fill="#F59E0B"/>
-<circle cx="650" cy="524" r="44" fill="#1E3A5F"/><circle cx="650" cy="524" r="20" fill="#FFFFFF"/><circle cx="650" cy="524" r="8" fill="#F59E0B"/>
 </g><g transform="translate(850,320) rotate(35)">
 <circle cx="0" cy="-18" r="16" fill="none" stroke="#F59E0B" stroke-width="10"/>
 <rect x="-9" y="-40" width="18" height="14" fill="#FFFFFF"/>
