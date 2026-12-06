@@ -58,6 +58,32 @@ const CHEAPEST_COMPANY = COMPANY_PRICES_SORTED[0];
 const SECOND_COMPANY = COMPANY_PRICES_SORTED[1];
 const THIRD_COMPANY = COMPANY_PRICES_SORTED[2];
 
+// Official quote pages, verified live 2026-12-06 (GEICO via search index,
+// State Farm and Progressive via direct HTTP check). Plain links, not affiliate.
+const QUOTE_LINKS: { name: string; url: string }[] = [
+  { name: "GEICO", url: "https://www.geico.com/auto-insurance/" },
+  { name: "State Farm", url: "https://www.statefarm.com/insurance/quotes" },
+  { name: "Progressive", url: "https://www.progressive.com/auto/" },
+];
+
+// Cheapest-article guides that are already live (verified in the live sitemap;
+// Texas verified live with HTTP 200 on 2026-12-06). States without a live
+// article fall back to /compare plus the full coverage guide.
+const STATE_GUIDE_LINKS: Record<string, { href: string; label: string }> = {
+  FL: {
+    href: "/auto/cheapest-car-insurance-for-new-drivers-in-florida",
+    label: "Cheapest car insurance in Florida for new drivers",
+  },
+  OH: {
+    href: "/auto/cheapest-car-insurance-for-new-drivers-in-ohio",
+    label: "Cheapest car insurance in Ohio for new drivers",
+  },
+  TX: {
+    href: "/auto/cheapest-car-insurance-for-new-drivers-in-texas",
+    label: "Cheapest car insurance in Texas for new drivers",
+  },
+};
+
 function PriceResult({
   low,
   high,
@@ -157,6 +183,23 @@ export default function FindYourCheapest() {
   const breedPhrase = breedLabel.toLowerCase().startsWith("any")
     ? breedLabel.toLowerCase()
     : `a ${breedLabel.toLowerCase()}`;
+
+  // One guide link per pet choice, only to articles that are already live.
+  const petGuideLink =
+    petType === "cat"
+      ? {
+          href: "/pet/how-much-is-pet-insurance-for-a-cat",
+          label: "How much is pet insurance for a cat",
+        }
+      : breed === "Golden Retriever"
+        ? {
+            href: "/pet/how-much-is-pet-insurance-for-golden-retriever",
+            label: "How much is pet insurance for a Golden Retriever",
+          }
+        : {
+            href: "/pet/how-much-is-pet-insurance-for-a-dog",
+            label: "How much is pet insurance for a dog",
+          };
 
   return (
     <div>
@@ -476,6 +519,59 @@ export default function FindYourCheapest() {
               </p>
             </div>
           )}
+
+          {autoCoverage === "full" && (
+            <div className="mt-5">
+              <p className="text-sm font-bold text-slate-900">Next step</p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {QUOTE_LINKS.map((company) => (
+                  <a
+                    key={company.name}
+                    href={company.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-lg bg-teal-700 px-4 py-2 text-sm font-bold text-white hover:bg-teal-800"
+                  >
+                    Get a quote from {company.name}
+                  </a>
+                ))}
+              </div>
+              <p className="mt-2 text-xs leading-relaxed text-slate-500">
+                These links open the insurer&apos;s own website. They are
+                not affiliate links. We do not earn money if you click them
+                or buy a policy.
+              </p>
+              <ul className="mt-3 space-y-1 text-sm">
+                <li>
+                  <Link
+                    href="/compare"
+                    className="font-bold text-teal-700 hover:underline"
+                  >
+                    Compare the three companies
+                  </Link>
+                </li>
+                {STATE_GUIDE_LINKS[stateCode] ? (
+                  <li>
+                    <Link
+                      href={STATE_GUIDE_LINKS[stateCode].href}
+                      className="font-bold text-teal-700 hover:underline"
+                    >
+                      {STATE_GUIDE_LINKS[stateCode].label}
+                    </Link>
+                  </li>
+                ) : (
+                  <li>
+                    <Link
+                      href="/auto/what-is-full-coverage-car-insurance"
+                      className="font-bold text-teal-700 hover:underline"
+                    >
+                      What full coverage actually covers
+                    </Link>
+                  </li>
+                )}
+              </ul>
+            </div>
+          )}
         </PriceResult>
       )}
 
@@ -525,6 +621,18 @@ export default function FindYourCheapest() {
               compare real quotes before you buy.
             </li>
           </ul>
+
+          <div className="mt-5">
+            <p className="text-sm font-bold text-slate-900">Next step</p>
+            <p className="mt-2 text-sm leading-relaxed text-slate-700">
+              <Link
+                href={petGuideLink.href}
+                className="font-bold text-teal-700 hover:underline"
+              >
+                {petGuideLink.label}
+              </Link>
+            </p>
+          </div>
         </PriceResult>
       )}
     </div>
