@@ -8,13 +8,27 @@ export const metadata: Metadata = {
   alternates: { canonical: "/start-here" },
 };
 
-const PATHS = [
+type PathLink = { href: string; label: string; download?: boolean };
+
+type Path = {
+  id: string;
+  title: string;
+  intro: string;
+  links: PathLink[];
+};
+
+const PATHS: Path[] = [
   {
     id: "new-drivers",
     title: "New driver, just got a car",
     intro:
       "You just got your license and your first car, and now everyone is telling you that you need insurance. Start with the basics, then check what it will cost.",
     links: [
+      {
+        href: "/new-driver-insurance-checklist.pdf",
+        label: "New Driver Insurance Checklist (free PDF)",
+        download: true,
+      },
       {
         href: "/auto/how-to-get-car-insurance-for-the-first-time",
         label: "How to get car insurance for the first time",
@@ -109,12 +123,22 @@ export default function StartHerePage() {
             <ul className="mt-4 space-y-2">
               {path.links.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-sm font-medium text-teal-700 hover:underline"
-                  >
-                    {link.label} →
-                  </Link>
+                  {link.download ? (
+                    <a
+                      href={link.href}
+                      download
+                      className="text-sm font-medium text-teal-700 hover:underline"
+                    >
+                      {link.label} ↓
+                    </a>
+                  ) : (
+                    <Link
+                      href={link.href}
+                      className="text-sm font-medium text-teal-700 hover:underline"
+                    >
+                      {link.label} →
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

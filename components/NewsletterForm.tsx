@@ -54,6 +54,15 @@ export default function NewsletterForm() {
             : "You are on the list. Your first email arrives with our next guide."}
         </p>
         <p className="mt-2 text-sm">
+          <a
+            href="/new-driver-insurance-checklist.pdf"
+            download
+            className="font-bold text-teal-700 hover:underline"
+          >
+            Download your free New Driver Insurance Checklist (PDF) ↓
+          </a>
+        </p>
+        <p className="mt-2 text-sm">
           <Link
             href="/start-here"
             className="font-medium text-teal-700 hover:underline"

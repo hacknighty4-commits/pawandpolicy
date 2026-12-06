@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "prebuild": "node scripts/generate-checklist-pdf.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
@@ -13,6 +14,7 @@
     "gray-matter": "^4.0.3",
     "next": "16.5.0",
     "next-mdx-remote": "^6.0.0",
+    "pdfkit": "^0.21.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remark-gfm": "^4.0.1"
