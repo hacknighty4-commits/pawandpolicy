@@ -26,13 +26,31 @@ body {
  * The typography plugin styles tables with `:where()` selectors
  * (specificity 0), so these plain `.prose` selectors win. */
 .prose table {
-  /* Horizontal scroll on narrow screens, with an inset edge shadow
-   * as the cue that more columns are off-screen. */
+  /* Horizontal scroll on narrow screens. */
   display: block;
   overflow-x: auto;
+  /* Edge shadows are DYNAMIC (see components/TableScrollShadows.tsx):
+   * a shadow shows only on the side with hidden columns. The previous
+   * static inset shadow on both sides looked like a dark wrapper on
+   * mobile — at scrollLeft 0 the left shadow showed even though nothing
+   * was hidden to the left. Without JS (or before hydration) there is
+   * no shadow at all, which is the safe default. */
+}
+
+/* Same shadow values as before, now gated by scroll position. */
+.prose table[data-scroll="both"] {
   box-shadow:
     inset 14px 0 12px -12px rgb(15 23 42 / 0.18),
     inset -14px 0 12px -12px rgb(15 23 42 / 0.18);
+}
+.prose table[data-scroll="left"] {
+  box-shadow: inset 14px 0 12px -12px rgb(15 23 42 / 0.18);
+}
+.prose table[data-scroll="right"] {
+  box-shadow: inset -14px 0 12px -12px rgb(15 23 42 / 0.18);
+}
+.prose table[data-scroll="none"] {
+  box-shadow: none;
 }
 
 .prose tbody tr:nth-child(even) {

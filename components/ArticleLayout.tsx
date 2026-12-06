@@ -10,6 +10,7 @@ import FaqSchema from "@/components/FaqSchema";
 import FaqAccordion from "@/components/FaqAccordion";
 import HowToSchema from "@/components/HowToSchema";
 import StickyCta from "@/components/StickyCta";
+import TableScrollShadows from "@/components/TableScrollShadows";
 
 interface ArticleLayoutProps {
   meta: ArticleMeta;
@@ -43,7 +44,11 @@ export default function ArticleLayout({
       />
 
       <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_300px]">
-        <article>
+        {/* min-w-0 on both grid children: without it, a wide .prose table
+          * forces the single-column track to the table's intrinsic width
+          * (~389px), so the whole page scrolled sideways on phones and
+          * the table never scrolled internally. */}
+        <article className="min-w-0">
           <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl">
             {meta.title}
           </h1>
@@ -84,6 +89,8 @@ export default function ArticleLayout({
 
           <AdPlaceholder slot="in-article" className="mt-6" />
 
+          <TableScrollShadows />
+
           <div className="prose prose-slate mt-8 max-w-none prose-headings:font-bold prose-headings:text-slate-900 prose-a:text-teal-700 prose-a:no-underline hover:prose-a:underline prose-table:text-sm">
             {children}
           </div>
@@ -121,7 +128,7 @@ export default function ArticleLayout({
           />
         </article>
 
-        <aside className="space-y-6">
+        <aside className="min-w-0 space-y-6">
           <StickyCta category={meta.category} />
           <AdPlaceholder slot="sidebar" />
           {related.length > 0 && (
