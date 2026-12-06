@@ -51,6 +51,11 @@ const STATIC_PAGES: {
     priority: 0.8,
     changeFrequency: "monthly",
   },
+  {
+    path: "/tools/find-your-cheapest-insurance",
+    priority: 0.8,
+    changeFrequency: "monthly",
+  },
   { path: "/states", priority: 0.8, changeFrequency: "weekly" },
   {
     path: "/compare-states",

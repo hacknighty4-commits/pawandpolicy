@@ -6,12 +6,12 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Free Insurance Cost Tools",
   description:
-    "Free tools to estimate your car insurance premium, your vet bills, and how much coverage you actually need before you compare quotes.",
+    "Free tools to estimate your car insurance premium, your vet bills, how much coverage you actually need, and the cheapest typical price for your profile before you compare quotes.",
   alternates: { canonical: "/tools" },
 };
 
-// Tool pages are built by the calculator task. This hub lists the three
-// planned tools; each card links to its tool page once it exists.
+// Tool pages are built by the calculator task. This hub lists the four
+// tools; each card links to its tool page once it exists.
 // Icons are small inline SVGs (no new assets); each one is decorative
 // (aria-hidden) because the card title already names the tool.
 const TOOL_ICONS: Record<string, ReactNode> = {
@@ -62,6 +62,20 @@ const TOOL_ICONS: Record<string, ReactNode> = {
       <path strokeLinecap="round" d="M14 12.5h2M14 16.5h2" />
     </svg>
   ),
+  "find-your-cheapest-insurance": (
+    <svg
+      className="h-8 w-8 text-teal-700"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth={1.8}
+      aria-hidden="true"
+    >
+      <circle cx="11" cy="11" r="6" />
+      <path strokeLinecap="round" d="m15.5 15.5 4 4" />
+      <path strokeLinecap="round" d="M8.5 11h5" />
+    </svg>
+  ),
 };
 
 const TOOLS = [
@@ -84,6 +98,13 @@ const TOOLS = [
     title: "Coverage Needs Calculator",
     description:
       "Answer a few questions about your state, car, and assets to get a recommended coverage level. Educational guidance, not financial advice.",
+    status: "live" as const,
+  },
+  {
+    slug: "find-your-cheapest-insurance",
+    title: "Find Your Cheapest Insurance",
+    description:
+      "Answer three questions about your state or pet, age group, and coverage to see the cheapest typical monthly price from reference data. An estimate, not a quote.",
     status: "live" as const,
   },
 ];

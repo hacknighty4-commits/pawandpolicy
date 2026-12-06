@@ -200,6 +200,25 @@ export const STATIC_PET_RATES: PetRate[] = [
   },
 ];
 
+// Cheapest-company comparison for young drivers (national, full
+// coverage). Source: the /compare page data, MoneyGeek 2026 analysis of
+// drivers ages 16-25 added to a parent's full-coverage policy.
+// National averages only: we do not publish a per-state company ranking,
+// so this table is only shown with that scope stated next to it.
+export interface CompanyPrice {
+  name: string;
+  monthly: number;
+}
+
+export const YOUNG_FULL_COMPANY_PRICES: CompanyPrice[] = [
+  { name: "GEICO", monthly: 336 },
+  { name: "State Farm", monthly: 404 },
+  { name: "Progressive", monthly: 446 },
+];
+
+export const YOUNG_FULL_COMPANY_SOURCE =
+  "MoneyGeek, 2026 (young drivers ages 16-25 on a parent's full-coverage policy, national average)";
+
 // Typical yearly vet costs NOT covered by insurance. Routine care
 // (checkups, vaccines) is not covered by accident-only or
 // accident-and-illness plans unless a wellness add-on is bought.
