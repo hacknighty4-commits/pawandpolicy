@@ -153,6 +153,11 @@ export default function FindYourCheapest() {
       ? (DOG_BREEDS.find((b) => b.value === breed)?.label ?? "Any dog")
       : "Any cat";
 
+  // "Any dog" / "Any cat" take no article; a named breed does ("a golden retriever").
+  const breedPhrase = breedLabel.toLowerCase().startsWith("any")
+    ? breedLabel.toLowerCase()
+    : `a ${breedLabel.toLowerCase()}`;
+
   return (
     <div>
       <fieldset>
@@ -499,7 +504,7 @@ export default function FindYourCheapest() {
         <PriceResult
           low={petResult.rate.monthly_low}
           high={petResult.rate.monthly_high}
-          profile={`${PET_PLAN_LABELS[petPlan].toLowerCase()} for a ${breedLabel.toLowerCase()}`}
+          profile={`${PET_PLAN_LABELS[petPlan].toLowerCase()} for ${breedPhrase}`}
           source={petResult.rate.source}
         >
           <ul className="mt-4 space-y-2 text-sm leading-relaxed text-slate-700">
