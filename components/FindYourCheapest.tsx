@@ -276,8 +276,8 @@ export default function FindYourCheapest() {
               ))}
             </div>
             <p className="mt-1 text-xs leading-relaxed text-slate-500">
-              Our reference data covers 19-year-old drivers, so only the
-              18 to 25 group has a published price yet.
+              Our reference data covers drivers ages 19, 30, 40, and 50.
+              Each age group shows the price for one of those ages.
             </p>
           </fieldset>
 
@@ -427,9 +427,9 @@ export default function FindYourCheapest() {
             We don&apos;t have data for this combination yet.
           </p>
           <p className="mt-2 text-sm leading-relaxed text-slate-700">
-            Our reference data covers 19-year-old drivers only, so we
-            can&apos;t show a price for drivers 26 and older yet. We would
-            rather show nothing than guess a number.
+            Our reference data does not cover this combination yet, so we
+            can&apos;t show a price for it. We would rather show nothing
+            than guess a number.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-slate-700">
             Try the{" "}
@@ -449,7 +449,7 @@ export default function FindYourCheapest() {
         <PriceResult
           low={autoResult.rate.monthly_low}
           high={autoResult.rate.monthly_high}
-          profile={`${AUTO_COVERAGE_LABELS[autoCoverage].toLowerCase()} in ${stateName}, age 18 to 25`}
+          profile={`${AUTO_COVERAGE_LABELS[autoCoverage].toLowerCase()} in ${stateName}, based on a ${autoResult.representedAge}-year-old driver`}
           source={autoResult.rate.source}
         >
           <ul className="mt-4 space-y-2 text-sm leading-relaxed text-slate-700">
@@ -460,14 +460,30 @@ export default function FindYourCheapest() {
               </li>
             )}
             <li>
-              Our reference data is for 19-year-old drivers. Your price
-              will differ by age. Drivers 25 and older usually pay less.
+              Our reference data is for a{" "}
+              {autoResult.representedAge}-year-old driver. Your price will
+              differ by your exact age.
+              {autoResult.representedAge === 19 &&
+                " Drivers 25 and older usually pay less."}
             </li>
+            {stateCode === "NY" && (
+              <li>
+                Averages vary widely across New York. New York City drives
+                the state average up.
+              </li>
+            )}
+            {stateCode === "CA" && (
+              <li>
+                California law does not use age as a rating factor. These
+                age figures are experience-based estimates, not filed rates
+                by age.
+              </li>
+            )}
             {autoCoverage === "liability" && (
               <li>
                 We don&apos;t rank insurers by company for liability-only
-                yet. The figure above is the national minimum-coverage
-                price we track.
+                yet. The figure above is the average price for
+                state-minimum liability coverage.
               </li>
             )}
             <li>
@@ -479,7 +495,7 @@ export default function FindYourCheapest() {
             </li>
           </ul>
 
-          {autoCoverage === "full" && (
+          {autoCoverage === "full" && ageGroup === "18-25" && (
             <div className="mt-5 rounded-lg border border-slate-200 bg-white p-4">
               <p className="text-sm font-bold text-slate-900">
                 Cheapest company we compare: {CHEAPEST_COMPANY.name},{" "}

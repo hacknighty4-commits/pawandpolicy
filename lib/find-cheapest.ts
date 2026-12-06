@@ -6,11 +6,16 @@
 //
 // Honesty rules enforced here, so the UI cannot show a number we do not
 // have:
-// - Auto reference data only covers 19-year-old drivers, so only the
-//   18-25 age group can return a price. Older age groups return
-//   "no-data" and the UI says so instead of guessing.
-// - Liability only has a national row, so every state shows the national
-//   figure with stateFallback set and the UI says so.
+// - Each age group is represented by one published age: 18-25 by 19,
+//   26-35 by 30, 36-45 by 40, 46+ by 50. The published age is NOT the
+//   average of the group, and the lookup result carries it
+//   (representedAge) so the UI can say so honestly. The one exception
+//   is Texas liability, where the source publishes ages 29/39/49.
+// - If a state has no published row for that age and coverage, we fall
+//   back to the national row for the same age and coverage and set
+//   stateFallback, so the UI says the figure is the national average.
+// - Only if even the national row is missing do we return "no-data".
+//   That cannot happen with the current data; it is a defensive guard.
 // - Pet reference data has no age dimension, so pet lookups use breed
 //   and plan only. A breed-specific row may be missing (for example,
 //   Golden Retriever accident-only); then we fall back to the generic
@@ -25,8 +30,35 @@ export type PetType = "dog" | "cat";
 export type PetPlan = "accident-only" | "accident-illness";
 
 export type AutoLookup =
-  | { kind: "rate"; rate: AutoRate; stateFallback: boolean }
-  | { kind: "no-data"; reason: "age-group" };
+  | {
+      kind: "rate";
+      rate: AutoRate;
+      stateFallback: boolean;
+      representedAge: number;
+    }
+  | { kind: "no-data"; reason: "unavailable" };
+
+// The published age that represents an age group for a given coverage
+// and state. Texas liability is the exception: its source publishes
+// ages 29/39/49 instead of 30/40/50.
+export function representedAgeFor(
+  ageGroup: AgeGroup,
+  stateCode: string,
+  coverage: AutoCoverage,
+): number {
+  const texasLiability =
+    stateCode === "TX" && coverage === "liability";
+  switch (ageGroup) {
+    case "18-25":
+      return 19;
+    case "26-35":
+      return texasLiability ? 29 : 30;
+    case "36-45":
+      return texasLiability ? 39 : 40;
+    case "46+":
+      return texasLiability ? 49 : 50;
+  }
+}
 
 export function findCheapestAuto(
   rates: AutoRate[],
@@ -34,28 +66,39 @@ export function findCheapestAuto(
   ageGroup: AgeGroup,
   coverage: AutoCoverage,
 ): AutoLookup {
-  if (ageGroup !== "18-25") {
-    return { kind: "no-data", reason: "age-group" };
-  }
+  const representedAge = representedAgeFor(ageGroup, stateCode, coverage);
   const exact = rates.find(
     (r) =>
-      r.state_code === stateCode && r.age === 19 && r.coverage === coverage,
+      r.state_code === stateCode &&
+      r.age === representedAge &&
+      r.coverage === coverage,
   );
   if (exact) {
-    return { kind: "rate", rate: exact, stateFallback: false };
+    return {
+      kind: "rate",
+      rate: exact,
+      stateFallback: false,
+      representedAge,
+    };
   }
+  // State fallback: the national row for the same represented age and
+  // coverage. For Texas liability the national row uses the standard
+  // age (30/40/50), not the Texas 29/39/49, so look it up by the
+  // standard age and report that age.
+  const nationalAge = representedAgeFor(ageGroup, "US", coverage);
   const national = rates.find(
-    (r) => r.state_code === "US" && r.age === 19 && r.coverage === coverage,
+    (r) =>
+      r.state_code === "US" && r.age === nationalAge && r.coverage === coverage,
   );
   if (!national) {
-    // Unreachable with the static data, which always contains the
-    // national 19-year-old rows. Defensive only.
-    return { kind: "no-data", reason: "age-group" };
+    // Defensive only: the static data always contains the national rows.
+    return { kind: "no-data", reason: "unavailable" };
   }
   return {
     kind: "rate",
     rate: national,
     stateFallback: stateCode !== "US",
+    representedAge: nationalAge,
   };
 }
 
