@@ -176,6 +176,17 @@ export default function ToolsHubPage() {
         </Link>
       </p>
 
+      <p className="mt-4 text-sm leading-relaxed text-slate-600">
+        Help other readers:{" "}
+        <Link
+          href="/share-your-rate"
+          className="font-semibold text-teal-700 hover:underline"
+        >
+          share what you pay for insurance →
+        </Link>{" "}
+        It is anonymous and takes less than a minute.
+      </p>
+
       <aside className="mt-10 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-900">
         <strong>Good to know:</strong> our tools estimate costs from public
         reference data. They cannot predict what any insurer will charge you.

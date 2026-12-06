@@ -312,6 +312,16 @@ export default function PetVetBillCalculator() {
             {VET_COSTS.source}. Prices are averages from public sources and
             change over time.
           </p>
+          <p className="mt-4 text-sm leading-relaxed text-slate-600">
+            Help other pet owners:{" "}
+            <Link
+              href="/share-your-rate"
+              className="font-bold text-teal-700 hover:underline"
+            >
+              share what you pay
+            </Link>
+            . It is anonymous and takes less than a minute.
+          </p>
           <div className="mt-5 flex flex-col gap-2 border-t border-teal-200 pt-4 text-sm font-bold">
             <Link
               href={
