@@ -24,6 +24,13 @@ export interface ArticleMeta {
   image?: string;
   /** Alt text for the hero image. */
   imageAlt?: string;
+  /**
+   * Profile used for the prices on this page (age, state, breed, coverage,
+   * source). Shown in a "Profile used for the prices" box under the byline.
+   * Only set on pages that actually carry prices; explainers omit it.
+   * Never invent a profile: write only what the article's sources state.
+   */
+  priceProfile?: string;
   faq: FaqItem[];
 }
 
@@ -76,6 +83,8 @@ function toMeta(
       typeof data.author === "string" ? data.author : AUTHOR_NAME,
     image: typeof data.image === "string" ? data.image : undefined,
     imageAlt: typeof data.imageAlt === "string" ? data.imageAlt : undefined,
+    priceProfile:
+      typeof data.priceProfile === "string" ? data.priceProfile : undefined,
     faq: Array.isArray(data.faq)
       ? (data.faq as FaqItem[]).filter(
           (f) =>

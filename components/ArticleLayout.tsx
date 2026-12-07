@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import type { ArticleMeta } from "@/lib/articles";
 import AdPlaceholder from "@/components/AdPlaceholder";
+import ArticleSchema from "@/components/ArticleSchema";
 import AuthorBox from "@/components/AuthorBox";
 import AuthorSchema from "@/components/AuthorSchema";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -67,8 +68,34 @@ export default function ArticleLayout({
             </Link>
             {meta.date && <> · Published {meta.date}</>}
             {meta.lastReviewed && <> · Last reviewed {meta.lastReviewed}</>}
+            {" · "}
+            <Link
+              href="/how-we-research"
+              className="font-medium text-teal-700 hover:underline"
+            >
+              How we research
+            </Link>
           </p>
           <AuthorSchema />
+          <ArticleSchema meta={meta} />
+
+          {meta.priceProfile && (
+            <aside
+              aria-label="Profile used for the prices on this page"
+              className="mt-4 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm leading-relaxed text-slate-600"
+            >
+              <strong className="text-slate-900">
+                Profile used for the prices on this page:
+              </strong>{" "}
+              {meta.priceProfile}{" "}
+              <Link
+                href="/how-we-research"
+                className="font-medium text-teal-700 hover:underline"
+              >
+                How we research →
+              </Link>
+            </aside>
+          )}
 
           {meta.image && (
             <figure className="mt-6">
