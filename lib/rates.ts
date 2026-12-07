@@ -439,6 +439,14 @@ export const STATIC_PET_RATES: PetRate[] = [
     source: "NAPHIA, 2026",
   },
   {
+    pet_type: "dog",
+    breed: "Labrador Retriever",
+    plan: "accident-illness",
+    monthly_low: 45,
+    monthly_high: 65,
+    source: "Lemonade, Pawlicy Advisor, Forbes Advisor, 2026",
+  },
+  {
     pet_type: "cat",
     breed: null,
     plan: "accident-illness",

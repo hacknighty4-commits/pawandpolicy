@@ -149,8 +149,9 @@ export default function PetVetBillCalculator() {
             ))}
           </select>
           <p className="mt-1 text-xs leading-relaxed text-slate-500">
-            Breed-specific prices are available for Golden Retrievers and
-            French Bulldogs. Other breeds use the average for{" "}
+            Breed-specific prices are available for Golden Retrievers,
+            French Bulldogs, and Labrador Retrievers. Other breeds use the
+            average for{" "}
             {petType === "dog" ? "dogs" : "cats"}.
           </p>
         </div>
