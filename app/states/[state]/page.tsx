@@ -21,7 +21,10 @@ const STATE_HUBS: Record<string, StateHub> = {
       "What car insurance costs for a 19-year-old in Texas, the cheapest options for new drivers, and how to pay less.",
     intro:
       "Texas has its own minimum coverage rules, and prices for young drivers run higher than the national average. These guides break down what a 19-year-old pays in Texas and how new drivers can lower the bill.",
-    articleSlugs: ["how-much-is-car-insurance-for-a-19-year-old-in-texas"],
+    articleSlugs: [
+      "cheapest-car-insurance-for-new-drivers-in-texas",
+      "how-much-is-car-insurance-for-a-19-year-old-in-texas",
+    ],
   },
   florida: {
     name: "Florida",
