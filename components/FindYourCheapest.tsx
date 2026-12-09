@@ -117,6 +117,16 @@ function PriceResult({
         Source: {source}. Prices are averages from public sources and
         change over time.
       </p>
+      <p className="mt-4 text-sm leading-relaxed text-slate-600">
+        Help us keep these numbers honest:{" "}
+        <Link
+          href="/share-your-rate"
+          className="font-bold text-teal-700 hover:underline"
+        >
+          share what you actually pay
+        </Link>
+        . It is anonymous and takes less than a minute.
+      </p>
     </div>
   );
 }
