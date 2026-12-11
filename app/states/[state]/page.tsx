@@ -30,10 +30,13 @@ const STATE_HUBS: Record<string, StateHub> = {
     name: "Florida",
     title: "Car Insurance in Florida for New Drivers",
     description:
-      "The cheapest car insurance for new drivers in Florida, one of the most expensive states for young drivers, and how to pay less.",
+      "What car insurance costs for a 19-year-old in Florida, the cheapest options for new drivers, and how to pay less.",
     intro:
-      "Florida is one of the most expensive states for new drivers, with its own no-fault rules and PIP requirement. This guide walks through the cheapest path for a new driver in Florida.",
-    articleSlugs: ["cheapest-car-insurance-for-new-drivers-in-florida"],
+      "Florida is one of the most expensive states for new drivers, with its own no-fault rules and PIP requirement. These guides break down what a 19-year-old pays in Florida and how new drivers can lower the bill.",
+    articleSlugs: [
+      "cheapest-car-insurance-for-new-drivers-in-florida",
+      "how-much-is-car-insurance-for-a-19-year-old-in-florida",
+    ],
   },
   ohio: {
     name: "Ohio",

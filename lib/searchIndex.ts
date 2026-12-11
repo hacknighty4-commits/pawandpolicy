@@ -81,6 +81,12 @@ export const SEARCH_INDEX: SearchEntry[] = [
     "category": "Auto"
   },
   {
+    "title": "How Much Is Car Insurance for a 19-Year-Old in Florida?",
+    "description": "Full coverage averages $442–$457 a month for a 19-year-old in Florida, the highest of any big state. Here is the breakdown by coverage and city, what Florida's no-fault minimum actually covers, and how to pay less.",
+    "href": "/auto/how-much-is-car-insurance-for-a-19-year-old-in-florida",
+    "category": "Auto"
+  },
+  {
     "title": "How Much Is Full Coverage Insurance for a 19-Year-Old?",
     "description": "Full coverage averages about $359 a month ($4,312 a year) for a 19-year-old. Here is the price by state and company, what you get for the money, and when it is worth it.",
     "href": "/auto/how-much-is-full-coverage-insurance-for-a-19-year-old",
@@ -129,9 +135,21 @@ export const SEARCH_INDEX: SearchEntry[] = [
     "category": "Pet"
   },
   {
+    "title": "Best Pet Insurance for French Bulldogs",
+    "description": "The best pet insurance for a French Bulldog costs about $60–$90 a month for a young dog. Compare six providers on the same profile, learn what 'best' means for a Frenchie, and choose the right plan.",
+    "href": "/pet/best-pet-insurance-for-french-bulldog",
+    "category": "Pet"
+  },
+  {
     "title": "Best Pet Insurance for Golden Retrievers (2026 Comparison)",
     "description": "Pet insurance for a Golden Retriever costs about $54–$63 a month. Healthy Paws, Lemonade, ASPCA, and Fetch compared on waiting period, annual limit, deductible, and hereditary-condition coverage.",
     "href": "/pet/best-pet-insurance-for-golden-retriever",
+    "category": "Pet"
+  },
+  {
+    "title": "Best Pet Insurance for Labrador Retrievers (2026 Comparison)",
+    "description": "Pet insurance for a young Labrador Retriever costs about $45–$65 a month. Lemonade, Pets Best, ASPCA, Pumpkin, Figo, and Embrace compared on waiting period, annual limit, deductible, and hereditary-condition coverage.",
+    "href": "/pet/best-pet-insurance-for-labrador",
     "category": "Pet"
   },
   {
@@ -144,6 +162,12 @@ export const SEARCH_INDEX: SearchEntry[] = [
     "title": "How Much Is Pet Insurance for a Dog? Beginner Guide",
     "description": "Pet insurance for a dog costs about $43 a month at the median and $62–$70 on average for accident-and-illness coverage. Here is the price by breed, age, and plan.",
     "href": "/pet/how-much-is-pet-insurance-for-a-dog",
+    "category": "Pet"
+  },
+  {
+    "title": "How Much Is Pet Insurance for a French Bulldog?",
+    "description": "Pet insurance for a young French Bulldog costs about $60–$90 a month for accident-and-illness coverage. Here's the price by age, what affects it, and whether it's worth it.",
+    "href": "/pet/how-much-is-pet-insurance-for-a-french-bulldog",
     "category": "Pet"
   },
   {
