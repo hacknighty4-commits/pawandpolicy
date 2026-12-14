@@ -33,6 +33,12 @@ export const SEARCH_INDEX: SearchEntry[] = [
     "category": "Auto"
   },
   {
+    "title": "Cheapest Car Insurance for New Drivers",
+    "description": "The cheapest full coverage for a 19-year-old on a family policy is $172 a month at Nationwide, and the cheapest minimum coverage is $151 at GEICO (MoneyGeek, 2026). Here are the cheapest companies and states, why the numbers disagree, and the 5-step playbook to get the lowest rate.",
+    "href": "/auto/cheapest-car-insurance-for-new-drivers",
+    "category": "Auto"
+  },
+  {
     "title": "Cheapest Car Insurance for New Drivers in Florida",
     "description": "Florida is one of the most expensive states for new drivers. Full coverage averages $442–$457 a month for a 19-year-old. Here is the cheapest path anyway.",
     "href": "/auto/cheapest-car-insurance-for-new-drivers-in-florida",
