@@ -129,6 +129,12 @@ export const SEARCH_INDEX: SearchEntry[] = [
     "category": "Auto"
   },
   {
+    "title": "Why Do Car Insurance Sites Give Different Prices for the Same 19-Year-Old?",
+    "description": "One site says $4,217 a year for a 19-year-old, another says $5,718. In Florida the same driver is $5,685, $6,200, or $8,209 depending on the page. Here is why the numbers disagree, and which one is closest to yours.",
+    "href": "/auto/why-car-insurance-prices-differ-for-a-19-year-old",
+    "category": "Auto"
+  },
+  {
     "title": "Accident-Only vs Accident-and-Illness Pet Insurance: Which Is Worth It?",
     "description": "Accident-only pet insurance costs about $16 a month for a dog and $9 for a cat, while accident-and-illness averages $62–$70 for a dog and $32–$36 for a cat. Here is which one is worth it for your pet.",
     "href": "/pet/accident-only-vs-accident-and-illness-pet-insurance",
