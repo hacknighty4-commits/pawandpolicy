@@ -81,6 +81,12 @@ const STATIC_PAGES: {
     priority: 0.7,
     changeFrequency: "monthly",
   },
+  {
+    path: "/breeds/labrador-retriever",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  { path: "/breeds/beagle", priority: 0.7, changeFrequency: "monthly" },
   { path: "/breeds/cats", priority: 0.7, changeFrequency: "monthly" },
 ];
 

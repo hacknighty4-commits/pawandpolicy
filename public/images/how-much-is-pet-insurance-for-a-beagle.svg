@@ -1,0 +1,145 @@
+<svg width="100%" viewBox="0 0 720 440" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Pet insurance for a Beagle: $40–$55 per month</title>
+  <desc>A tricolor Beagle with long floppy brown ears, a black saddle patch and a white blaze sitting in front of a large circle, next to a navy insurance shield, a food bowl and a tennis ball, with a price card showing 40 to 55 dollars per month for a young Beagle with accident and illness coverage.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDF4FF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2EDFF"/><stop offset="1" stop-color="#F4F8FF"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DBE9FE"/><stop offset="1" stop-color="#C5DAFA"/></linearGradient>
+    <radialGradient id="tan" cx="0.4" cy="0.3" r="0.85"><stop offset="0" stop-color="#D98E4A"/><stop offset="0.6" stop-color="#B96A2B"/><stop offset="1" stop-color="#9A5520"/></radialGradient>
+    <linearGradient id="earBrown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A4B1F"/><stop offset="1" stop-color="#6B3714"/></linearGradient>
+    <radialGradient id="whiteFur" cx="0.5" cy="0.35" r="0.8"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E8EDF5"/></radialGradient>
+    <linearGradient id="saddle" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3F4A"/><stop offset="1" stop-color="#1F232D"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F5597"/><stop offset="1" stop-color="#13264D"/></linearGradient>
+    <linearGradient id="collar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F87171"/><stop offset="1" stop-color="#DC2626"/></linearGradient>
+    <radialGradient id="ball" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E4F76A"/><stop offset="1" stop-color="#A9D12A"/></radialGradient>
+    <filter id="blur3" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur6" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur10" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#B8D0F5"/></pattern>
+  </defs>
+
+  <!-- sky, orb, clouds, sparkles -->
+  <rect width="720" height="440" fill="url(#sky)"/>
+  <rect x="24" y="24" width="96" height="70" fill="url(#dots)" opacity="0.8"/>
+  <circle cx="330" cy="235" r="212" fill="none" stroke="#D5E4FB" stroke-width="1.5" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <circle cx="330" cy="235" r="192" fill="url(#orb)"/>
+  <g transform="translate(40,70) scale(0.8)" opacity="0.95"><path d="M0 24 Q-2 10 12 10 Q14 -4 30 0 Q40 -12 54 -2 Q70 -4 70 14 Q82 16 80 26 Q78 32 70 32 L8 32 Q-4 32 0 24 Z" fill="#FFFFFF"/></g>
+  <g transform="translate(610,170) scale(0.75)" opacity="0.95"><path d="M0 24 Q-2 10 12 10 Q14 -4 30 0 Q40 -12 54 -2 Q70 -4 70 14 Q82 16 80 26 Q78 32 70 32 L8 32 Q-4 32 0 24 Z" fill="#FFFFFF"/></g>
+  <path transform="translate(130,150)" fill="#F59E0B" d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z"/>
+  <path transform="translate(560,170) scale(0.8)" fill="#F59E0B" d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z"/>
+  <path transform="translate(215,105) scale(0.7)" fill="#93B4E8" d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z"/>
+  <path transform="translate(250,128) scale(1.1)" d="M0 5 C-9 -2 -7 -9 0 -4 C7 -9 9 -2 0 5 Z" fill="#FB7185" opacity="0.85"/>
+  <path transform="translate(412,150) scale(0.9)" d="M0 5 C-9 -2 -7 -9 0 -4 C7 -9 9 -2 0 5 Z" fill="#FB7185" opacity="0.8"/>
+
+  <!-- floor + shadow -->
+  <rect x="0" y="340" width="720" height="100" fill="url(#floor)"/>
+  <rect x="0" y="340" width="720" height="3" fill="#B7CEF3"/>
+  <rect x="0" y="400" width="720" height="40" fill="#B9D0F4" opacity="0.35"/>
+  <ellipse cx="330" cy="352" rx="150" ry="17" fill="#B4CCF2" opacity="0.8"/>
+  <ellipse cx="330" cy="350" rx="108" ry="10" fill="#1E3A8A" opacity="0.22" filter="url(#blur3)"/>
+
+  <!-- props: food bowl + tennis ball -->
+  <g transform="translate(215,340)">
+    <ellipse cx="2" cy="12" rx="30" ry="5" fill="#1E3A8A" opacity="0.2" filter="url(#blur3)"/>
+    <path d="M-26 -8 H26 Q24 12 0 12 Q-24 12 -26 -8 Z" fill="url(#navy)" stroke="#0E1F42" stroke-width="1.8" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="-8" rx="26" ry="6" fill="#0E1F42"/>
+    <g fill="#B7791F"><circle cx="-9" cy="-9" r="3.4"/><circle cx="-1" cy="-11" r="3.4"/><circle cx="8" cy="-9" r="3.4"/><circle cx="-4" cy="-7" r="3.4"/><circle cx="4" cy="-7" r="3.4"/></g>
+    <g fill="#FFFFFF"><rect x="-8" y="2" width="16" height="3" rx="1.5"/><circle cx="-8" cy="2" r="2.2"/><circle cx="-8" cy="5" r="2.2"/><circle cx="8" cy="2" r="2.2"/><circle cx="8" cy="5" r="2.2"/></g>
+  </g>
+  <g transform="translate(446,338)">
+    <ellipse cx="2" cy="11" rx="14" ry="3.5" fill="#1E3A8A" opacity="0.25" filter="url(#blur3)"/>
+    <circle r="12" fill="url(#ball)" stroke="#7FA31A" stroke-width="1.2"/>
+    <path d="M-9.5 -7.5 Q0 0 -9.5 7.5 M9.5 -7.5 Q0 0 9.5 7.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- tail: tan with white tip, upright curve -->
+  <path d="M386 324 C424 320 436 288 424 252" fill="none" stroke="#9A5520" stroke-width="19" stroke-linecap="round"/>
+  <path d="M386 324 C424 320 436 288 424 252" fill="none" stroke="url(#tan)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M429 272 C430 264 428 257 424 252" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round"/>
+
+  <!-- body: white chest, black saddle over the back and sides -->
+  <ellipse cx="330" cy="272" rx="64" ry="76" fill="url(#whiteFur)"/>
+  <path d="M266 272 C266 222 294 196 330 196 C366 196 394 222 394 272 C394 292 388 308 380 318 C372 286 354 268 330 268 C306 268 288 286 280 318 C272 308 266 292 266 272 Z" fill="url(#saddle)"/>
+  <ellipse cx="330" cy="292" rx="36" ry="46" fill="url(#whiteFur)"/>
+
+  <!-- haunches: tan patches + white hind paws -->
+  <ellipse cx="284" cy="316" rx="28" ry="31" fill="url(#tan)"/>
+  <ellipse cx="376" cy="316" rx="28" ry="31" fill="url(#tan)"/>
+  <ellipse cx="274" cy="344" rx="19" ry="7.5" fill="#FFFFFF" stroke="#D7DEE9" stroke-width="1.2"/>
+  <ellipse cx="386" cy="344" rx="19" ry="7.5" fill="#FFFFFF" stroke="#D7DEE9" stroke-width="1.2"/>
+  <path d="M268 344 v4 M276 344 v4 M380 344 v4 M388 344 v4" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- forelegs: white with tan tops + white front paws -->
+  <rect x="302" y="288" width="19" height="56" rx="9.5" fill="url(#whiteFur)" stroke="#D7DEE9" stroke-width="1.2"/>
+  <rect x="339" y="288" width="19" height="56" rx="9.5" fill="url(#whiteFur)" stroke="#D7DEE9" stroke-width="1.2"/>
+  <ellipse cx="311" cy="344" rx="14" ry="7" fill="#FFFFFF" stroke="#D7DEE9" stroke-width="1.2"/>
+  <ellipse cx="349" cy="344" rx="14" ry="7" fill="#FFFFFF" stroke="#D7DEE9" stroke-width="1.2"/>
+  <path d="M306 344 v4 M312 344 v4 M344 344 v4 M350 344 v4" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- long floppy Beagle ears: hang well below the jaw to the chest -->
+  <path d="M292 128 C262 138 252 196 262 248 C266 272 282 282 294 272 C306 262 306 210 302 168 C300 146 298 134 292 128 Z" fill="url(#earBrown)" stroke="#54300F" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M368 128 C398 138 408 196 398 248 C394 272 378 282 366 272 C354 262 354 210 358 168 C360 146 362 134 368 128 Z" fill="url(#earBrown)" stroke="#54300F" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M282 150 C268 180 268 226 276 256" fill="none" stroke="#A96A35" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M378 150 C392 180 392 226 384 256" fill="none" stroke="#A96A35" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- head: tan with white blaze -->
+  <ellipse cx="330" cy="168" rx="54" ry="50" fill="url(#tan)"/>
+  <path d="M316 122 C322 118 338 118 344 122 C346 148 344 176 340 196 L320 196 C316 176 314 148 316 122 Z" fill="#FFFFFF"/>
+  <ellipse cx="330" cy="194" rx="30" ry="23" fill="#FFFFFF"/>
+  <ellipse cx="298" cy="186" rx="9" ry="6" fill="#FB7185" opacity="0.3"/>
+  <ellipse cx="362" cy="186" rx="9" ry="6" fill="#FB7185" opacity="0.3"/>
+  <!-- brows -->
+  <ellipse cx="309" cy="146" rx="7" ry="4" fill="#E8B07A" transform="rotate(-12 309 146)"/>
+  <ellipse cx="351" cy="146" rx="7" ry="4" fill="#E8B07A" transform="rotate(12 351 146)"/>
+  <!-- eyes -->
+  <circle cx="309" cy="162" r="6.6" fill="#2A1A0E"/><circle cx="351" cy="162" r="6.6" fill="#2A1A0E"/>
+  <circle cx="311" cy="160" r="2.3" fill="#FFFFFF"/><circle cx="353" cy="160" r="2.3" fill="#FFFFFF"/>
+  <circle cx="307.6" cy="164.4" r="1" fill="#FFFFFF" opacity="0.8"/><circle cx="349.6" cy="164.4" r="1" fill="#FFFFFF" opacity="0.8"/>
+  <!-- nose, mouth, tongue -->
+  <path d="M318 180 Q318 174 330 174 Q342 174 342 180 Q342 189 330 190 Q318 189 318 180 Z" fill="#1F232D"/>
+  <ellipse cx="325" cy="179" rx="4" ry="1.8" fill="#FFFFFF" opacity="0.7"/>
+  <path d="M330 190 V197" stroke="#1F232D" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M330 197 Q322 206 313 198 M330 197 Q338 206 347 198" fill="none" stroke="#1F232D" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M323 203 Q330 220 337 203 Q330 207 323 203 Z" fill="#FB7185" stroke="#E11D48" stroke-width="1.2" stroke-linejoin="round"/>
+  <g fill="#B96A2B" opacity="0.55"><circle cx="318" cy="196" r="1"/><circle cx="314" cy="192" r="1"/><circle cx="342" cy="196" r="1"/><circle cx="346" cy="192" r="1"/></g>
+
+  <!-- red collar + gold plus medal, below the ears -->
+  <path d="M296 222 Q330 240 364 222 L363 235 Q330 253 297 235 Z" fill="url(#collar)" stroke="#B91C1C" stroke-width="1.4" stroke-linejoin="round"/>
+  <g transform="translate(330,244)">
+    <circle r="10" fill="url(#amber)" stroke="#D97706" stroke-width="1.4"/>
+    <rect x="-1.7" y="-6" width="3.4" height="12" rx="1.2" fill="#FFFFFF"/><rect x="-6" y="-1.7" width="12" height="3.4" rx="1.2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- navy shield -->
+  <ellipse cx="522" cy="352" rx="32" ry="5" fill="#1E3A8A" opacity="0.22" filter="url(#blur3)"/>
+  <g transform="translate(0,-4)">
+    <circle cx="522" cy="255" r="58" fill="#FFFFFF" opacity="0.55"/>
+    <path d="M522 214 L560 226 V256 C560 282 544 298 522 308 C500 298 484 282 484 256 V226 Z" transform="translate(3,6)" fill="#13264D" opacity="0.25" filter="url(#blur6)"/>
+    <path d="M522 214 L560 226 V256 C560 282 544 298 522 308 C500 298 484 282 484 256 V226 Z" fill="url(#navy)" stroke="#0B1B3B" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M522 214 L484 226 V256 C484 282 500 298 522 308 Z" fill="#FFFFFF" opacity="0.1"/>
+    <path d="M522 221 L554 231 V256 C554 278 540 292 522 301 C504 292 490 278 490 256 V231 Z" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.28"/>
+    <line x1="522" y1="216" x2="522" y2="306" stroke="#FFFFFF" stroke-width="2.4"/>
+    <rect x="517" y="238" width="10" height="30" rx="2.5" fill="#FFFFFF"/>
+    <rect x="507" y="248" width="30" height="10" rx="2.5" fill="#FFFFFF"/>
+    <g fill="#FBBF24"><rect x="511" y="278" width="22" height="4.4" rx="2.2"/><circle cx="511" cy="278.4" r="3.2"/><circle cx="511" cy="282" r="3.2"/><circle cx="533" cy="278.4" r="3.2"/><circle cx="533" cy="282" r="3.2"/></g>
+  </g>
+  <path transform="translate(470,205) scale(0.9)" fill="#F59E0B" d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z"/>
+
+  <!-- price card -->
+  <g transform="translate(466,28)">
+    <rect x="6" y="14" width="236" height="108" rx="16" fill="#1E3A8A" opacity="0.22" filter="url(#blur10)"/>
+    <rect x="0" y="0" width="236" height="108" rx="16" fill="#FFFFFF" stroke="#E3EAF5" stroke-width="1.2"/>
+    <rect x="18" y="18" width="30" height="5" rx="2.5" fill="url(#amber)"/>
+    <text x="18" y="44" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:11px;font-weight:500;letter-spacing:1.6px;fill:#F59E0B">BEAGLE</text>
+    <text x="18" y="77" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:28px;font-weight:500;fill:#0F1B33">$40–$55<tspan dx="6" style="font-size:15px;font-weight:400;fill:#475569">/ month</tspan></text>
+    <text x="18" y="96" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:11px;fill:#64748B">Young Beagle, accident + illness</text>
+    <g transform="translate(194,16)"><circle cx="12" cy="12" r="13" fill="#FEF3C7"/><g transform="translate(12,13) scale(0.5)" fill="#F59E0B"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4"/><ellipse cx="13" cy="-7" rx="4.6" ry="6"/></g></g>
+  </g>
+
+  <!-- paw prints -->
+  <g transform="translate(96,252) rotate(-18)" fill="#F59E0B"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6" transform="rotate(-22 -13 -7)"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4" transform="rotate(-6 -5 -15)"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4" transform="rotate(6 5 -15)"/><ellipse cx="13" cy="-7" rx="4.6" ry="6" transform="rotate(22 13 -7)"/></g>
+  <g transform="translate(612,372) rotate(16)" fill="#F59E0B"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6" transform="rotate(-22 -13 -7)"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4" transform="rotate(-6 -5 -15)"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4" transform="rotate(6 5 -15)"/><ellipse cx="13" cy="-7" rx="4.6" ry="6" transform="rotate(22 13 -7)"/></g>
+  <g transform="translate(130,392) rotate(-14) scale(0.6)" fill="#F59E0B" opacity="0.5"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6" transform="rotate(-22 -13 -7)"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4" transform="rotate(-6 -5 -15)"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4" transform="rotate(6 5 -15)"/><ellipse cx="13" cy="-7" rx="4.6" ry="6" transform="rotate(22 13 -7)"/></g>
+  <g transform="translate(66,414) rotate(12) scale(0.45)" fill="#F59E0B" opacity="0.35"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6" transform="rotate(-22 -13 -7)"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4" transform="rotate(-6 -5 -15)"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4" transform="rotate(6 5 -15)"/><ellipse cx="13" cy="-7" rx="4.6" ry="6" transform="rotate(22 13 -7)"/></g>
+</svg>

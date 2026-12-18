@@ -35,6 +35,15 @@ const BREED_HUBS: Record<string, BreedHub> = {
       "Labrador Retrievers are wonderful family dogs, but they are prone to expensive health problems like hip dysplasia and cruciate ligament injuries. These guides break down what insurance costs for a Labrador and which plans are worth comparing.",
     articleSlugs: ["best-pet-insurance-for-labrador"],
   },
+  beagle: {
+    name: "Beagles",
+    title: "Pet Insurance for Beagles",
+    description:
+      "What pet insurance costs for a Beagle, which plans cover the health problems Beagles are most likely to develop, and how to compare them.",
+    intro:
+      "Beagles are friendly, sturdy, medium-sized dogs, but their long ears invite infections and the breed has a higher risk of epilepsy. These guides break down what insurance costs for a Beagle and which plans are worth comparing.",
+    articleSlugs: ["how-much-is-pet-insurance-for-a-beagle"],
+  },
   cats: {
     name: "Cats",
     title: "Pet Insurance for Cats",

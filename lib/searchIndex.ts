@@ -256,7 +256,7 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "Pet Insurance by Breed",
-    "description": "Pet insurance guides for new owners, grouped by breed: Golden Retrievers and cats. Find what coverage costs and which plan fits your pet.",
+    "description": "Pet insurance guides for new owners, grouped by breed: Golden Retrievers, Labrador Retrievers, Beagles, and cats. Find what coverage costs and which plan fits your pet.",
     "href": "/breeds",
     "category": "Guide"
   },
@@ -289,6 +289,42 @@ export const SEARCH_INDEX: SearchEntry[] = [
     "description": "Plain-English definitions of insurance terms (full coverage, liability, deductible, premium, and more) without the jargon.",
     "href": "/glossary",
     "category": "Guide"
+  },
+  {
+    "title": "How Much Is Pet Insurance for a Beagle?",
+    "description": "Pet insurance for a young Beagle costs about $40–$55 a month for accident-and-illness coverage. Here is the price by age and company, and what makes Beagles different.",
+    "href": "/pet/how-much-is-pet-insurance-for-a-beagle",
+    "category": "Pet"
+  },
+  {
+    "title": "Pet Insurance for Beagles",
+    "description": "What pet insurance costs for a Beagle, which plans cover the health problems Beagles are most likely to develop, and how to compare them.",
+    "href": "/breeds/beagle",
+    "category": "Guide"
+  },
+  {
+    "title": "Pet Insurance for Labrador Retrievers",
+    "description": "What pet insurance costs for a Labrador Retriever, which plans cover the health problems Labradors are most likely to develop, and how to compare them.",
+    "href": "/breeds/labrador-retriever",
+    "category": "Guide"
+  },
+  {
+    "title": "State Farm vs GEICO vs Progressive for New Drivers (2026)",
+    "description": "Compare full coverage prices for new drivers: GEICO $336, State Farm $404, and Progressive $446 a month for young drivers on a parent's policy (MoneyGeek, 2026), plus who each insurer is best for and where each falls short.",
+    "href": "/compare",
+    "category": "Guide"
+  },
+  {
+    "title": "Car Insurance Costs by State for a 19-Year-Old",
+    "description": "Compare what full coverage car insurance costs for a 19-year-old in each state we have researched (Texas, Florida, Ohio, California, and New York) against the national average. Averages from public sources, not quotes.",
+    "href": "/compare-states",
+    "category": "Guide"
+  },
+  {
+    "title": "Find Your Cheapest Insurance",
+    "description": "Answer three questions about your state or pet, age group, and coverage to see the cheapest typical monthly price from reference data. An educational estimate, not a quote.",
+    "href": "/tools/find-your-cheapest-insurance",
+    "category": "Tool"
   }
 ];
 

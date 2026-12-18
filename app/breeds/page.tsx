@@ -7,7 +7,7 @@ import { getArticleSlugs, getArticleMeta } from "@/lib/articles";
 export const metadata: Metadata = {
   title: "Pet Insurance by Breed",
   description:
-    "Pet insurance guides for new owners, grouped by breed: Golden Retrievers, Labrador Retrievers, and cats. Find what coverage costs and which plan fits your pet.",
+    "Pet insurance guides for new owners, grouped by breed: Golden Retrievers, Labrador Retrievers, Beagles, and cats. Find what coverage costs and which plan fits your pet.",
   alternates: { canonical: "/breeds" },
 };
 
@@ -23,6 +23,12 @@ const BREEDS = [
     name: "Labrador Retrievers",
     blurb:
       "What pet insurance costs for a Labrador Retriever, and which plans cover the health problems Labradors are most likely to develop.",
+  },
+  {
+    slug: "beagle",
+    name: "Beagles",
+    blurb:
+      "What pet insurance costs for a Beagle, and which plans cover the ear infections and other health problems Beagles are most likely to develop.",
   },
   {
     slug: "cats",
