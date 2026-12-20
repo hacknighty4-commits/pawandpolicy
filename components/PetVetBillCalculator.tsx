@@ -25,6 +25,7 @@ const DOG_BREEDS = [
   "Golden Retriever",
   "French Bulldog",
   "Labrador Retriever",
+  "Beagle",
   "Other breed",
 ];
 
@@ -150,8 +151,8 @@ export default function PetVetBillCalculator() {
           </select>
           <p className="mt-1 text-xs leading-relaxed text-slate-500">
             Breed-specific prices are available for Golden Retrievers,
-            French Bulldogs, and Labrador Retrievers. Other breeds use the
-            average for{" "}
+            French Bulldogs, Labrador Retrievers, and Beagles. Other breeds
+            use the average for{" "}
             {petType === "dog" ? "dogs" : "cats"}.
           </p>
         </div>

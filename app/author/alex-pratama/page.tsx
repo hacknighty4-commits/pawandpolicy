@@ -57,30 +57,47 @@ export default function AuthorPage() {
 
         <h2>Why I started Paw &amp; Policy</h2>
         <p>
-          Insurance in the United States is confusing, and the people who
-          need it explained most, new drivers, new pet owners, and new
-          residents, are the ones least likely to find a clear answer. I
-          started Paw &amp; Policy to give them one: plain-English guides
-          that answer a single question: how much will my car or pet
-          insurance cost, and which option is most worth it for my budget?
+          I kept running into the same problem from the reader&apos;s side:
+          search for what insurance costs and you get either a sales page
+          that wants your phone number, or a single average price with no
+          hint of who it applies to. A first-time driver does not need a
+          national average for a 40-year-old homeowner. A new Beagle owner
+          does not need the average across every breed and age. I started
+          Paw &amp; Policy to write the version I could not find, one that
+          says whose price this is, where the number came from, and how
+          much trust to put in it.
+        </p>
+
+        <h2>How I work</h2>
+        <p>
+          My job is to read the rate data and industry reports so you do
+          not have to. For car insurance that means public data from the
+          NAIC, state insurance departments, and published rate analyses.
+          For pet insurance it means industry data from NAPHIA and the
+          published premium data of individual insurers and comparison
+          services. I compare those sources against each other, and when
+          they disagree I would rather show you both figures and explain
+          the gap than hide it behind one confident number.
         </p>
         <p>
-          Every guide starts with a clear answer in the first paragraph,
-          then breaks down the numbers, compares the options in a table,
-          and ends with a FAQ. Prices are average estimates from public
-          sources, shown as ranges, never as a single exact number, and
-          every article lists its sources and the date it was last
-          reviewed.
+          I also re-check prices after they are published. Insurers file
+          new rates, reports get updated, and a range that was right when
+          a guide was written can drift. Each guide shows the date it was
+          last reviewed, and if you spot a price that looks out of date,
+          tell me through the contact page. Corrections from readers are
+          part of how this site stays honest.
         </p>
 
         <h2>What I am not</h2>
         <p>
-          I am not an insurance agent or broker, and Paw &amp; Policy is
-          not an insurance company. I do not sell insurance, and I do not
-          give quotes. Nothing on this site is a quote or an offer of
-          insurance, and nothing here is financial advice. For a decision
-          about your own policy, compare real quotes and, when in doubt,
-          talk to a licensed agent.
+          To be clear about my limits: I am a researcher and writer, not a
+          licensed insurance agent or broker, and Paw &amp; Policy is not
+          an insurance company. I cannot sell you a policy, quote your
+          exact premium, or tell you which plan to buy. What I can do is
+          help you understand the going rates well enough to compare real
+          quotes with confidence. For a decision about your own policy,
+          compare quotes from licensed insurers and, when in doubt, talk
+          to a licensed agent.
         </p>
       </div>
 

@@ -28,12 +28,16 @@ const HOME_FAQS = [
   {
     question: "Is pet insurance worth it?",
     answer:
-      "It depends on your pet and your budget. Accident-and-illness plans for dogs average around $62 per month, while accident-only plans start near $16 per month. Our pet guides compare costs by breed and explain when insurance pays off.",
+      "It depends on your pet and your budget. Accident-and-illness plans for dogs run about $43 a month at the median and $62 to $70 a month on average (Insurify and NAPHIA, 2026), while accident-only plans average about $16 a month. Our pet guides compare costs by breed and explain when insurance pays off.",
   },
 ];
 
 export default function HomePage() {
-  const latest = getAllArticles().slice(0, 25);
+  const articles = getAllArticles();
+  const latest = articles.slice(0, 25);
+  // Counted from the article files at build time, so this number can
+  // never go stale when a new guide is published.
+  const guideCount = articles.length;
 
   return (
     <div>
@@ -91,15 +95,17 @@ export default function HomePage() {
               </dd>
             </div>
             <div>
-              <dt className="text-sm text-slate-600">Dog insurance</dt>
+              <dt className="text-sm text-slate-600">
+                Dog insurance, accident + illness
+              </dt>
               <dd className="mt-1 text-2xl font-extrabold text-teal-700">
-                $62/mo
+                $43–$70/mo
               </dd>
             </div>
             <div>
               <dt className="text-sm text-slate-600">Beginner guides</dt>
               <dd className="mt-1 text-2xl font-extrabold text-teal-700">
-                25 guides
+                {guideCount} guides
               </dd>
             </div>
           </dl>
@@ -135,7 +141,7 @@ export default function HomePage() {
                   <circle cx="16" cy="16.5" r="1.7" />
                 </svg>
                 <p className="mt-3 text-xs font-bold uppercase tracking-wide text-teal-700">
-                  Auto insurance · 60%
+                  Auto insurance · Know the real cost
                 </p>
                 <h3 className="mt-2 text-lg font-bold text-slate-900">
                   Car insurance for new drivers
@@ -190,7 +196,7 @@ export default function HomePage() {
                   />
                 </svg>
                 <p className="mt-3 text-xs font-bold uppercase tracking-wide text-teal-700">
-                  Pet insurance · 30%
+                  Pet insurance · Costs by breed and age
                 </p>
                 <h3 className="mt-2 text-lg font-bold text-slate-900">
                   Pet insurance for new owners
@@ -227,7 +233,7 @@ export default function HomePage() {
                   <path d="M15.5 15.5h.01" />
                 </svg>
                 <p className="mt-3 text-xs font-bold uppercase tracking-wide text-teal-700">
-                  Tools · 10%
+                  Free tools · No sign-up
                 </p>
                 <h3 className="mt-2 text-lg font-bold text-slate-900">
                   Free cost estimators

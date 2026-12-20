@@ -4,9 +4,11 @@
 // read with the public anon key through lib/supabase.ts. Row-level
 // security allows public SELECT on both tables. If Supabase is not
 // configured, or a query fails, the calculators fall back to the static
-// reference ranges below — the same values currently stored in Supabase —
+// reference ranges below, the same values currently stored in Supabase,
 // and the UI still says clearly that every number is an estimate, never
-// a quote.
+// a quote. Pet rates also merge in any static breed row the database
+// does not have yet, so a newly added breed works before its database
+// row exists; database values always win for rows present in both.
 
 export interface AutoRate {
   state_code: string;
@@ -447,6 +449,15 @@ export const STATIC_PET_RATES: PetRate[] = [
     source: "Lemonade, Pawlicy Advisor, Forbes Advisor, 2026",
   },
   {
+    pet_type: "dog",
+    breed: "Beagle",
+    plan: "accident-illness",
+    monthly_low: 40,
+    monthly_high: 55,
+    source:
+      "Lemonade policy data, October 2025; Compare.com, updated June 1, 2026 (young Beagle)",
+  },
+  {
     pet_type: "cat",
     breed: null,
     plan: "accident-illness",
@@ -557,7 +568,17 @@ export async function fetchPetRates(): Promise<{
     if (error || !data || data.length === 0) {
       return { rates: STATIC_PET_RATES, live: false };
     }
-    return { rates: data.map(toPetRate), live: true };
+    const liveRates = data.map(toPetRate);
+    // Supplement with static rows the database does not have yet (for
+    // example a breed added in code before its pet_rates row exists).
+    // Database values win for any row present in both.
+    const liveKeys = new Set(
+      liveRates.map((r) => `${r.pet_type}|${r.breed ?? ""}|${r.plan}`),
+    );
+    const missing = STATIC_PET_RATES.filter(
+      (r) => !liveKeys.has(`${r.pet_type}|${r.breed ?? ""}|${r.plan}`),
+    );
+    return { rates: [...liveRates, ...missing], live: true };
   } catch {
     return { rates: STATIC_PET_RATES, live: false };
   }
