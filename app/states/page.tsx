@@ -55,6 +55,27 @@ export default function StatesIndexPage() {
         see guides written for new drivers there.
       </p>
 
+      <div className="mt-6 max-w-3xl space-y-4 leading-relaxed text-slate-600">
+        <p>
+          The state pages below use verified 2026 figures for a
+          19-year-old driver, drawn from NAIC and Insurance Information
+          Institute data via MoneyGeek. Full coverage averages about $267
+          a month in Ohio, $312 to $342 in Texas, $433 to $524 in
+          California, and $442 to $457 in Florida, against a national
+          average near $359. Same age, same broad coverage, very
+          different bills, which is why we group guides by state.
+        </p>
+        <p>
+          Each state hub explains the local rules that change the price,
+          from Florida personal injury protection to California ban on
+          credit based pricing, and points you to the cheapest options
+          worth quoting first. New to insurance entirely? Read the auto
+          insurance guides for the basics, then return to your state page
+          and run the car insurance cost estimator with your own car
+          before you request quotes.
+        </p>
+      </div>
+
       <AdPlaceholder slot="header" className="mt-8" />
 
       <ul className="mt-8 space-y-4">

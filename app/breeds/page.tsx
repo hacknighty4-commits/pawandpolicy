@@ -56,6 +56,27 @@ export default function BreedsIndexPage() {
         your pet below to see guides written for owners like you.
       </p>
 
+      <div className="mt-6 max-w-3xl space-y-4 leading-relaxed text-slate-600">
+        <p>
+          The breed pages below use verified 2026 price data with named
+          sources, not a single national average pasted onto every pet. A
+          young Beagle runs about $40 to $55 a month in Lemonade policy
+          data analyzed in October 2025, a Golden Retriever about $54 to
+          $63 in 2026 figures from Pet Insurance Review and Money.com, and
+          a typical cat near $23 a month at the median in Insurify quote
+          data from 2026. Those gaps are the point of grouping by breed.
+        </p>
+        <p>
+          Each breed hub explains the health problems that drive the
+          price, what to check in the policy wording, and which guide to
+          read first. If you are still deciding whether insurance is worth
+          it at all, start with the pet insurance guides, then come back
+          here for your breed. The pet vet bill calculator linked from
+          each hub lets you compare a year of premiums with one emergency
+          bill for your own pet age.
+        </p>
+      </div>
+
       <AdPlaceholder slot="header" className="mt-8" />
 
       <ul className="mt-8 space-y-4">
