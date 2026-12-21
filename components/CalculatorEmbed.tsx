@@ -24,11 +24,7 @@ export default function CalculatorEmbed({
         {description}
       </p>
       <div className="mt-5">
-        {children ?? (
-          <p className="text-sm text-slate-500">
-            This calculator is coming soon.
-          </p>
-        )}
+        {children ?? null}
       </div>
     </section>
   );

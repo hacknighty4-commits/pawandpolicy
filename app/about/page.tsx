@@ -126,7 +126,7 @@ export default function AboutPage() {
         </p>
         <h2>How we make money</h2>
         <p>
-          This site is supported by advertising and, in the future, by
+          This site plans to be supported by advertising and, in the future, by
           affiliate links to insurance comparison services. Advertising never
           decides what we write, and a company can never pay us to change a
           price range or a recommendation.

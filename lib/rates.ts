@@ -438,7 +438,7 @@ export const STATIC_PET_RATES: PetRate[] = [
     plan: "accident-illness",
     monthly_low: 60,
     monthly_high: 90,
-    source: "Pet Insurance Review median $65 (1 Des 2026); MoneyGeek avg $90 (2026)",
+    source: "Pet Insurance Review median $65 (Dec 1, 2026); MoneyGeek avg $90 (2026)",
   },
   {
     pet_type: "dog",
