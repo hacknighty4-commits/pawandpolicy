@@ -6,7 +6,7 @@ import FindYourCheapest from "@/components/FindYourCheapest";
 export const metadata: Metadata = {
   title: "Find Your Cheapest Insurance",
   description:
-    "Answer three questions about your state or pet, age group, and coverage to see the cheapest typical monthly price from reference data. An educational estimate, not a quote.",
+    "Answer three questions about your state or pet, age group, and coverage to see the cheapest typical monthly price. An educational estimate, not a quote.",
   alternates: { canonical: "/tools/find-your-cheapest-insurance" },
 };
 

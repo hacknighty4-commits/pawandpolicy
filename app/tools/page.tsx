@@ -6,7 +6,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Free Insurance Cost Tools",
   description:
-    "Free tools to estimate your car insurance premium, your vet bills, how much coverage you actually need, and the cheapest typical price for your profile before you compare quotes.",
+    "Free tools to estimate your car insurance premium, vet bills, coverage needs, and the cheapest typical price for your profile before comparing quotes.",
   alternates: { canonical: "/tools" },
 };
 
