@@ -6,7 +6,7 @@ import { STATIC_AUTO_RATES, formatRange } from "@/lib/rates";
 export const metadata: Metadata = {
   title: "Car Insurance Costs by State for a 19-Year-Old",
   description:
-    "Compare what full coverage car insurance costs for a 19-year-old in each state we have researched (Texas, Florida, Ohio, California, and New York) against the national average. Averages from public sources, not quotes.",
+    "Compare full coverage costs for a 19-year-old in Texas, Florida, Ohio, California, and New York against the national average. Averages from public sources.",
   alternates: { canonical: "/compare-states" },
 };
 

@@ -31,7 +31,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "State Farm vs GEICO vs Progressive for New Drivers (2026)",
   description:
-    "Compare full coverage prices for new drivers: GEICO $336, State Farm $404, and Progressive $446 a month for young drivers on a parent's policy (MoneyGeek, 2026), plus who each insurer is best for and where each falls short.",
+    "Compare full coverage for new drivers: GEICO $336, State Farm $404, Progressive $446 a month on a parent's policy (MoneyGeek, 2026). Who each suits best.",
   alternates: { canonical: "/compare" },
 };
 

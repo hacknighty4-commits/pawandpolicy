@@ -5,13 +5,13 @@ import { getAllArticles } from "@/lib/articles";
 
 export const metadata: Metadata = {
   title: `${AUTHOR_NAME}: Author`,
-  description: AUTHOR_BIO,
+  description: "Alex Pratama is an independent researcher on US auto and pet insurance costs for first-time buyers, comparing public rate data in plain English.",
   alternates: { canonical: "/author/alex-pratama" },
   authors: [{ name: AUTHOR_NAME, url: "/author/alex-pratama" }],
   openGraph: {
     type: "profile",
     title: `${AUTHOR_NAME}: Author | Paw & Policy`,
-    description: AUTHOR_BIO,
+    description: "Alex Pratama is an independent researcher on US auto and pet insurance costs for first-time buyers, comparing public rate data in plain English.",
   },
 };
 

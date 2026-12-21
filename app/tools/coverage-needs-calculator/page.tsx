@@ -6,7 +6,7 @@ import CoverageNeedsCalculator from "@/components/CoverageNeedsCalculator";
 export const metadata: Metadata = {
   title: "Coverage Needs Calculator",
   description:
-    "Answer five simple questions about your age, state, car, and budget to find out whether you need full coverage or liability only. Educational guidance, not financial advice.",
+    "Answer five questions about your age, state, car, and budget to see if you need full coverage or liability only. Educational guidance, not financial advice.",
   alternates: { canonical: "/tools/coverage-needs-calculator" },
 };
 
