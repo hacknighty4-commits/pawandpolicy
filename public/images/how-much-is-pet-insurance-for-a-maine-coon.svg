@@ -1,0 +1,178 @@
+<svg width="100%" viewBox="0 0 720 440" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Pet insurance for a Maine Coon: $30–$40 per month</title>
+  <desc>A large brown tabby Maine Coon cat with tall tufted ears, a thick cream neck ruff, a square muzzle and a long bushy tail wrapped around its big front paws, sitting next to a navy insurance shield, a food bowl and a ball of yarn, with a price card showing 30 to 40 dollars per month for an adult Maine Coon at a standard annual limit, and about 58 dollars per month for unlimited coverage.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDF4FF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2EDFF"/><stop offset="1" stop-color="#F4F8FF"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DBE9FE"/><stop offset="1" stop-color="#C5DAFA"/></linearGradient>
+    <radialGradient id="fur" cx="0.4" cy="0.28" r="0.9"><stop offset="0" stop-color="#A9825F"/><stop offset="0.55" stop-color="#8A6B4F"/><stop offset="1" stop-color="#6E543C"/></radialGradient>
+    <radialGradient id="furHead" cx="0.42" cy="0.3" r="0.85"><stop offset="0" stop-color="#B08A64"/><stop offset="1" stop-color="#7D6043"/></radialGradient>
+    <radialGradient id="cream" cx="0.5" cy="0.32" r="0.85"><stop offset="0" stop-color="#FFF6E8"/><stop offset="1" stop-color="#F0DDBE"/></radialGradient>
+    <linearGradient id="ruff" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9D3AC"/><stop offset="1" stop-color="#C8A878"/></linearGradient>
+    <linearGradient id="tailFur" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7D6043"/><stop offset="0.5" stop-color="#96754F"/><stop offset="1" stop-color="#6E543C"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F5597"/><stop offset="1" stop-color="#13264D"/></linearGradient>
+    <radialGradient id="yarn" cx="0.35" cy="0.3" r="0.85"><stop offset="0" stop-color="#FDA4AF"/><stop offset="1" stop-color="#E11D48"/></radialGradient>
+    <filter id="blur3" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur6" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur10" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#B8D0F5"/></pattern>
+  </defs>
+
+  <!-- sky, orb, clouds, sparkles -->
+  <rect width="720" height="440" fill="url(#sky)"/>
+  <rect x="606" y="24" width="90" height="64" fill="url(#dots)" opacity="0.8"/>
+  <circle cx="415" cy="238" r="206" fill="none" stroke="#D5E4FB" stroke-width="1.5" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <circle cx="415" cy="238" r="188" fill="url(#orb)"/>
+  <g transform="translate(596,120) scale(0.8)" opacity="0.95"><path d="M0 24 Q-2 10 12 10 Q14 -4 30 0 Q40 -12 54 -2 Q70 -4 70 14 Q82 16 80 26 Q78 32 70 32 L8 32 Q-4 32 0 24 Z" fill="#FFFFFF"/></g>
+  <g transform="translate(300,52) scale(0.62)" opacity="0.9"><path d="M0 24 Q-2 10 12 10 Q14 -4 30 0 Q40 -12 54 -2 Q70 -4 70 14 Q82 16 80 26 Q78 32 70 32 L8 32 Q-4 32 0 24 Z" fill="#FFFFFF"/></g>
+  <path transform="translate(296,196) scale(0.85)" fill="#F59E0B" d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z"/>
+  <path transform="translate(572,232) scale(0.85)" fill="#F59E0B" d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z"/>
+  <path transform="translate(330,96) scale(0.7)" fill="#93B4E8" d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z"/>
+  <path transform="translate(540,86) scale(1.05)" d="M0 5 C-9 -2 -7 -9 0 -4 C7 -9 9 -2 0 5 Z" fill="#FB7185" opacity="0.85"/>
+  <path transform="translate(238,222) scale(0.85)" d="M0 5 C-9 -2 -7 -9 0 -4 C7 -9 9 -2 0 5 Z" fill="#FB7185" opacity="0.75"/>
+
+  <!-- floor + shadow -->
+  <rect x="0" y="344" width="720" height="96" fill="url(#floor)"/>
+  <rect x="0" y="344" width="720" height="3" fill="#B7CEF3"/>
+  <rect x="0" y="404" width="720" height="36" fill="#B9D0F4" opacity="0.35"/>
+  <ellipse cx="415" cy="362" rx="158" ry="17" fill="#B4CCF2" opacity="0.8"/>
+  <ellipse cx="415" cy="360" rx="118" ry="10" fill="#1E3A8A" opacity="0.22" filter="url(#blur3)"/>
+
+  <!-- body: big Maine Coon frame, cream chest -->
+  <ellipse cx="415" cy="282" rx="90" ry="82" fill="url(#fur)"/>
+  <path d="M340 240 Q330 290 344 330 M490 240 Q500 290 486 330" fill="none" stroke="#5C4630" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <ellipse cx="415" cy="304" rx="50" ry="56" fill="url(#cream)"/>
+
+  <!-- haunches + big hind paws -->
+  <ellipse cx="343" cy="322" rx="35" ry="37" fill="url(#fur)"/>
+  <ellipse cx="487" cy="322" rx="35" ry="37" fill="url(#fur)"/>
+  <path d="M322 300 Q314 322 320 342 M508 300 Q516 322 510 342" fill="none" stroke="#5C4630" stroke-width="4.5" stroke-linecap="round" opacity="0.35"/>
+  <ellipse cx="336" cy="358" rx="25" ry="9.5" fill="url(#cream)" stroke="#D9C4A3" stroke-width="1.2"/>
+  <ellipse cx="494" cy="358" rx="25" ry="9.5" fill="url(#cream)" stroke="#D9C4A3" stroke-width="1.2"/>
+  <path d="M328 358 v4.5 M337 358 v4.5 M486 358 v4.5 M495 358 v4.5" stroke="#C4A87E" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- long bushy tail wrapped around the front -->
+  <path d="M498 292 C548 308 560 340 528 358 C470 388 372 390 324 372" fill="none" stroke="#5C4630" stroke-width="40" stroke-linecap="round"/>
+  <path d="M498 292 C548 308 560 340 528 358 C470 388 372 390 324 372" fill="none" stroke="url(#tailFur)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M505 306 C536 320 544 340 528 352 C478 378 392 380 344 368" fill="none" stroke="#C8A878" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#4E3A26" stroke-width="6" stroke-linecap="round" opacity="0.5">
+    <path d="M540 322 Q548 336 540 350"/>
+    <path d="M500 352 Q496 366 486 374"/>
+    <path d="M448 366 Q446 380 438 386"/>
+    <path d="M394 368 Q394 382 388 388"/>
+  </g>
+  <path d="M336 364 C328 367 322 370 317 372" fill="none" stroke="#D9BE93" stroke-width="24" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- thick front legs + big snowshoe paws over the tail -->
+  <rect x="376" y="296" width="27" height="58" rx="13.5" fill="url(#fur)" stroke="#6E543C" stroke-width="1.2"/>
+  <rect x="427" y="296" width="27" height="58" rx="13.5" fill="url(#fur)" stroke="#6E543C" stroke-width="1.2"/>
+  <path d="M380 318 h19 M380 332 h19 M431 318 h19 M431 332 h19" stroke="#5C4630" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+  <ellipse cx="389" cy="356" rx="20" ry="9.5" fill="url(#cream)" stroke="#D9C4A3" stroke-width="1.2"/>
+  <ellipse cx="441" cy="356" rx="20" ry="9.5" fill="url(#cream)" stroke="#D9C4A3" stroke-width="1.2"/>
+  <path d="M382 356 v4.5 M390 356 v4.5 M434 356 v4.5 M442 356 v4.5" stroke="#C4A87E" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- thick neck ruff -->
+  <polygon points="415,120 429,127 450,112 455,136 481,128 476,152 503,152 490,173 515,182 495,198 515,214 490,227 503,252 476,253 481,281 455,272 450,300 429,282 415,307 401,282 380,300 375,272 349,281 354,253 327,252 340,227 315,214 335,198 315,182 340,173 327,152 354,152 349,128 375,136 380,112 401,127" fill="url(#ruff)" stroke="#B28F5E" stroke-width="1.6" stroke-linejoin="round"/>
+  <g fill="none" stroke="#A9825F" stroke-width="3" stroke-linecap="round" opacity="0.5">
+    <path d="M352 168 Q340 196 350 226"/>
+    <path d="M478 168 Q490 196 480 226"/>
+    <path d="M382 262 Q415 282 448 262"/>
+  </g>
+
+  <!-- tall ears with lynx-like tufts -->
+  <path d="M366 146 L348 98 L404 124 Q392 142 366 146 Z" fill="url(#furHead)" stroke="#5C4630" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M464 146 L482 98 L426 124 Q438 142 464 146 Z" fill="url(#furHead)" stroke="#5C4630" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M366 136 L358 110 L388 124 Q380 134 366 136 Z" fill="#E8B4A0"/>
+  <path d="M464 136 L472 110 L442 124 Q450 134 464 136 Z" fill="#E8B4A0"/>
+  <g fill="#6B4E33">
+    <path d="M346 102 Q338 88 336 80 Q344 86 350 98 Z"/>
+    <path d="M350 100 Q348 84 350 76 Q354 86 354 99 Z"/>
+    <path d="M355 101 Q358 87 363 80 Q363 92 359 101 Z"/>
+    <path d="M484 102 Q492 88 494 80 Q486 86 480 98 Z"/>
+    <path d="M480 100 Q482 84 480 76 Q476 86 476 99 Z"/>
+    <path d="M475 101 Q472 87 467 80 Q467 92 471 101 Z"/>
+  </g>
+
+  <!-- head: wide cheeks, square muzzle -->
+  <ellipse cx="415" cy="180" rx="63" ry="55" fill="url(#furHead)"/>
+  <g fill="none" stroke="#5C4630" stroke-width="3.4" stroke-linecap="round" opacity="0.45">
+    <path d="M400 136 v11 M415 133 v13 M430 136 v11"/>
+  </g>
+  <ellipse cx="374" cy="196" rx="9" ry="6" fill="#FB7185" opacity="0.28"/>
+  <ellipse cx="456" cy="196" rx="9" ry="6" fill="#FB7185" opacity="0.28"/>
+  <!-- almond green eyes -->
+  <ellipse cx="388" cy="172" rx="10.5" ry="9" fill="#FFFFFF"/>
+  <ellipse cx="442" cy="172" rx="10.5" ry="9" fill="#FFFFFF"/>
+  <ellipse cx="388" cy="172" rx="7.5" ry="8" fill="#5E8C4A"/>
+  <ellipse cx="442" cy="172" rx="7.5" ry="8" fill="#5E8C4A"/>
+  <ellipse cx="388" cy="172" rx="2.6" ry="6" fill="#1F232D"/>
+  <ellipse cx="442" cy="172" rx="2.6" ry="6" fill="#1F232D"/>
+  <circle cx="390.5" cy="168.5" r="2.2" fill="#FFFFFF"/><circle cx="444.5" cy="168.5" r="2.2" fill="#FFFFFF"/>
+  <!-- square muzzle + chin -->
+  <rect x="382" y="190" width="66" height="42" rx="13" fill="url(#cream)" stroke="#D9C4A3" stroke-width="1.2"/>
+  <path d="M403 199 Q403 192 415 192 Q427 192 427 199 Q427 206 415 207 Q403 206 403 199 Z" fill="#B4655A"/>
+  <ellipse cx="410" cy="197" rx="4" ry="1.8" fill="#FFFFFF" opacity="0.65"/>
+  <path d="M415 207 V214 M415 214 Q407 221 399 215 M415 214 Q423 221 431 215" fill="none" stroke="#5C4630" stroke-width="2.4" stroke-linecap="round"/>
+  <g fill="#A9825F" opacity="0.6"><circle cx="394" cy="206" r="1.1"/><circle cx="390" cy="201" r="1.1"/><circle cx="436" cy="206" r="1.1"/><circle cx="440" cy="201" r="1.1"/></g>
+  <!-- long whiskers -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.9">
+    <path d="M388 202 Q352 196 326 186"/>
+    <path d="M388 210 Q354 210 330 206"/>
+    <path d="M442 202 Q478 196 504 186"/>
+    <path d="M442 210 Q476 210 500 206"/>
+  </g>
+
+  <!-- navy shield with cross and paw, lower left -->
+  <ellipse cx="108" cy="356" rx="36" ry="5.5" fill="#1E3A8A" opacity="0.22" filter="url(#blur3)"/>
+  <circle cx="108" cy="302" r="56" fill="#FFFFFF" opacity="0.55"/>
+  <path d="M108 258 L146 270 V300 C146 326 130 342 108 352 C86 342 70 326 70 300 V270 Z" transform="translate(3,6)" fill="#13264D" opacity="0.25" filter="url(#blur6)"/>
+  <path d="M108 258 L146 270 V300 C146 326 130 342 108 352 C86 342 70 326 70 300 V270 Z" fill="url(#navy)" stroke="#0B1B3B" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M108 258 L70 270 V300 C70 326 86 342 108 352 Z" fill="#FFFFFF" opacity="0.1"/>
+  <path d="M108 265 L140 275 V300 C140 322 126 336 108 345 C90 336 76 322 76 300 V275 Z" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.28"/>
+  <rect x="103" y="280" width="10" height="30" rx="2.5" fill="#FFFFFF"/>
+  <rect x="93" y="290" width="30" height="10" rx="2.5" fill="#FFFFFF"/>
+  <g transform="translate(108,326) scale(0.62)" fill="#FBBF24"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4"/><ellipse cx="13" cy="-7" rx="4.6" ry="6"/></g>
+  <path transform="translate(168,252) scale(0.85)" fill="#F59E0B" d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z"/>
+
+  <!-- food bowl with fish -->
+  <g transform="translate(212,348)">
+    <ellipse cx="2" cy="13" rx="31" ry="5" fill="#1E3A8A" opacity="0.2" filter="url(#blur3)"/>
+    <path d="M-27 -8 H27 Q25 13 0 13 Q-25 13 -27 -8 Z" fill="url(#navy)" stroke="#0E1F42" stroke-width="1.8" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="-8" rx="27" ry="6" fill="#0E1F42"/>
+    <g fill="#B7791F"><circle cx="-9" cy="-9" r="3.4"/><circle cx="-1" cy="-11" r="3.4"/><circle cx="8" cy="-9" r="3.4"/><circle cx="-4" cy="-7" r="3.4"/><circle cx="4" cy="-7" r="3.4"/></g>
+    <g transform="translate(0,3)" fill="#FFFFFF"><path d="M-10 0 Q-2 -6 6 0 Q-2 6 -10 0 Z"/><path d="M6 0 L12 -4.5 V4.5 Z"/><circle cx="-5.5" cy="-1" r="1.3" fill="#13264D"/></g>
+  </g>
+
+  <!-- ball of yarn, lower right -->
+  <g transform="translate(624,350)">
+    <ellipse cx="2" cy="20" rx="24" ry="4.5" fill="#1E3A8A" opacity="0.22" filter="url(#blur3)"/>
+    <path d="M-14 14 Q-44 26 -72 18" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round"/>
+    <circle r="21" fill="url(#yarn)" stroke="#BE123C" stroke-width="1.4"/>
+    <g fill="none" stroke="#FFF1F2" stroke-width="2.4" stroke-linecap="round" opacity="0.75">
+      <path d="M-18 -9 Q0 -18 18 -9"/>
+      <path d="M-20 3 Q0 -6 20 3"/>
+      <path d="M-15 14 Q0 6 15 14"/>
+      <path d="M-9 -18 Q-16 0 -9 18"/>
+      <path d="M9 -18 Q16 0 9 18"/>
+    </g>
+  </g>
+
+  <!-- price card, upper left -->
+  <g transform="translate(22,26)">
+    <rect x="6" y="14" width="262" height="124" rx="16" fill="#1E3A8A" opacity="0.22" filter="url(#blur10)"/>
+    <rect x="0" y="0" width="262" height="124" rx="16" fill="#FFFFFF" stroke="#E3EAF5" stroke-width="1.2"/>
+    <rect x="18" y="18" width="30" height="5" rx="2.5" fill="url(#amber)"/>
+    <text x="18" y="44" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:11px;font-weight:500;letter-spacing:1.6px;fill:#F59E0B">MAINE COON</text>
+    <text x="18" y="79" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:29px;font-weight:500;fill:#0F1B33">$30–$40<tspan dx="6" style="font-size:15px;font-weight:400;fill:#475569">/ mo</tspan></text>
+    <text x="18" y="99" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:11.5px;fill:#64748B">Adult Maine Coon, standard limit</text>
+    <text x="18" y="116" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:11.5px;font-weight:500;fill:#B45309">Unlimited about $58/mo</text>
+    <g transform="translate(218,14)"><circle cx="12" cy="12" r="13" fill="#FEF3C7"/><g transform="translate(12,13) scale(0.5)" fill="#F59E0B"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4"/><ellipse cx="13" cy="-7" rx="4.6" ry="6"/></g></g>
+  </g>
+
+  <!-- paw prints -->
+  <g transform="translate(648,196) rotate(18)" fill="#F59E0B"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6" transform="rotate(-22 -13 -7)"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4" transform="rotate(-6 -5 -15)"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4" transform="rotate(6 5 -15)"/><ellipse cx="13" cy="-7" rx="4.6" ry="6" transform="rotate(22 13 -7)"/></g>
+  <g transform="translate(96,196) rotate(-16)" fill="#F59E0B"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6" transform="rotate(-22 -13 -7)"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4" transform="rotate(-6 -5 -15)"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4" transform="rotate(6 5 -15)"/><ellipse cx="13" cy="-7" rx="4.6" ry="6" transform="rotate(22 13 -7)"/></g>
+  <g transform="translate(150,404) rotate(-14) scale(0.6)" fill="#F59E0B" opacity="0.5"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6" transform="rotate(-22 -13 -7)"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4" transform="rotate(-6 -5 -15)"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4" transform="rotate(6 5 -15)"/><ellipse cx="13" cy="-7" rx="4.6" ry="6" transform="rotate(22 13 -7)"/></g>
+  <g transform="translate(664,414) rotate(12) scale(0.5)" fill="#F59E0B" opacity="0.4"><path d="M0 -2 C-9 -2 -14 6 -11 12 C-8 17 -3 14 0 14 C3 14 8 17 11 12 C14 6 9 -2 0 -2 Z"/><ellipse cx="-13" cy="-7" rx="4.6" ry="6" transform="rotate(-22 -13 -7)"/><ellipse cx="-5" cy="-15" rx="4.8" ry="6.4" transform="rotate(-6 -5 -15)"/><ellipse cx="5" cy="-15" rx="4.8" ry="6.4" transform="rotate(6 5 -15)"/><ellipse cx="13" cy="-7" rx="4.6" ry="6" transform="rotate(22 13 -7)"/></g>
+</svg>

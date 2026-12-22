@@ -60,6 +60,20 @@ const BREED_HUBS: Record<string, BreedHub> = {
     ],
     articleSlugs: ["how-much-is-pet-insurance-for-a-beagle"],
   },
+  "maine-coon": {
+    name: "Maine Coons",
+    title: "Pet Insurance for Maine Coon Cats",
+    description:
+      "What pet insurance costs for a Maine Coon cat, why the annual limit changes the price so much, and which breed health risks to check before you buy.",
+    intro:
+      "Maine Coons are gentle giants with a few well-known genetic risks, and insurers price them a step above the average cat. These guides break down what cover costs and which policy details matter most for the breed.",
+    guide: [
+      "The first thing to understand about Maine Coon prices is the annual limit, because it moves the premium more than almost any other setting. Insurify cost data for 2026, updated May 31, 2026, puts an adult Maine Coon at $30 a month with a $5,000 annual limit and $58 a month with unlimited coverage, against $23 a month for the average cat in the same data. Our cost guide explains why removing the cap nearly doubles the price, and when that extra cover earns its keep.",
+      "Company averages also spread widely. MoneyGeek 2026 figures for the breed run from $29 a month at ASPCA to $48 at Spot, while Spot own policyholder data for 2025 shows an average premium of $36.75 a month across mixed accident-only and accident and illness plans. Those numbers describe different plan mixes, so compare quotes with identical limits, deductibles, and reimbursement rates before you judge any company cheap or expensive.",
+      "For health, check hereditary condition wording first, especially hypertrophic cardiomyopathy, a heart condition the breed is predisposed to, plus hip dysplasia and spinal muscular atrophy. Enroll while your Maine Coon is young and healthy so nothing is on record as pre-existing, then use the pet vet bill calculator to test a year of premiums against one large emergency bill.",
+    ],
+    articleSlugs: ["how-much-is-pet-insurance-for-a-maine-coon"],
+  },
   cats: {
     name: "Cats",
     title: "Pet Insurance for Cats",

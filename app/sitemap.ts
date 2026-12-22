@@ -87,6 +87,7 @@ const STATIC_PAGES: {
     changeFrequency: "monthly",
   },
   { path: "/breeds/beagle", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/breeds/maine-coon", priority: 0.7, changeFrequency: "monthly" },
   { path: "/breeds/cats", priority: 0.7, changeFrequency: "monthly" },
 ];
 
