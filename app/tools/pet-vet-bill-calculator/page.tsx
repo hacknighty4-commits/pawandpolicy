@@ -2,6 +2,15 @@ import type { Metadata } from "next";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PetVetBillCalculator from "@/components/PetVetBillCalculator";
+import { STATIC_PET_RATES } from "@/lib/rates";
+
+function price(low: number, high: number): string {
+  return low === high ? `$${low}` : `$${low}–$${high}`;
+}
+
+function planLabel(plan: string): string {
+  return plan === "accident-only" ? "Accident only" : "Accident + illness";
+}
 
 export const metadata: Metadata = {
   title: "Pet Vet Bill Calculator",
@@ -34,6 +43,47 @@ export default function PetVetBillCalculatorPage() {
 
       <AdPlaceholder slot="in-article" />
 
+      <section aria-label="Reference prices behind this calculator" className="mt-10">
+        <h2 className="text-xl font-bold text-slate-900">
+          Reference prices behind this calculator
+        </h2>
+        <p className="mt-3 text-sm leading-relaxed text-slate-600">
+          Dog accident-and-illness insurance runs about $43–$70 a month
+          (Insurify median to NAPHIA average, 2026), and cat
+          accident-and-illness cover about $23–$36 a month on the same
+          basis. Breed prices below are for young, healthy pets unless
+          the source says otherwise. Monthly educational estimates,
+          never a quote.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="mt-4 w-full text-left text-sm">
+            <thead>
+              <tr className="border-b border-slate-200 text-slate-900">
+                <th className="py-2 pr-4 font-bold">Pet</th>
+                <th className="py-2 pr-4 font-bold">Plan</th>
+                <th className="py-2 pr-4 font-bold">Per month</th>
+                <th className="py-2 font-bold">Source</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              {STATIC_PET_RATES.map((r) => (
+                <tr
+                  key={`${r.pet_type}-${r.breed ?? "all"}-${r.plan}`}
+                  className="border-b border-slate-100"
+                >
+                  <td className="py-2 pr-4">
+                    {r.breed ?? (r.pet_type === "dog" ? "Dog, all breeds" : "Cat, all breeds")}
+                  </td>
+                  <td className="py-2 pr-4">{planLabel(r.plan)}</td>
+                  <td className="py-2 pr-4">{price(r.monthly_low, r.monthly_high)}</td>
+                  <td className="py-2">{r.source}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <section aria-label="How this calculator works" className="mt-10">
         <h2 className="text-xl font-bold text-slate-900">
           How this calculator works
@@ -41,9 +91,9 @@ export default function PetVetBillCalculatorPage() {
         <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-600">
           <li>
             Premiums come from published reference ranges. Where we have a
-            price for your exact breed (Golden Retrievers and French
-            Bulldogs), we show it; otherwise we show the average for dogs
-            or cats.
+            price for your exact breed (Golden Retrievers, French Bulldogs,
+            Labrador Retrievers, and Beagles), we show it; otherwise we
+            show the average for dogs or cats.
           </li>
           <li>
             Accident-only plans cover injuries from accidents. Accident +

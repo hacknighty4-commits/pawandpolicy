@@ -2,6 +2,16 @@ import type { Metadata } from "next";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CarInsuranceEstimator from "@/components/CarInsuranceEstimator";
+import { STATIC_AUTO_RATES } from "@/lib/rates";
+
+const AGE19_ROWS = STATIC_AUTO_RATES.filter((r) => r.age === 19);
+const NATIONAL_AGE_ROWS = STATIC_AUTO_RATES.filter(
+  (r) => r.state_code === "US" && r.age !== 19,
+);
+
+function price(low: number, high: number): string {
+  return low === high ? `$${low}` : `$${low}–$${high}`;
+}
 
 export const metadata: Metadata = {
   title: "Car Insurance Cost Estimator",
@@ -33,6 +43,60 @@ export default function CarInsuranceCostEstimatorPage() {
       </div>
 
       <AdPlaceholder slot="in-article" />
+
+      <section aria-label="Reference prices behind this estimator" className="mt-10">
+        <h2 className="text-xl font-bold text-slate-900">
+          Reference prices behind this estimator
+        </h2>
+        <p className="mt-3 text-sm leading-relaxed text-slate-600">
+          These are the published reference ranges the estimator matches
+          against. A 19-year-old pays about $359 a month for full
+          coverage nationally (NAIC and III data via MoneyGeek, 2026),
+          and state prices for the same age run from $267 in Ohio to
+          $442–$457 in Florida. Prices are monthly, educational
+          estimates, and never a quote.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="mt-4 w-full text-left text-sm">
+            <thead>
+              <tr className="border-b border-slate-200 text-slate-900">
+                <th className="py-2 pr-4 font-bold">Profile</th>
+                <th className="py-2 pr-4 font-bold">Coverage</th>
+                <th className="py-2 pr-4 font-bold">Per month</th>
+                <th className="py-2 font-bold">Source</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              {AGE19_ROWS.map((r) => (
+                <tr
+                  key={`${r.state_code}-${r.coverage}`}
+                  className="border-b border-slate-100"
+                >
+                  <td className="py-2 pr-4">Age 19, {r.state_name}</td>
+                  <td className="py-2 pr-4">
+                    {r.coverage === "full" ? "Full coverage" : "Liability only"}
+                  </td>
+                  <td className="py-2 pr-4">{price(r.monthly_low, r.monthly_high)}</td>
+                  <td className="py-2">{r.source}</td>
+                </tr>
+              ))}
+              {NATIONAL_AGE_ROWS.map((r) => (
+                <tr
+                  key={`US-${r.age}-${r.coverage}`}
+                  className="border-b border-slate-100"
+                >
+                  <td className="py-2 pr-4">Age {r.age}, United States</td>
+                  <td className="py-2 pr-4">
+                    {r.coverage === "full" ? "Full coverage" : "Liability only"}
+                  </td>
+                  <td className="py-2 pr-4">{price(r.monthly_low, r.monthly_high)}</td>
+                  <td className="py-2">{r.source}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <section aria-label="How this estimator works" className="mt-10">
         <h2 className="text-xl font-bold text-slate-900">

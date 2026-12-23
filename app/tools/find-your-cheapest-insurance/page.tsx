@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FindYourCheapest from "@/components/FindYourCheapest";
+import {
+  YOUNG_FULL_COMPANY_PRICES,
+  YOUNG_FULL_COMPANY_SOURCE,
+} from "@/lib/rates";
 
 export const metadata: Metadata = {
   title: "Find Your Cheapest Insurance",
@@ -34,6 +38,36 @@ export default function FindYourCheapestInsurancePage() {
       </div>
 
       <AdPlaceholder slot="in-article" />
+
+      <section aria-label="Cheapest companies we compare" className="mt-10">
+        <h2 className="text-xl font-bold text-slate-900">
+          Cheapest companies we compare
+        </h2>
+        <p className="mt-3 text-sm leading-relaxed text-slate-600">
+          For young drivers on a parent&apos;s full-coverage policy, the
+          national averages we compare are GEICO at $336 a month, State
+          Farm at $404, and Progressive at $446 ({YOUNG_FULL_COMPANY_SOURCE}).
+          The cheapest company in your state may differ.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="mt-4 w-full text-left text-sm">
+            <thead>
+              <tr className="border-b border-slate-200 text-slate-900">
+                <th className="py-2 pr-4 font-bold">Company</th>
+                <th className="py-2 font-bold">Per month</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              {YOUNG_FULL_COMPANY_PRICES.map((c) => (
+                <tr key={c.name} className="border-b border-slate-100">
+                  <td className="py-2 pr-4">{c.name}</td>
+                  <td className="py-2">${c.monthly}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <section aria-label="How this tool works" className="mt-10">
         <h2 className="text-xl font-bold text-slate-900">
