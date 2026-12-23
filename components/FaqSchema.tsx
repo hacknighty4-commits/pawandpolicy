@@ -1,3 +1,5 @@
+import { stripMarkdownInline } from "@/lib/howto";
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -18,10 +20,10 @@ export default function FaqSchema({ faqs }: FaqSchemaProps) {
     "@type": "FAQPage",
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
-      name: faq.question,
+      name: stripMarkdownInline(faq.question),
       acceptedAnswer: {
         "@type": "Answer",
-        text: faq.answer,
+        text: stripMarkdownInline(faq.answer),
       },
     })),
   };

@@ -19,7 +19,7 @@ const LIST_ITEM_RE = /^\s*(?:[-*+]|\d+[.)])\s/;
  * Links become their link text, bold/italic/code markers are dropped.
  * The wording itself is never rewritten — only formatting is removed.
  */
-function stripMarkdownInline(text: string): string {
+export function stripMarkdownInline(text: string): string {
   return text
     .replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1")
     .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")

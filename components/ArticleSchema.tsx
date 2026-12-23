@@ -1,5 +1,5 @@
-import { AUTHOR_URL } from "@/lib/author";
-import { SITE_URL } from "@/lib/site";
+import { AUTHOR_ID, AUTHOR_URL } from "@/lib/author";
+import { ORGANIZATION_ID, SITE_URL } from "@/lib/site";
 import type { ArticleMeta } from "@/lib/articles";
 
 // Renders Article JSON-LD (headline, author, published/updated dates,
@@ -15,13 +15,16 @@ export default function ArticleSchema({ meta }: { meta: ArticleMeta }) {
     description: meta.description,
     author: {
       "@type": "Person",
+      "@id": AUTHOR_ID,
       name: meta.author,
       url: AUTHOR_URL,
     },
     publisher: {
       "@type": "Organization",
+      "@id": ORGANIZATION_ID,
       name: "Paw & Policy",
       url: SITE_URL,
+      logo: `${SITE_URL}/icon.svg`,
     },
     datePublished: meta.date,
     dateModified: meta.lastReviewed || meta.date,
