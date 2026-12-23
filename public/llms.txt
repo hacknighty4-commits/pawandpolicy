@@ -1,0 +1,32 @@
+# Paw & Policy
+
+> Beginner-friendly guides to car and pet insurance costs in the US, written in plain English by Alex Pratama, an independent insurance researcher. Every price carries a named public source (NAIC, state insurance departments, III, NAPHIA, or named rate analyses) and a date. Paw & Policy is not an insurance company, agent, or broker, and nothing on the site is a quote.
+
+## Key pages
+
+- [How we research](https://pawandpolicy.com/how-we-research): where the prices come from and how profiles are chosen.
+- [Why car insurance sites give different prices for the same 19-year-old](https://pawandpolicy.com/auto/why-car-insurance-prices-differ-for-a-19-year-old): source-by-source reconciliation of conflicting prices.
+- [Compare insurers](https://pawandpolicy.com/compare): young-driver prices by company (MoneyGeek, 2026).
+- [Compare costs by state](https://pawandpolicy.com/compare-states): 19-year-old full-coverage prices by state.
+- [Start here](https://pawandpolicy.com/start-here): reading path for first-time buyers.
+- [Insurance glossary](https://pawandpolicy.com/glossary): plain-English definitions.
+
+## Guides
+
+- [Auto insurance guides](https://pawandpolicy.com/auto): costs for new drivers by age and state, cheapest options, coverage explained.
+- [Pet insurance guides](https://pawandpolicy.com/pet): costs by breed and age, plan types compared.
+- [State hubs](https://pawandpolicy.com/states): Texas, Florida, Ohio, California.
+- [Breed hubs](https://pawandpolicy.com/breeds): Golden Retriever, Labrador Retriever, Beagle, Maine Coon, cats.
+
+## Free tools
+
+- [Car Insurance Cost Estimator](https://pawandpolicy.com/tools/car-insurance-cost-estimator)
+- [Pet Vet Bill Calculator](https://pawandpolicy.com/tools/pet-vet-bill-calculator)
+- [Coverage Needs Calculator](https://pawandpolicy.com/tools/coverage-needs-calculator)
+- [Find Your Cheapest Insurance](https://pawandpolicy.com/tools/find-your-cheapest-insurance)
+
+## About
+
+- [About Paw & Policy](https://pawandpolicy.com/about)
+- [Alex Pratama, author](https://pawandpolicy.com/author/alex-pratama)
+- [Disclaimer](https://pawandpolicy.com/disclaimer)

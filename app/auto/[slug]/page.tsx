@@ -9,10 +9,10 @@ import { SITE_URL } from "@/lib/site";
 import { extractHowToSteps } from "@/lib/howto";
 import { AUTHOR_NAME, AUTHOR_URL } from "@/lib/author";
 import {
-  getAllArticles,
   getArticleContent,
   getArticleMeta,
   getArticleSlugs,
+  getRelatedArticles,
 } from "@/lib/articles";
 
 type PageProps = {
@@ -60,9 +60,7 @@ export default async function AutoArticlePage({ params }: PageProps) {
   const article = getArticleContent("auto", slug);
   if (!article) notFound();
 
-  const related = getAllArticles()
-    .filter((item) => item.category === "auto" && item.slug !== slug)
-    .slice(0, 3);
+  const related = getRelatedArticles(article.meta);
 
   const howTo = extractHowToSteps(article.content);
 

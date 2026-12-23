@@ -135,3 +135,47 @@ export function getAllArticles(): ArticleMeta[] {
   }
   return all.sort((a, b) => b.date.localeCompare(a.date));
 }
+
+const RELATED_STOPWORDS = new Set([
+  "the", "a", "an", "for", "in", "of", "to", "is", "are", "how", "much",
+  "what", "why", "do", "you", "your", "and", "or", "vs", "with", "without",
+  "car", "insurance", "pet", "cost", "costs", "price", "prices", "guide",
+]);
+
+function topicTokens(meta: ArticleMeta): Set<string> {
+  const words = `${meta.slug.replace(/-/g, " ")} ${meta.title}`
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]/g, " ")
+    .split(/\s+/)
+    .filter((w) => w.length > 2 && !RELATED_STOPWORDS.has(w));
+  return new Set(words);
+}
+
+/**
+ * Related guides ranked by shared topic words in slug + title (state,
+ * breed, age, coverage type), same category only. Replaces the old
+ * "first three in the category" block, which linked unrelated guides.
+ * Ties break toward the most recently reviewed guide.
+ */
+export function getRelatedArticles(
+  meta: ArticleMeta,
+  limit = 3,
+): ArticleMeta[] {
+  const mine = topicTokens(meta);
+  return getAllArticles()
+    .filter((item) => item.category === meta.category && item.slug !== meta.slug)
+    .map((item) => {
+      let score = 0;
+      for (const token of topicTokens(item)) {
+        if (mine.has(token)) score += 1;
+      }
+      return { item, score };
+    })
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        b.item.lastReviewed.localeCompare(a.item.lastReviewed),
+    )
+    .slice(0, limit)
+    .map(({ item }) => item);
+}
