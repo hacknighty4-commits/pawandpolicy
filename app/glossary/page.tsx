@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Insurance Glossary",
@@ -12,6 +13,9 @@ export const metadata: Metadata = {
 type Term = {
   term: string;
   definition: ReactNode;
+  /** Plain-text definition for DefinedTerm schema, when the visible
+   * definition contains a link. Must match the visible wording. */
+  schemaText?: string;
 };
 
 const TERMS: Term[] = [
@@ -40,6 +44,8 @@ const TERMS: Term[] = [
         </Link>
       </>
     ),
+    schemaText:
+      "Coverage that pays for damage or injuries you cause to other people or their property. It does not pay to fix your own car. Every US state requires at least some liability coverage.",
   },
   {
     term: "Full coverage",
@@ -56,6 +62,8 @@ const TERMS: Term[] = [
         </Link>
       </>
     ),
+    schemaText:
+      "A common name for a car insurance package that combines liability coverage with collision and comprehensive coverage. It is not one single policy type, and it does not cover literally everything.",
   },
   {
     term: "Collision coverage",
@@ -137,6 +145,8 @@ const TERMS: Term[] = [
         </Link>
       </>
     ),
+    schemaText:
+      "A pet insurance plan that covers only injuries from accidents, such as broken bones or swallowed objects. It does not cover illnesses. It is the cheapest type of pet insurance.",
   },
   {
     term: "Accident-and-illness",
@@ -154,6 +164,8 @@ const TERMS: Term[] = [
         </Link>
       </>
     ),
+    schemaText:
+      "A pet insurance plan that covers both accidents and illnesses, such as infections, cancer, and chronic disease. It costs more than accident-only coverage, but it covers far more of what actually sends pets to the vet.",
   },
   {
     term: "Telematics",
@@ -172,9 +184,28 @@ const TERMS: Term[] = [
   },
 ];
 
+const GLOSSARY_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  name: "Paw & Policy Insurance Glossary",
+  url: `${SITE_URL}/glossary`,
+  hasDefinedTerm: TERMS.map((item) => ({
+    "@type": "DefinedTerm",
+    name: item.term,
+    description:
+      item.schemaText ??
+      (typeof item.definition === "string" ? item.definition : item.term),
+    inDefinedTermSet: `${SITE_URL}/glossary`,
+  })),
+};
+
 export default function GlossaryPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(GLOSSARY_JSON_LD) }}
+      />
       <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         Insurance Glossary
       </h1>

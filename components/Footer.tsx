@@ -1,6 +1,8 @@
 import Link from "next/link";
 import NewsletterForm from "@/components/NewsletterForm";
-import { SITE_NAME } from "@/lib/site";
+import { SITE_NAME, SITE_SOCIAL_URLS } from "@/lib/site";
+
+const SOCIAL_LABELS = ["Facebook", "Pinterest", "Quora", "LinkedIn"];
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -28,6 +30,19 @@ export default function Footer() {
               US, written in plain English, with real price ranges and
               sources.
             </p>
+            <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600">
+              {SITE_SOCIAL_URLS.map((url, i) => (
+                <li key={url}>
+                  <a
+                    href={url}
+                    rel="me noopener"
+                    className="hover:text-teal-700"
+                  >
+                    {SOCIAL_LABELS[i]}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
           <nav aria-label="Explore">
             <p className="text-sm font-bold uppercase tracking-wide text-slate-900">

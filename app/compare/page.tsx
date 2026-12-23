@@ -27,6 +27,7 @@
 
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "State Farm vs GEICO vs Progressive for New Drivers (2026)",
@@ -56,9 +57,25 @@ const ROWS = [
   },
 ];
 
+const COMPARE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Full coverage prices for young drivers by insurer (MoneyGeek, 2026)",
+  url: `${SITE_URL}/compare`,
+  itemListElement: ROWS.map((row, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: `${row.insurer}: ${row.price} a month, young drivers ages 16-25 on a parent's full-coverage policy (MoneyGeek, 2026)`,
+  })),
+};
+
 export default function ComparePage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(COMPARE_JSON_LD) }}
+      />
       <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
         State Farm vs GEICO vs Progressive for New Drivers
       </h1>

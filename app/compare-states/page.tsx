@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { STATIC_AUTO_RATES, formatRange } from "@/lib/rates";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Car Insurance Costs by State for a 19-Year-Old",
@@ -31,8 +32,24 @@ export default function CompareStatesPage() {
     .filter((rate) => rate.state_code !== "US")
     .sort((a, b) => a.monthly_low - b.monthly_low);
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Full coverage car insurance costs by state for a 19-year-old (2026)",
+    url: `${SITE_URL}/compare-states`,
+    itemListElement: states.map((rate, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: `${rate.state_name}: ${formatRange(rate.monthly_low, rate.monthly_high)} a month for full coverage at age 19 (${rate.source})`,
+    })),
+  };
+
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Breadcrumbs
         items={[{ label: "Home", href: "/" }, { label: "Compare States" }]}
       />
