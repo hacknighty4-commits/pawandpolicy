@@ -82,6 +82,22 @@ const STATE_HUBS: Record<string, StateHub> = {
       "how-much-is-car-insurance-for-a-19-year-old-in-california",
     ],
   },
+  pennsylvania: {
+    name: "Pennsylvania",
+    title: "Car Insurance in Pennsylvania for New Drivers",
+    description:
+      "What car insurance costs for a 19-year-old in Pennsylvania on a family policy versus their own, plus limited tort, full tort, and the state minimum.",
+    intro:
+      "Pennsylvania gives a 19-year-old driver two very different prices depending on whose policy they are on. This guide breaks down both, plus the tort choice every Pennsylvania driver has to make.",
+    guide: [
+      "Pennsylvania gives a 19-year-old driver two very different prices. Full coverage averages about $264 a month on a family policy and about $441 a month on their own policy, according to MoneyGeek's 2026 analysis of Quadrant rate data. That $177 gap is the biggest lever a young Pennsylvania driver has, bigger than any single discount. Travelers was the cheapest company MoneyGeek found for a 19-year-old on a family policy, at about $190 a month, and minimum coverage on an own policy averaged about $183 a month.",
+      "Two Pennsylvania rules shape every quote. Insurers cannot use gender to set rates, so young men and women with the same record, car, and address pay the same price. And every driver chooses a tort option when buying: limited tort lowers the premium but restricts the right to sue for pain and suffering, while full tort keeps that right and costs more. The state minimum is 15/30/5 liability plus $5,000 in medical benefits.",
+      "Where you park matters too. In MoneyGeek's adult profile, Philadelphia averaged $237 a month against $106 in York. Start with our Pennsylvania guide for 19-year-olds below, then run your own numbers in the car insurance cost estimator before you request quotes with identical settings.",
+    ],
+    articleSlugs: [
+      "how-much-is-car-insurance-for-a-19-year-old-in-pennsylvania",
+    ],
+  },
 };
 
 const ALSO_USEFUL_SLUGS = [

@@ -6,7 +6,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Car Insurance by State for New Drivers",
   description:
-    "Car insurance guides for new drivers, grouped by state: Texas, Florida, Ohio, and California. Find what coverage costs in your state and how to pay less.",
+    "Car insurance guides for new drivers, grouped by state: Texas, Florida, Ohio, California, and Pennsylvania. Find what coverage costs in your state and how to pay less.",
   alternates: { canonical: "/states" },
 };
 
@@ -28,6 +28,12 @@ const STATES = [
     name: "Ohio",
     blurb:
       "What car insurance costs for a 19-year-old in Ohio, and the cheapest options for new drivers in one of the cheapest states.",
+  },
+  {
+    slug: "pennsylvania",
+    name: "Pennsylvania",
+    blurb:
+      "What car insurance costs for a 19-year-old in Pennsylvania on a family policy versus their own, and how limited tort changes the price.",
   },
   {
     slug: "california",

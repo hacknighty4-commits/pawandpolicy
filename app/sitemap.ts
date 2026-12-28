@@ -103,6 +103,8 @@ const STATIC_PAGES: {
     changeFrequency: "monthly",
   lastModified: "2026-12-20",
   },
+  { path: "/states/pennsylvania", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-29",
+  },
   { path: "/breeds", priority: 0.8, changeFrequency: "weekly" },
   {
     path: "/breeds/golden-retriever",

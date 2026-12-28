@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Car between two price cards: $264 a month on a family policy, $441 a month on your own policy">
+  <rect width="1200" height="630" fill="#F1F5F9"/>
+  <circle cx="1050" cy="110" r="55" fill="#FDE68A"/>
+  <rect y="470" width="1200" height="160" fill="#1E3A5F"/>
+  <rect y="470" width="1200" height="10" fill="#F59E0B"/>
+  <g fill="#F8FAFC">
+    <rect x="60" y="540" width="110" height="12" rx="6"/>
+    <rect x="300" y="540" width="110" height="12" rx="6"/>
+    <rect x="540" y="540" width="110" height="12" rx="6"/>
+    <rect x="780" y="540" width="110" height="12" rx="6"/>
+    <rect x="1020" y="540" width="110" height="12" rx="6"/>
+  </g>
+
+  <!-- left price card: family policy -->
+  <g>
+    <rect x="70" y="70" width="300" height="190" rx="24" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="6"/>
+    <text x="220" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#1E3A5F">FAMILY POLICY</text>
+    <text x="220" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" fill="#1E3A5F">$264</text>
+    <text x="220" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#475569">per month</text>
+  </g>
+
+  <!-- right price card: own policy -->
+  <g>
+    <rect x="830" y="70" width="300" height="190" rx="24" fill="#FFFFFF" stroke="#F59E0B" stroke-width="6"/>
+    <text x="980" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#B45309">YOUR OWN POLICY</text>
+    <text x="980" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" fill="#B45309">$441</text>
+    <text x="980" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#475569">per month</text>
+  </g>
+
+  <!-- car, side view -->
+  <g>
+    <path d="M330 470 L355 395 Q360 378 385 375 L470 368 Q520 300 600 300 Q680 300 730 368 L815 375 Q845 378 852 400 L865 470 Z" fill="#1E3A5F"/>
+    <path d="M495 362 Q535 315 592 315 L592 362 Z" fill="#BAE6FD"/>
+    <path d="M608 315 Q665 315 705 362 L608 362 Z" fill="#BAE6FD"/>
+    <rect x="330" y="430" width="535" height="14" fill="#F59E0B"/>
+    <circle cx="445" cy="470" r="46" fill="#0F172A"/>
+    <circle cx="445" cy="470" r="22" fill="#E2E8F0"/>
+    <circle cx="750" cy="470" r="46" fill="#0F172A"/>
+    <circle cx="750" cy="470" r="22" fill="#E2E8F0"/>
+    <rect x="838" y="405" width="26" height="16" rx="6" fill="#FDE68A"/>
+    <rect x="332" y="405" width="20" height="16" rx="6" fill="#FCA5A5"/>
+    <rect x="560" y="392" width="52" height="10" rx="5" fill="#E2E8F0"/>
+  </g>
+
+  <text x="600" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#F8FAFC">Age 19 in Pennsylvania: same driver, two prices</text>
+</svg>

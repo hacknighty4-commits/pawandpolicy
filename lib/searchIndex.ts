@@ -75,6 +75,12 @@ export const SEARCH_INDEX: SearchEntry[] = [
     "category": "Auto"
   },
   {
+    "title": "How Much Is Car Insurance for a 19-Year-Old in Pennsylvania?",
+    "description": "Car insurance for a 19-year-old in Pennsylvania averages about $264 a month on a family policy and $441 on their own. Here is why the gap is so wide.",
+    "href": "/auto/how-much-is-car-insurance-for-a-19-year-old-in-pennsylvania",
+    "category": "Auto"
+  },
+  {
     "title": "How Much Is Car Insurance for a 19-Year-Old in Texas?",
     "description": "Full coverage averages $312–$342 a month for a 19-year-old in Texas. Here is the breakdown by coverage, city, and provider, and how to pay less.",
     "href": "/auto/how-much-is-car-insurance-for-a-19-year-old-in-texas",
@@ -226,8 +232,14 @@ export const SEARCH_INDEX: SearchEntry[] = [
   },
   {
     "title": "Car Insurance by State for New Drivers",
-    "description": "Car insurance guides for new drivers, grouped by state: Texas, Florida, Ohio, and California. Find what coverage costs in your state and how to pay less.",
+    "description": "Car insurance guides for new drivers, grouped by state: Texas, Florida, Ohio, California, and Pennsylvania. Find what coverage costs in your state and how to pay less.",
     "href": "/states",
+    "category": "Guide"
+  },
+  {
+    "title": "Car Insurance in Pennsylvania for New Drivers",
+    "description": "What car insurance costs for a 19-year-old in Pennsylvania on a family policy versus their own, plus limited tort, full tort, and the state minimum.",
+    "href": "/states/pennsylvania",
     "category": "Guide"
   },
   {
