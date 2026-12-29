@@ -84,6 +84,12 @@ export async function POST(request: Request) {
 
   const data = body as Record<string, unknown>;
 
+  // Honeypot: the real form sends this field empty. A filled value
+  // means a bot; answer as if the answer was saved and store nothing.
+  if (typeof data.website === "string" && data.website.trim() !== "") {
+    return NextResponse.json({ ok: true }, { status: 201 });
+  }
+
   const insuranceType = data.insurance_type;
   if (insuranceType !== "auto" && insuranceType !== "pet") {
     return badRequest("insurance_type must be 'auto' or 'pet'.");

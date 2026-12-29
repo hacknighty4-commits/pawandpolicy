@@ -22,6 +22,13 @@ export default function NewsletterForm() {
     const formData = new FormData(event.currentTarget);
     const email = String(formData.get("email") ?? "").trim().toLowerCase();
 
+    // Honeypot: humans never see or fill this field. If it has a value,
+    // pretend the signup worked and store nothing.
+    if (String(formData.get("website") ?? "").trim() !== "") {
+      setStatus("subscribed");
+      return;
+    }
+
     const client = getSupabaseClient();
     if (!client) {
       setStatus("unconfigured");
@@ -84,6 +91,17 @@ export default function NewsletterForm() {
 
   return (
     <form onSubmit={handleSubmit} className="mt-3">
+      {/* Honeypot for bots: offscreen, unfocusable, never labelled for
+          humans. Real visitors leave it empty. */}
+      <div aria-hidden="true" className="absolute left-[-9999px] top-auto">
+        <input
+          type="text"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          className="h-px w-px"
+        />
+      </div>
       <label htmlFor="newsletter-email" className="sr-only">
         Email address
       </label>
@@ -93,6 +111,7 @@ export default function NewsletterForm() {
           name="email"
           type="email"
           required
+          maxLength={254}
           autoComplete="email"
           placeholder="you@example.com"
           className="w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"

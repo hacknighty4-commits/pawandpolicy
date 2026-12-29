@@ -106,6 +106,9 @@ export default function ShareRateForm() {
       insurance_type: insuranceType,
       coverage_type: String(formData.get("coverage_type") ?? ""),
       monthly_premium: premium,
+      // Honeypot: always empty for humans; the API route silently
+      // drops submissions where a bot filled it in.
+      website: String(formData.get("website") ?? ""),
     };
 
     const state = String(formData.get("state") ?? "");
@@ -231,6 +234,17 @@ export default function ShareRateForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
+      {/* Honeypot for bots: offscreen, unfocusable, never labelled for
+          humans. Real visitors leave it empty. */}
+      <div aria-hidden="true" className="absolute left-[-9999px] top-auto">
+        <input
+          type="text"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          className="h-px w-px"
+        />
+      </div>
       <fieldset>
         <legend className={labelClass}>Insurance type</legend>
         <div className="mt-2 flex gap-4">

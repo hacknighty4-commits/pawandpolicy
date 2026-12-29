@@ -26,6 +26,13 @@ export default function ContactForm() {
     const topic = String(formData.get("topic") ?? "Other");
     const message = String(formData.get("message") ?? "").trim();
 
+    // Honeypot: humans never see or fill this field. If it has a value,
+    // pretend the message was sent and store nothing.
+    if (String(formData.get("website") ?? "").trim() !== "") {
+      setStatus("sent");
+      return;
+    }
+
     const client = getSupabaseClient();
     if (!client) {
       // Supabase is not configured yet. Say so honestly instead of
@@ -110,6 +117,17 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
+      {/* Honeypot for bots: offscreen, unfocusable, never labelled for
+          humans. Real visitors leave it empty. */}
+      <div aria-hidden="true" className="absolute left-[-9999px] top-auto">
+        <input
+          type="text"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          className="h-px w-px"
+        />
+      </div>
       <div>
         <label
           htmlFor="name"
@@ -122,6 +140,7 @@ export default function ContactForm() {
           name="name"
           type="text"
           required
+          maxLength={120}
           autoComplete="name"
           className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
         />
@@ -138,6 +157,7 @@ export default function ContactForm() {
           name="email"
           type="email"
           required
+          maxLength={254}
           autoComplete="email"
           className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
         />
@@ -173,6 +193,7 @@ export default function ContactForm() {
           name="message"
           rows={6}
           required
+          maxLength={5000}
           className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-teal-700 focus:outline-none"
         />
       </div>
